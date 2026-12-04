@@ -4,11 +4,15 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TN Data Atlas — TNDSP</title>
 <meta name="description" content="District-wise estimates and 2026 case forecasts of anaemia and iron, vitamin B12 and folate deficiency across Tamil Nadu.">
-<link rel="icon" href="assets/favicon.svg">
+<link rel="icon" href="assets/favicon.svg?v=45ea769d">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,700&family=Noto+Sans+Tamil:wght@400;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,700&family=Noto+Sans+Tamil:wght@400;600&family=Source+Sans+3:wght@400;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,700&family=Noto+Sans+Tamil:wght@400;600&family=Source+Sans+3:wght@400;600;700&display=swap"></noscript>
+<link rel="preload" href="data/atlas.json?v=4d0eec85" as="fetch" crossorigin="anonymous">
+<link rel="preload" href="data/tn_districts.geojson?v=f84a6b76" as="fetch" crossorigin="anonymous">
+<link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" as="script">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=b1d66bb7">
 </head>
 <body>
 <main id="main">
@@ -35,11 +39,11 @@
   </div>
   <div class="atlas">
     <div>
-      <div id="map" role="img" aria-label="Choropleth map of Tamil Nadu districts"></div>
+      <div id="map" role="img" aria-label="Choropleth map of Tamil Nadu districts"><p class="map-loading">Loading map…</p></div>
       <div class="legend" id="legend"></div><div class="legend-labels" id="legendLab"></div>
       <p class="small muted" style="margin-top:12px">Boundaries are the 32 districts of the 2011 Census, which our survey data uses. Newer districts are shown inside their parent district; search for them by name.</p>
     </div>
-    <div class="card panel" id="panel"></div>
+    <div class="card panel" id="panel"><p class="muted">Loading district data…</p></div>
   </div>
 
   <section style="padding:32px 0">
@@ -56,7 +60,7 @@
 </div>
 <div class="tip" id="tip"></div>
 </main>
-<script src="assets/site.js"></script>
+<script src="assets/site.js?v=830c562b"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script>
 const NEWDIST = {"Chengalpattu":"Kancheepuram","Tenkasi":"Tirunelveli","Kallakurichi":"Viluppuram","Ranipet":"Vellore","Tirupathur":"Vellore","Mayiladuthurai":"Nagapattinam","Villupuram":"Viluppuram","Nilgiris":"The Nilgiris","Kanyakumari":"Kanniyakumari","Thoothukudi":"Thoothukkudi","Tuticorin":"Thoothukkudi","Trichy":"Tiruchirappalli","Tiruvallur":"Thiruvallur","Kanchipuram":"Kancheepuram"};
@@ -65,26 +69,34 @@ const POPG = ["child_12_59m","child_5_9","adol_girls","adol_boys","women_20_59",
 let E, geo, layer, map, sel = null;
 const $ = id => document.getElementById(id);
 
-Promise.all([loadJSON("data/estimates.json"), loadJSON("data/tn_districts.geojson")]).then(([e, g]) => {
-  E = e; geo = g;
-  const byCode = Object.fromEntries(E.districts.map(d => [d.census_code, d]));
-  geo.features.forEach(f => f.properties.d = byCode[f.properties.code]);
+// 1) numbers first: panel, ranking and comparison appear as soon as the small data file arrives
+const dataP = loadJSON("data/atlas.json?v=4d0eec85");
+const geoP = loadJSON("data/tn_districts.geojson?v=f84a6b76");
+dataP.then(e => {
+  E = e;
   $("group").innerHTML += POPG.map(k => `<option value="${k}">${GROUP_LABEL[k]}</option>`).join("");
   $("dlist").innerHTML = [...E.districts.map(d => d.district), ...Object.keys(NEWDIST)].sort().map(n => `<option value="${n}">`).join("");
-  map = L.map("map", {zoomSnap: .25, attributionControl: false, scrollWheelZoom: false});
+  ["metric", "group"].forEach(id => $(id).addEventListener("change", redraw));
+  $("find").addEventListener("change", ev => { const v = ev.target.value.trim(); const n = NEWDIST[v] || v;
+    const d = E.districts.find(x => x.district.toLowerCase() === n.toLowerCase()); if (d) select(d.district, v !== d.district ? v : null); });
+  drawCmp();
+  const h = decodeURIComponent(location.hash.slice(1)); select(E.districts.find(d => d.district === h) ? h : "Coimbatore");
+}).catch(() => { $("panel").innerHTML = '<p>Could not load the data. Check your connection and reload the page.</p>'; });
+// 2) map second
+Promise.all([dataP, geoP]).then(([, g]) => {
+  geo = g;
+  const byCode = Object.fromEntries(E.districts.map(d => [d.census_code, d]));
+  geo.features.forEach(f => f.properties.d = byCode[f.properties.code]);
+  $("map").innerHTML = "";
+  map = L.map("map", {zoomSnap: .25, attributionControl: false, scrollWheelZoom: false, preferCanvas: false});
   layer = L.geoJSON(geo, {style: styleF, onEachFeature: (f, l) => {
     l.on({mouseover: ev => { l.setStyle({weight: 2.5, color: "#18202B"}); showTip(ev.originalEvent, f.properties.d); },
           mousemove: ev => moveTip(ev.originalEvent), mouseout: () => { layer.resetStyle(l); hideTip(); },
           click: () => select(f.properties.d.district)});
-    l.getElement && l.on("add", () => l.getElement().setAttribute("tabindex", 0));
   }}).addTo(map);
   map.fitBounds(layer.getBounds(), {padding: [10, 10]});
-  ["metric", "group"].forEach(id => $(id).addEventListener("change", redraw));
-  $("find").addEventListener("change", ev => { const v = ev.target.value.trim(); const n = NEWDIST[v] || v;
-    const d = E.districts.find(x => x.district.toLowerCase() === n.toLowerCase()); if (d) select(d.district, v !== d.district ? v : null); });
-  drawCmp(); redraw();
-  const h = decodeURIComponent(location.hash.slice(1)); select(E.districts.find(d => d.district === h) ? h : "Coimbatore");
-});
+  redraw();
+}).catch(() => { $("map").innerHTML = '<p class="map-loading">The map could not load. The numbers on the right still work.</p>'; });
 
 function value(d) {
   const m = $("metric").value, g = $("group").value;
@@ -102,7 +114,7 @@ function computeBreaks() {
 const color = v => RAMP[breaks.filter(b => v >= b).length];
 function styleF(f) { return {fillColor: color(value(f.properties.d)), fillOpacity: 1, color: f.properties.d.district === sel ? "#18202B" : "#fff", weight: f.properties.d.district === sel ? 3 : 1}; }
 function redraw() {
-  computeBreaks(); layer.setStyle(styleF);
+  computeBreaks(); if (layer) layer.setStyle(styleF);
   $("legend").innerHTML = RAMP.map(c => `<i style="background:${c}"></i>`).join("");
   const vals = E.districts.map(value);
   $("legendLab").innerHTML = `<span>${show(Math.min(...vals))}</span><span>${show(Math.max(...vals))}</span>`;

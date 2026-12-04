@@ -4,10 +4,11 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TNDSP — Understanding anaemia in Tamil Nadu</title>
 <meta name="description" content="A student-run public health project using open data to raise awareness of anaemia and vitamin deficiencies in Tamil Nadu, with district-level estimates for 2026.">
-<link rel="icon" href="assets/favicon.svg">
+<link rel="icon" href="assets/favicon.svg?v=45ea769d">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,700&family=Noto+Sans+Tamil:wght@400;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,700&family=Noto+Sans+Tamil:wght@400;600&family=Source+Sans+3:wght@400;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,700&family=Noto+Sans+Tamil:wght@400;600&family=Source+Sans+3:wght@400;600;700&display=swap"></noscript>
+<link rel="stylesheet" href="assets/style.css?v=b1d66bb7">
 </head>
 <body>
 <main id="main">
@@ -58,9 +59,9 @@
     <div class="card"><div class="bars" id="topbars"></div></div>
   </div></section>
 </main>
-<script src="assets/site.js"></script>
+<script src="assets/site.js?v=830c562b"></script>
 <script>
-loadJSON("data/estimates.json").then(({summary, districts}) => {
+loadJSON("data/atlas.json?v=4d0eec85").then(({summary, districts}) => {
   const rate = summary.anaemia_cases / summary.covered_population;
   const on = Math.round(rate * 20);
   document.getElementById("dropgrid").innerHTML = Array.from({length: 20}, (_, i) => `<span class="${i < on ? "on" : "off"}">${DROP}</span>`).join("");

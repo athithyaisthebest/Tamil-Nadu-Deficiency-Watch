@@ -4,10 +4,11 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Methodology — TNDSP</title>
 <meta name="description" content="How the Tamil Nadu district anaemia and deficiency estimates for 2026 were built: data, regressions, assumptions and limits.">
-<link rel="icon" href="assets/favicon.svg">
+<link rel="icon" href="assets/favicon.svg?v=45ea769d">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,700&family=Noto+Sans+Tamil:wght@400;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,700&family=Noto+Sans+Tamil:wght@400;600&family=Source+Sans+3:wght@400;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,700&family=Noto+Sans+Tamil:wght@400;600&family=Source+Sans+3:wght@400;600;700&display=swap"></noscript>
+<link rel="stylesheet" href="assets/style.css?v=b1d66bb7">
 </head>
 <body>
 <main id="main">
@@ -51,13 +52,13 @@
     <li>We hold prevalence at SAMPADA's 2023–25 level. Only population is projected to 2026.</li>
     <li>Boundaries are 2011 Census districts. New districts (Chengalpattu, Tenkasi, Kallakurichi, Ranipet, Tirupathur, Mayiladuthurai) are included in their parent district.</li>
   </ul>
-  <p>All code and outputs are in our <a href="https://github.com/athithyaisthebest/Tamil-Nadu-Deficiency-Watch">GitHub repository</a> (<code>model/run_model.py</code>). Download the results as <a href="data/district_estimates.csv">CSV</a> or <a href="data/estimates.json">JSON</a>.</p>
+  <p>All code and outputs are in our <a href="https://github.com/athithyaisthebest/Tamil-Nadu-Deficiency-Watch">GitHub repository</a> (<code>model/run_model.py</code>). Download the results as <a href="data/district_estimates.csv">CSV</a> or <a href="data/estimates.json?v=e73957e9">JSON</a>.</p>
 </div>
 </main>
-<script src="assets/site.js"></script>
+<script src="assets/site.js?v=830c562b"></script>
 <script>
 const NAMES = {child: "Children 6–59 mo", women: "Non-pregnant women 15–49", girls: "Women 15–19"};
-loadJSON("data/estimates.json").then(({model}) => {
+loadJSON("data/estimates.json?v=e73957e9").then(({model}) => {
   const fh = model.fay_herriot;
   document.getElementById("fhN").textContent = fh.women.n;
   document.getElementById("fhTable").innerHTML = `<tr><th>NFHS-5 indicator</th><th>R²</th><th>Between-district variance</th></tr>` +

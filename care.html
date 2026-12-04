@@ -4,11 +4,12 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Care Finder — TNDSP</title>
 <meta name="description" content="Find government hospitals in Tamil Nadu that offer free haemoglobin testing and anaemia treatment.">
-<link rel="icon" href="assets/favicon.svg">
+<link rel="icon" href="assets/favicon.svg?v=45ea769d">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,700&family=Noto+Sans+Tamil:wght@400;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,700&family=Noto+Sans+Tamil:wght@400;600&family=Source+Sans+3:wght@400;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,700&family=Noto+Sans+Tamil:wght@400;600&family=Source+Sans+3:wght@400;600;700&display=swap"></noscript>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=b1d66bb7">
 </head>
 <body>
 <main id="main">
@@ -34,12 +35,12 @@
   </div>
 </div>
 </main>
-<script src="assets/site.js"></script>
+<script src="assets/site.js?v=830c562b"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script>
 const $ = id => document.getElementById(id);
 const pin = L.divIcon({className: "", html: '<svg width="22" height="30" viewBox="0 0 24 32"><path d="M12 1S2 13.5 2 20a10 10 0 0 0 20 0C22 13.5 12 1 12 1Z" fill="#A4161A" stroke="#fff" stroke-width="2"/></svg>', iconSize: [22, 30], iconAnchor: [11, 28]});
-loadJSON("data/hospitals.json").then(H => {
+loadJSON("data/hospitals.json?v=68969c63").then(H => {
   const map = L.map("map", {scrollWheelZoom: false});
   L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {attribution: "© <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap</a> contributors", maxZoom: 19}).addTo(map);
   const marks = H.map(h => L.marker([h.lat, h.lng], {icon: pin, title: h.name}).bindPopup(`<b>${h.name}</b><br>${h.district} district<br><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(h.name + ", Tamil Nadu")}">Directions</a>`).addTo(map));

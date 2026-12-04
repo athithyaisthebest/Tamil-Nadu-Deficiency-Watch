@@ -283,3 +283,7 @@ with open(f"{OUT}/district_estimates.csv", "w", newline="") as f:
 print(json.dumps(summary, indent=1))
 for r in sorted(out, key=lambda r: -r["anaemia_rate"]):
     print(f'{r["district"]:16s} pop {r["population_2026"]:>9,} cases {r["anaemia_cases"]:>9,} {r["anaemia_cases_ci"]} rate {r["anaemia_rate"]}%  child {r["groups"]["child_12_59m"]["prevalence"]} women {r["groups"]["women_20_59"]["prevalence"]}')
+
+# slim copy for the website
+import subprocess
+subprocess.run([sys.executable, "model/export_web.py", f"{OUT}/estimates.json", f"{OUT}/atlas.json"], check=True)
