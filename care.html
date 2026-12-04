@@ -41,7 +41,7 @@ const $ = id => document.getElementById(id);
 const pin = L.divIcon({className: "", html: '<svg width="22" height="30" viewBox="0 0 24 32"><path d="M12 1S2 13.5 2 20a10 10 0 0 0 20 0C22 13.5 12 1 12 1Z" fill="#A4161A" stroke="#fff" stroke-width="2"/></svg>', iconSize: [22, 30], iconAnchor: [11, 28]});
 loadJSON("data/hospitals.json").then(H => {
   const map = L.map("map", {scrollWheelZoom: false});
-  L.tileLayer("https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png", {attribution: "© OpenStreetMap © CARTO", maxZoom: 18}).addTo(map);
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {attribution: "© <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap</a> contributors", maxZoom: 19}).addTo(map);
   const marks = H.map(h => L.marker([h.lat, h.lng], {icon: pin, title: h.name}).bindPopup(`<b>${h.name}</b><br>${h.district} district<br><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(h.name + ", Tamil Nadu")}">Directions</a>`).addTo(map));
   map.fitBounds(L.featureGroup(marks).getBounds(), {padding: [20, 20]});
   $("dist").innerHTML += [...new Set(H.map(h => h.district))].sort().map(d => `<option>${d}</option>`).join("");
