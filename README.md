@@ -42,4 +42,4 @@ Data: ICMR–NIN SAMPADA; IIPS NFHS-5; Census of India. Map boundaries: Hindusta
 
 ## Editing pages
 
-Edit the files in `pages/`, then run `python3 build.py` from the folder *above* `site/` layout used here, or simply run it from the repo root after adjusting the `SITE` path (it is `site` by default; set it to `.` when running inside the repo). The build adds the shared header, footer, inlined CSS and cache-busting version numbers.
+Edit the files in `pages/`, then run `python3 build.py` from the repo root. It writes the finished `*.html` files with the shared header, footer, inlined CSS and cache-busting version numbers. Tests: `python3 tests/test_site.py` (needs Playwright and a local server on port 8765).

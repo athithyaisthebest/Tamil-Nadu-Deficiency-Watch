@@ -1,7 +1,7 @@
 """Builds site/*.html from pages/*.html: shared <head>, header, footer, home data, minified CSS, cache-busted URLs."""
 import glob, os, re, json, hashlib, datetime
 
-SITE = "site"
+SITE = "." if os.path.isdir("assets") else "site"
 FONTS = ("https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=JetBrains+Mono&"
          "family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&family=Noto+Sans+Tamil:wght@400;600&"
          "family=Noto+Serif+Tamil&display=swap")
