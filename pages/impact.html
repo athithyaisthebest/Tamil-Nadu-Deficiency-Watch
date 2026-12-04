@@ -1,0 +1,22 @@
+<!--Impact|Our awareness campaigns across Tamil Nadu.|-->
+<main id="main">
+<div class="page-head"><div class="wrap">
+  <div class="crumb"><a href="index.html">Home</a> / Impact</div>
+  <h1>Out in <span class="hl">the field.</span></h1>
+  <p>Every school talk, market stall and health camp we run goes here, with how many people we reached.</p>
+</div></div>
+<div class="wrap" style="padding-bottom:60px">
+  <div class="counters" id="counters"></div>
+  <h2>Campaigns</h2>
+  <div id="campaigns"></div>
+</div>
+</main>
+<script>
+loadJSON("data/impact.json").then(({counters, campaigns}) => {
+  document.getElementById("counters").innerHTML = counters.map(c => `<div><b>${c.value}</b>${c.label}</div>`).join("");
+  document.getElementById("campaigns").innerHTML = campaigns.length
+    ? `<div class="camp-grid list-anim">${campaigns.map((c, i) => `<div class="card">${c.photo ? `<img src="${c.photo}" alt="${c.title}" style="width:100%;border-radius:8px;margin-bottom:12px">` : ""}
+        <h3>${c.title || "Awareness campaign #" + (i + 1)}</h3><p class="small muted">${c.place} · ${c.date}${c.reached ? " · " + c.reached + " people" : ""}</p><p class="small">${c.summary}</p></div>`).join("")}</div>`
+    : `<div class="empty"><h3>Our first campaigns are being planned</h3><p>We'll post every school talk, market stall and health camp here, with photos and how many people we reached.</p><a class="btn primary" href="join.html">Help run a campaign</a></div>`;
+});
+</script>

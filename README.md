@@ -39,3 +39,7 @@ Method in brief: Fay–Herriot small-area regression on 653 NFHS-5 districts →
 Static site, no build step. On GitHub: Settings → Pages → Deploy from branch → `main` / root.
 
 Data: ICMR–NIN SAMPADA; IIPS NFHS-5; Census of India. Map boundaries: HindustanTimesLabs/shapefiles (2011 districts). Not medical advice.
+
+## Editing pages
+
+Edit the files in `pages/`, then run `python3 build.py` from the folder *above* `site/` layout used here, or simply run it from the repo root after adjusting the `SITE` path (it is `site` by default; set it to `.` when running inside the repo). The build adds the shared header, footer, inlined CSS and cache-busting version numbers.

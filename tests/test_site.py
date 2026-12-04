@@ -42,15 +42,25 @@ async def main():
             check(r.status == 200, f"link {l} -> {r.status}")
         await pg.close()
 
-        # 3. home: hero numbers + top bars
+        # 3. home: hero, tiles, stats reveal, steps
         pg, errs = await page_with_errors(b)
         await pg.goto(BASE + "index.html", wait_until="networkidle")
-        check("million" in await pg.inner_text("#heroN"), "home: hero number rendered")
-        check(await pg.locator("#dropgrid .on").count() == 7, "home: 7 of 20 drops filled")
-        check(await pg.locator("#topbars .bar-row").count() == 8, "home: 8 top districts")
+        check(await pg.locator("#tiles a").count() == 4, "home: 4 district tiles")
+        check(await pg.locator("#topbars .bar-row").count() == 8, "home: 8 top districts in Track step")
+        await pg.locator("#dropgrid").scroll_into_view_if_needed(); await pg.wait_for_timeout(1800)
+        check(await pg.locator("#dropgrid .on").count() == 7, "home: 7 of 20 drops filled after scroll")
+        check((await pg.inner_text("#bigN")).strip() == "27.1", f"home: count-up lands on 27.1 ({await pg.inner_text('#bigN')})")
+        check(await pg.locator(".hero .hl.on").count() == 1, "home: hero highlighter drawn")
+        await pg.locator("#stepPanels > div").nth(3).scroll_into_view_if_needed(); await pg.wait_for_timeout(900)
+        check(await pg.locator("#stepList li.active").get_attribute("data-i") == "3", "home: scrolling activates step 4")
+        w = await pg.eval_on_selector("#topbars .fill", "e => e.style.width")
+        check(w.endswith("%") and w != "0", f"home: track bars grow ({w})")
+        await pg.fill(".search input", "tenkasi"); await pg.press(".search input", "Enter"); await pg.wait_for_load_state("networkidle"); await pg.wait_for_timeout(300)
+        check("atlas.html" in pg.url and (await pg.inner_text("#panel h2")) == "Tirunelveli", "home search -> atlas Tirunelveli for Tenkasi")
+        await pg.goto(BASE + "index.html", wait_until="networkidle")
         # dropdown
         await pg.click(".dd > button"); check(await pg.locator(".dd-menu").is_visible(), "nav: resources dropdown opens")
-        await pg.mouse.click(5, 600); check(not await pg.locator(".dd-menu").is_visible(), "nav: dropdown closes on outside click")
+        await pg.mouse.click(5, 300); await pg.wait_for_timeout(300); check(not await pg.locator(".dd-menu").is_visible(), "nav: dropdown closes on outside click")
         await pg.close()
 
         # 4. guide: tabs, deep links, language toggle, no mixed language

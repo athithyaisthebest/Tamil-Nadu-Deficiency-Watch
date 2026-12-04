@@ -1,0 +1,71 @@
+<!--Support Schemes|Government nutrition and anaemia schemes available to families in Tamil Nadu: who qualifies, what you get, and how to apply.|-->
+<main id="main">
+<div class="page-head"><div class="wrap">
+  <div class="crumb"><a href="index.html">Home</a> / Support Schemes</div>
+  <h1>Help you might <span class="hl">already qualify for.</span></h1>
+  <p>Free tablets, school meals and maternity money from the state and central governments. Pick who you are to narrow it down.</p>
+</div></div>
+<div class="wrap" style="padding-bottom:60px">
+  <div class="chips" id="chips"></div>
+  <div id="list"></div>
+  <p class="small muted" style="margin-top:24px">Scheme details change. Check the official site or your nearest PHC, anganwadi or school before applying. Last reviewed December 2026.</p>
+</div>
+</main>
+<script>
+const S = [
+ {t:"Anemia Mukt Bharat Abhiyaan", tags:["Central Govt","Children","Adolescents","Women & mothers"], top:true,
+  who:["Children 6 months to 9 years","Adolescents 10–19 years","Women of reproductive age","Pregnant and breastfeeding women","Low birth weight babies (added 2026)"],
+  get:["Free iron-folic acid (IFA) syrup or tablets matched to age","Deworming tablets","Free haemoglobin testing and treatment","Follow-up until anaemia is resolved (Test, Treat, Talk, Track)"],
+  docs:["None for supplements","RCH ID / MCP card for pregnant women"],
+  how:"Delivered through schools (weekly IFA), anganwadis, PHCs and ASHAs. Ask your school teacher, anganwadi worker or village health nurse.", link:"https://anemiamuktbharat.info/"},
+ {t:"Dr. Muthulakshmi Reddy Maternity Benefit Scheme", tags:["TN Govt","Women & mothers","Cash support"], top:true,
+  who:["Pregnant women aged 19 and above","Poor and economically weaker families","First two deliveries"],
+  get:["₹18,000 in total","₹14,000 cash in instalments","₹4,000 worth of nutrition kits including iron tonic"],
+  docs:["Pregnancy registration (RCH ID) on PICME","Aadhaar","Bank account","Ration card"],
+  how:"Register your pregnancy early with your village health nurse or at the PHC to get an RCH ID, then apply on the PICME portal.", link:"https://picme.tn.gov.in/"},
+ {t:"Perunthalaivar Kamarajar Breakfast Scheme", tags:["TN Govt","Children","Free meals"], top:true,
+  who:["Students in Classes 1 to 8","Government and government-aided schools"],
+  get:["Free hot breakfast on every school day","Reaches about 34.6 lakh students in nearly 45,000 schools"],
+  docs:["None — enrolment in the school is enough"],
+  how:"No application. Served at school. Formerly the Chief Minister's Breakfast Scheme; extended to Classes 6–8 in September 2026."},
+ {t:"Nutritious Noon Meal Programme (PM POSHAN)", tags:["TN Govt","Central Govt","Children","Free meals"],
+  who:["Children in government and government-aided schools"],
+  get:["Free cooked lunch on school days","Eggs and pulses as part of the menu"],
+  docs:["None"], how:"No application. Served at school."},
+ {t:"Anganwadi Services (Saksham Anganwadi & Poshan 2.0)", tags:["Central Govt","TN Govt","Children","Women & mothers","Free meals"],
+  who:["Children 6 months to 6 years","Pregnant and breastfeeding women","Adolescent girls in selected programmes"],
+  get:["Supplementary nutrition (hot meals or take-home rations)","Growth monitoring","Health check-ups and referrals","Nutrition counselling"],
+  docs:["Aadhaar of child/mother","MCP card"],
+  how:"Register at your nearest anganwadi centre (ICDS)."},
+ {t:"Fortified rice through ration shops", tags:["Central Govt","Food"],
+  who:["Families with a ration card (PDS)"],
+  get:["Rice fortified with iron, folic acid and vitamin B12","Distributed with regular ration rice"],
+  docs:["Ration (family) card"], how:"Collected at your fair price shop with your ration card. The slightly different grains are the fortified kernels; they are safe to eat."},
+ {t:"National Deworming Day", tags:["Central Govt","Children","Adolescents"],
+  who:["Children and adolescents aged 1–19 years"],
+  get:["Free albendazole tablet twice a year (February and August)","Worms are a common cause of iron loss"],
+  docs:["None"], how:"Given at schools and anganwadis. Children who miss it get it on the mop-up day."},
+ {t:"Pradhan Mantri Matru Vandana Yojana (PMMVY 2.0)", tags:["Central Govt","Women & mothers","Cash support"],
+  who:["Pregnant women for the first child","Second child if it is a girl"],
+  get:["₹5,000 for the first child","₹6,000 for a second child who is a girl"],
+  docs:["Aadhaar","Bank account","MCP card"],
+  how:"In Tamil Nadu it is integrated with the Muthulakshmi Reddy scheme. Apply through your village health nurse or PHC.", link:"https://pmmvy.wcd.gov.in/"},
+];
+const F = ["All","TN Govt","Central Govt","Children","Adolescents","Women & mothers","Free meals","Cash support","Food"];
+let cur = "All";
+const chips = document.getElementById("chips"), list = document.getElementById("list");
+function render() {
+  chips.innerHTML = F.map(f => `<button class="chip" aria-pressed="${f === cur}">${f}</button>`).join("");
+  const rows = S.filter(s => cur === "All" || s.tags.includes(cur));
+  list.classList.remove("list-anim"); void list.offsetWidth; list.classList.add("list-anim");
+  list.innerHTML = rows.map(s => `<article class="card scheme"><header><div><h3 style="margin:0 0 8px">${s.t}</h3>
+    ${s.top ? '<span class="tag top">Top scheme</span>' : ""}${s.tags.map(t => `<span class="tag ${t === "TN Govt" ? "tn" : t === "Central Govt" ? "c" : ""}">${t}</span>`).join("")}</div>
+    ${s.link ? `<a class="btn ghost" target="_blank" rel="noopener" href="${s.link}">Visit official site</a>` : ""}</header>
+    <div class="cols"><div><h4>Who can get it</h4><ul>${s.who.map(x => `<li>${x}</li>`).join("")}</ul></div>
+    <div><h4>What you get</h4><ul>${s.get.map(x => `<li>${x}</li>`).join("")}</ul></div>
+    <div><h4>Documents</h4><ul>${s.docs.map(x => `<li>${x}</li>`).join("")}</ul></div></div>
+    <div class="how"><b>How to get it:</b> ${s.how}</div></article>`).join("");
+}
+chips.addEventListener("click", e => { const b = e.target.closest("button"); if (b) { cur = b.textContent; render(); } });
+render();
+</script>

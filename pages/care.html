@@ -1,0 +1,46 @@
+<!--Care Finder|Find government hospitals in Tamil Nadu that offer free haemoglobin testing and anaemia treatment.|<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+-->
+<main id="main">
+<div class="page-head"><div class="wrap">
+  <div class="crumb"><a href="index.html">Home</a> / Care Finder</div>
+  <h1>Get tested. <span class="hl">It's free.</span></h1>
+  <p>Every government health facility in Tamil Nadu does haemoglobin tests for free. Start at your nearest primary health centre or anganwadi. If they refer you on, these are the bigger government hospitals in each district.</p>
+</div></div>
+<div class="wrap">
+  <div class="facts">
+    <div><b>Primary health centres</b><p>Free Hb test, IFA tablets, deworming and antenatal checks. Your village health nurse (VHN) or ASHA can guide you.</p></div>
+    <div><b>Anganwadi centres</b><p>For children under 6, pregnant and breastfeeding women: IFA syrup, take-home nutrition and growth checks.</p></div>
+    <div><b>Call 104</b><p>Tamil Nadu's free health helpline for medical advice. For emergencies, call 108 for an ambulance.</p></div>
+  </div>
+  <div class="controls" style="margin-top:28px">
+    <label>District<select id="dist"><option value="">All districts</option></select></label>
+    <label>Search<input type="search" id="q" placeholder="Hospital or town"></label>
+  </div>
+  <div class="care">
+    <div class="list" id="list"></div>
+    <div><div id="map" style="height:640px"></div>
+    <p class="small muted" style="margin-top:10px">Map pins mark the hospital's town and are approximate. Use "Directions" to open the exact location in Google Maps. Districts without a medical college show their government headquarters hospital.</p></div>
+  </div>
+</div>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+const pin = L.divIcon({className: "", html: '<svg width="22" height="30" viewBox="0 0 24 32"><path d="M12 1S2 13.5 2 20a10 10 0 0 0 20 0C22 13.5 12 1 12 1Z" fill="#A4161A" stroke="#fff" stroke-width="2"/></svg>', iconSize: [22, 30], iconAnchor: [11, 28]});
+loadJSON("data/hospitals.json").then(H => {
+  const map = L.map("map", {scrollWheelZoom: false});
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {attribution: "© <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap</a> contributors", maxZoom: 19}).addTo(map);
+  const marks = H.map(h => L.marker([h.lat, h.lng], {icon: pin, title: h.name}).bindPopup(`<b>${h.name}</b><br>${h.district} district<br><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(h.name + ", Tamil Nadu")}">Directions</a>`).addTo(map));
+  map.fitBounds(L.featureGroup(marks).getBounds(), {padding: [20, 20]});
+  $("dist").innerHTML += [...new Set(H.map(h => h.district))].sort().map(d => `<option>${d}</option>`).join("");
+  function render() {
+    const d = $("dist").value, q = $("q").value.toLowerCase();
+    const show = H.map((h, i) => [h, i]).filter(([h]) => (!d || h.district === d) && (!q || (h.name + h.district).toLowerCase().includes(q)));
+    $("list").innerHTML = show.length ? show.map(([h, i]) => `<div class="item" data-i="${i}" tabindex="0"><b>${h.name}</b><div class="small muted">${h.district} district · Government</div><a class="small" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(h.name + ", Tamil Nadu")}">Directions</a></div>`).join("")
+      : `<div class="empty"><p>No hospital matches that search. Try a district name, or visit your nearest PHC.</p></div>`;
+    $("list").querySelectorAll(".item").forEach(el => el.onclick = () => { const m = marks[el.dataset.i]; map.setView(m.getLatLng(), 12); m.openPopup(); });
+    if (show.length) map.fitBounds(L.featureGroup(show.map(([, i]) => marks[i])).getBounds(), {padding: [40, 40], maxZoom: 11});
+  }
+  $("dist").onchange = render; $("q").oninput = render; render();
+});
+</script>

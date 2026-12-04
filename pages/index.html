@@ -1,0 +1,153 @@
+<!--TNDSP · Anaemia and vitamin deficiency in Tamil Nadu|District-by-district estimates of anaemia, iron and vitamin B12 deficiency in Tamil Nadu for 2026, plus where to get tested and what helps.|-->
+<main id="main">
+<section class="hero"><div class="wrap">
+  <div class="motif float" style="right:6%;top:70px" aria-hidden="true">Hb &lt; 12.0 g/dL</div>
+  <div class="motif float b" style="right:24%;top:150px" aria-hidden="true">
+    <svg width="74" height="44" viewBox="0 0 74 44" fill="none" stroke="#A4161A" stroke-width="1.4" opacity=".55"><ellipse cx="37" cy="22" rx="34" ry="19"/><ellipse cx="37" cy="22" rx="16" ry="7" stroke-dasharray="3 3"/></svg>
+    <span style="font-size:.85rem">red blood cell</span></div>
+  <div class="motif float c" style="right:5%;top:250px" aria-hidden="true">B<sub>12</sub> ≥ 203 pg/mL</div>
+  <div class="motif float" style="right:16%;top:360px" aria-hidden="true">
+    <svg width="150" height="86" viewBox="0 0 150 86" fill="none" stroke-width="1.2"><path d="M8 6v72h138" stroke="#A9A397"/><path d="M10 70C40 66 52 30 78 26s46 20 66 22" stroke="#A4161A" opacity=".6"/><text x="12" y="16" font-size="10" fill="#7A746A" stroke="none">Hb</text><text x="112" y="84" font-size="10" fill="#7A746A" stroke="none">age</text></svg></div>
+  <div class="motif float b" style="right:31%;top:430px" aria-hidden="true">ferritin &lt; 15 µg/L</div>
+
+  <p class="label rise">Tamil Nadu · 2026 estimates</p>
+  <h1 class="rise d1">Over a third of Tamil Nadu is <span class="hl">anaemic.</span></h1>
+  <p class="lede rise d2">Most people only find out by accident. Look up your district, see what the numbers mean, and find where to get a free blood test.</p>
+  <form class="search rise d3" action="atlas.html" role="search">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input name="q" list="homelist" placeholder="Your district, e.g. Madurai" aria-label="Find your district" autocomplete="off">
+    <datalist id="homelist"></datalist>
+    <button type="submit" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+  </form>
+  <div class="btn-row rise d3"><a class="btn primary" href="atlas.html">Open the atlas</a><span class="muted small">Free. No sign-up. Built on public survey data.</span></div>
+
+  <div class="row-head"><span class="label">Highest rates</span><a href="atlas.html">All 32 districts ↓</a></div>
+  <div class="tiles" id="tiles"></div>
+</div></section>
+
+<section class="cv" style="padding-top:20px"><div class="wrap">
+  <div class="sheet stat-sheet">
+    <div>
+      <p class="label">People with anaemia, 2026</p>
+      <div class="bign"><span id="bigN">27.1</span><small>million</small></div>
+      <p class="muted small" id="bigCI" style="margin-top:10px"></p>
+      <div class="minis">
+        <div><b id="ironN">—</b><span>iron deficient</span></div>
+        <div><b id="b12N">—</b><span>low vitamin B12*</span></div>
+        <div><b>43%</b><span>of TN children 1–4</span></div>
+      </div>
+    </div>
+    <div>
+      <div class="drop-grid" id="dropgrid" aria-hidden="true"></div>
+      <p>Each drop is one in twenty people aged one and over. The red ones have anaemia.</p>
+      <p class="small muted">Our estimate, built from ICMR's SAMPADA blood survey (2023–25). *B12 uses national rates. <a href="methodology.html">How we got these numbers</a></p>
+    </div>
+  </div>
+</div></section>
+
+<section class="cv"><div class="wrap story">
+  <div>
+    <p class="label">Why we started this</p>
+    <h2>We didn't know either.</h2>
+  </div>
+  <div>
+    <blockquote>Many of us on the founding team found out we had deficiencies shortly before we started TNDSP. We had no idea why we were dealing with fatigue and hair fall all day, until we went and got a blood test.</blockquote>
+    <p class="sign">The TNDSP founding team · <a href="about.html">Read more</a></p>
+  </div>
+</div></section>
+
+<section class="cv"><div class="wrap">
+  <p class="label" style="margin-bottom:22px">What to do about it</p>
+  <div class="steps">
+    <ol id="stepList">
+      <li data-i="0"><span class="n">1</span><h3><span class="hl manual">Test</span></h3><p>A free blood test at any PHC.</p></li>
+      <li data-i="1"><span class="n">2</span><h3><span class="hl manual">Treat</span></h3><p>Supplements and schemes that cost nothing.</p></li>
+      <li data-i="2"><span class="n">3</span><h3><span class="hl manual">Talk</span></h3><p>What to eat, and the myths to drop.</p></li>
+      <li data-i="3"><span class="n">4</span><h3><span class="hl manual">Track</span></h3><p>How your district is doing.</p></li>
+    </ol>
+    <div class="step-panels" id="stepPanels">
+      <div><div class="sheet">
+        <p class="label mob">1 · Test</p>
+        <h3>The test is quick and free.</h3>
+        <p>It's free at every primary health centre and government hospital in the state. Mild anaemia usually has no obvious signs, so the test is the only way to know.</p>
+        <table class="data" style="margin:18px 0">
+          <thead><tr><th>Example report</th><th>Result</th><th>Normal (woman)</th></tr></thead>
+          <tbody><tr><td>Haemoglobin</td><td style="color:var(--red)">10.6 g/dL ↓</td><td>12.0 or more</td></tr>
+          <tr><td>Ferritin</td><td style="color:var(--red)">9 µg/L ↓</td><td>15 or more</td></tr>
+          <tr><td>Vitamin B12</td><td>312 pg/mL</td><td>203 or more</td></tr></tbody>
+        </table>
+        <a class="btn ghost" href="care.html">Find a hospital near you</a>
+      </div></div>
+      <div><div class="sheet">
+        <p class="label mob">2 · Treat</p>
+        <h3>Most of the treatment is already free.</h3>
+        <p>Iron-folic acid tablets, deworming, school breakfast and maternity support are all government schemes. Plenty of families just don't know they qualify.</p>
+        <p style="margin:16px 0"><span class="tag c">Anemia Mukt Bharat</span><span class="tag tn">Muthulakshmi Reddy scheme</span><span class="tag tn">Kamarajar breakfast</span><span class="tag c">Fortified rice</span><span class="tag c">Deworming day</span></p>
+        <a class="btn ghost" href="schemes.html">See the schemes</a>
+      </div></div>
+      <div><div class="sheet">
+        <p class="label mob">3 · Talk</p>
+        <h3>Tea with lunch is quietly working against you.</h3>
+        <p>Our guide covers what iron, B12 and folate do, which everyday Tamil Nadu foods have them, and why tea with lunch works against you. It's in English and Tamil.</p>
+        <a class="btn ghost" href="guide.html">Read the guide</a>
+      </div></div>
+      <div><div class="sheet">
+        <p class="label mob">4 · Track</p>
+        <h3>Where it's worst.</h3>
+        <p class="small muted">Share of residents aged 1+ with anaemia, 2026 estimate.</p>
+        <div class="bars" id="topbars" style="margin:14px 0 18px"></div>
+        <a class="btn ghost" href="atlas.html">Open the atlas</a>
+      </div></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="cv" style="padding-top:20px"><div class="wrap">
+  <h2 style="margin-bottom:22px">Everything on the site</h2>
+  <div class="res">
+    <a href="guide.html"><b>Deficiency guide</b><span>Signs, tests, foods and myths. English and Tamil.</span></a>
+    <a href="care.html"><b>Care finder</b><span>39 government hospitals across the state.</span></a>
+    <a href="atlas.html"><b>TN data atlas</b><span>Cases and rates for all 32 census districts.</span></a>
+    <a href="schemes.html"><b>Support schemes</b><span>Who qualifies, what you get, how to apply.</span></a>
+  </div>
+  <div class="sources"><span>Data: ICMR–NIN SAMPADA 2023–25</span><span>NFHS-5 2019–21</span><span>Census 2011 and RGI projections</span></div>
+</div></section>
+</main>
+<script>
+const H = /*HOME_DATA*/;
+const DISTRICTS = ["Ariyalur","Chennai","Coimbatore","Cuddalore","Dharmapuri","Dindigul","Erode","Kancheepuram","Kanniyakumari","Karur","Krishnagiri","Madurai","Nagapattinam","Namakkal","Perambalur","Pudukkottai","Ramanathapuram","Salem","Sivaganga","Thanjavur","The Nilgiris","Theni","Thiruvallur","Thiruvarur","Thoothukkudi","Tiruchirappalli","Tirunelveli","Tiruppur","Tiruvannamalai","Vellore","Viluppuram","Virudhunagar","Chengalpattu","Tenkasi","Kallakurichi","Ranipet","Tirupathur","Mayiladuthurai"];
+document.getElementById("homelist").innerHTML = DISTRICTS.sort().map(d => `<option value="${d}">`).join("");
+document.getElementById("tiles").innerHTML = H.top.slice(0, 4).map(([d, r]) =>
+  `<a href="atlas.html#${encodeURIComponent(d)}"><b>${d}</b> <span class="mono">${r.toFixed(1)}%</span><span>of residents 1+</span></a>`).join("");
+const max = H.top[0][1];
+document.getElementById("topbars").innerHTML = H.top.map(([d, r]) =>
+  `<a class="bar-row" href="atlas.html#${encodeURIComponent(d)}"><span>${d}</span><span class="track"><span class="fill" style="width:0" data-w="${r / max * 100}"></span></span><span class="v">${r.toFixed(1)}%</span></a>`).join("");
+document.getElementById("bigCI").textContent = `Likely somewhere between ${(H.ci[0]/1e6).toFixed(1)} and ${(H.ci[1]/1e6).toFixed(1)} million.`;
+document.getElementById("ironN").textContent = (H.iron / 1e6).toFixed(1) + "M";
+document.getElementById("b12N").textContent = (H.b12 / 1e6).toFixed(1) + "M";
+const on = Math.round(H.cases / H.covered * 20);
+const grid = document.getElementById("dropgrid");
+grid.innerHTML = Array.from({length: 20}, () => `<span>${DROP}</span>`).join("");
+
+// reveal stats once, when the sheet scrolls into view
+const once = (el, fn, margin = "-10% 0px") => { if (!("IntersectionObserver" in window)) return fn();
+  const io = new IntersectionObserver(es => { if (es[0].isIntersecting) { io.disconnect(); fn(); } }, {rootMargin: margin}); io.observe(el); };
+once(grid, () => {
+  countUp(document.getElementById("bigN"), H.cases / 1e6, {decimals: 1});
+  [...grid.children].slice(0, on).forEach((s, i) => REDUCE ? s.classList.add("on") : setTimeout(() => s.classList.add("on"), 60 * i));
+});
+
+// sticky steps: highlight the step whose panel is in the middle of the screen
+const items = [...document.querySelectorAll("#stepList li")], panels = [...document.querySelectorAll("#stepPanels > div")];
+function activate(i) {
+  items.forEach((li, k) => { li.classList.toggle("active", k === i); li.querySelector(".hl").classList.toggle("on", k === i); });
+  panels.forEach((p, k) => p.classList.toggle("active", k === i));
+  if (i === 3) document.querySelectorAll("#topbars .fill").forEach(f => f.style.width = f.dataset.w + "%");
+}
+if ("IntersectionObserver" in window && matchMedia("(min-width: 861px)").matches) {
+  const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && activate(panels.indexOf(e.target))), {rootMargin: "-45% 0px -45% 0px"});
+  panels.forEach(p => io.observe(p));
+  items.forEach((li, i) => li.addEventListener("click", () => panels[i].scrollIntoView({behavior: REDUCE ? "auto" : "smooth", block: "center"})));
+  activate(0);
+} else { panels.forEach(p => p.classList.add("active")); document.querySelectorAll("#topbars .fill").forEach(f => f.style.width = f.dataset.w + "%"); }
+</script>
