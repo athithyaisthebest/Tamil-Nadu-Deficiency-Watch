@@ -58,7 +58,7 @@ def footer():
     <div><h3>Resources</h3><ul>{res}<li><a href="methodology.html">How we estimate</a></li></ul></div>
     <div><h3>Data</h3><ul><li><a href="data/district_estimates.csv">Download CSV</a></li><li><a href="https://github.com/athithyaisthebest/Tamil-Nadu-Deficiency-Watch">Code on GitHub</a></li></ul></div>
   </div>
-  <div class="legal">© {datetime.date.today().year} TNDSP. For awareness only, not medical advice. In an emergency call 108. Not affiliated with ICMR or the Government of Tamil Nadu.</div>
+  <div class="legal">© {datetime.date.today().year} TNDSP. All figures on this site are averages from our statistical model, not direct counts. For awareness only, not medical advice. In an emergency call 108. Not affiliated with ICMR or the Government of Tamil Nadu.</div>
 </div></footer>
 """
 

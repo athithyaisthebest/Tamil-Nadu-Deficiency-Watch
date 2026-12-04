@@ -19,7 +19,7 @@
     <datalist id="homelist"></datalist>
     <button type="submit" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
   </form>
-  <div class="btn-row rise d3"><a class="btn primary" href="atlas.html">Open the atlas</a><span class="muted small">Free. No sign-up. Built on public survey data.</span></div>
+  <div class="btn-row rise d3"><a class="btn primary" href="atlas.html">Open the atlas</a></div>
 
   <div class="row-head"><span class="label">Highest rates</span><a href="atlas.html">All 32 districts ↓</a></div>
   <div class="tiles" id="tiles"></div>
@@ -29,18 +29,17 @@
   <div class="sheet stat-sheet">
     <div>
       <p class="label">People with anaemia, 2026</p>
-      <div class="bign"><span id="bigN">27.1</span><small>million</small></div>
-      <p class="muted small" id="bigCI" style="margin-top:10px"></p>
+      <div class="bign"><span id="bigN">27.1</span><small>million*</small></div>
       <div class="minis">
         <div><b id="ironN">—</b><span>iron deficient</span></div>
-        <div><b id="b12N">—</b><span>low vitamin B12*</span></div>
+        <div><b id="b12N">—</b><span>low vitamin B12†</span></div>
         <div><b>43%</b><span>of TN children 1–4</span></div>
       </div>
     </div>
     <div>
       <div class="drop-grid" id="dropgrid" aria-hidden="true"></div>
       <p>Each drop is one in twenty people aged one and over. The red ones have anaemia.</p>
-      <p class="small muted">Our estimate, built from ICMR's SAMPADA blood survey (2023–25). *B12 uses national rates. <a href="methodology.html">How we got these numbers</a></p>
+      <p class="small muted">*All figures on this site are averages from our statistical model, built on ICMR's SAMPADA blood survey (2023–25). The real numbers could be somewhat higher or lower. †B12 uses national rates. <a href="methodology.html">How we got these numbers</a></p>
     </div>
   </div>
 </div></section>
@@ -122,7 +121,6 @@ document.getElementById("tiles").innerHTML = H.top.slice(0, 4).map(([d, r]) =>
 const max = H.top[0][1];
 document.getElementById("topbars").innerHTML = H.top.map(([d, r]) =>
   `<a class="bar-row" href="atlas.html#${encodeURIComponent(d)}"><span>${d}</span><span class="track"><span class="fill" style="width:0" data-w="${r / max * 100}"></span></span><span class="v">${r.toFixed(1)}%</span></a>`).join("");
-document.getElementById("bigCI").textContent = `Likely somewhere between ${(H.ci[0]/1e6).toFixed(1)} and ${(H.ci[1]/1e6).toFixed(1)} million.`;
 document.getElementById("ironN").textContent = (H.iron / 1e6).toFixed(1) + "M";
 document.getElementById("b12N").textContent = (H.b12 / 1e6).toFixed(1) + "M";
 const on = Math.round(H.cases / H.covered * 20);

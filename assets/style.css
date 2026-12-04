@@ -27,7 +27,8 @@ p{margin:0 0 1em;max-width:66ch;text-wrap:pretty}
 a{color:var(--red);text-underline-offset:3px;text-decoration-thickness:1px}
 a:hover{color:var(--red-deep)}
 :focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:2px}
-::selection{background:#F7B3AB}
+::selection{background:var(--marker);color:var(--ink)}
+::-moz-selection{background:var(--marker);color:var(--ink)}
 .wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
 .muted{color:var(--muted)} .small{font-size:.88rem}
 .label{font:600 .72rem var(--sans);letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
