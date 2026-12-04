@@ -240,7 +240,20 @@ function render() {
   const q = new URLSearchParams({section}); if (lang === "ta") q.set("lang", "ta");
   history.replaceState(null, "", "?" + q);
 }
-tabs.addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; section = b.dataset.s; render(); window.scrollTo({top: 0}); });
+tabs.addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  section = b.dataset.s; render();
+  // keep the tapped tab visible in the swipeable strip
+  const nb = tabs.querySelector(`button[data-s="${section}"]`);
+  if (tabs.scrollWidth > tabs.clientWidth) tabs.scrollTo({left: nb.offsetLeft - (tabs.clientWidth - nb.offsetWidth) / 2, behavior: REDUCE ? "auto" : "smooth"});
+  // if you were reading further down, jump to the start of the new section (just under the header and tabs)
+  const art = arts.find(a => a.dataset.section === section);
+  const head = document.querySelector(".site-head").offsetHeight;
+  const stickyTabs = getComputedStyle(tabs).position === "sticky" && matchMedia("(max-width:600px)").matches ? tabs.offsetHeight : 0;
+  const offset = head + stickyTabs + 12;
+  const top = art.getBoundingClientRect().top;
+  if (top < offset) window.scrollTo({top: scrollY + top - offset, behavior: "auto"});
+});
 langBtn.addEventListener("click", () => { lang = lang === "en" ? "ta" : "en"; try { localStorage.setItem("tndsp-lang", lang); } catch (e) {} render(); });
 render();
 </script>

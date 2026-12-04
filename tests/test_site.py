@@ -211,6 +211,16 @@ async def main():
         check(box["x"] >= 12 and box["x"] + box["width"] <= 378, f"phone guide: card inside margins ({box['x']:.0f}..{box['x']+box['width']:.0f})")
         await pg.tap('#tabs button[data-s="Myths"]'); await pg.wait_for_timeout(200)
         check(await pg.locator('article[data-section="Myths"]').is_visible(), "phone guide: tab tap switches section")
+        # guide tab tap after scrolling down keeps you at the section start, not the page top
+        await pg.goto(BASE + "guide.html", wait_until="networkidle")
+        await pg.evaluate("window.scrollTo(0, 1400)"); await pg.wait_for_timeout(200)
+        await pg.tap('#tabs button[data-s="Iron"]'); await pg.wait_for_timeout(400)
+        y = await pg.evaluate("scrollY"); at = await pg.evaluate("document.querySelector('article[data-section=Iron]').getBoundingClientRect().top")
+        tb = await pg.evaluate("document.getElementById('tabs').getBoundingClientRect().bottom")
+        check(y > 200 and at >= tb - 2 and at < tb + 40, f"phone guide: tab tap lands at section start (scrollY {y:.0f}, article top {at:.0f}, tabs bottom {tb:.0f})")
+        await pg.evaluate("window.scrollTo(0, 0)"); await pg.wait_for_timeout(100)
+        await pg.tap('#tabs button[data-s="B12"]'); await pg.wait_for_timeout(300)
+        check(await pg.evaluate("scrollY") < 5, "phone guide: tab tap at top of page doesn't jump")
         # atlas: table fits, map tap/rank tap brings panel into view
         await pg.goto(BASE + "atlas.html", wait_until="networkidle"); await pg.wait_for_timeout(400)
         ow = await pg.evaluate("(()=>{const t=document.querySelector('#panel table');const p=document.querySelector('#panel');return t.getBoundingClientRect().right-p.getBoundingClientRect().right})()")
