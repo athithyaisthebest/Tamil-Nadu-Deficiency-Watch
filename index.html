@@ -69,7 +69,7 @@ loadJSON("data/estimates.json").then(({summary, districts}) => {
   const top = [...districts].sort((a, b) => b.anaemia_rate - a.anaemia_rate).slice(0, 8);
   const max = top[0].anaemia_rate;
   document.getElementById("topbars").innerHTML = top.map(d =>
-    `<a class="bar-row" style="text-decoration:none;color:inherit" href="atlas.html#${encodeURIComponent(d.district)}"><span>${d.district}</span><span class="track"><span class="fill" style="display:block;width:${d.anaemia_rate / max * 100}%"></span></span><span class="v">${d.anaemia_rate}%</span></a>`).join("");
+    `<a class="bar-row" style="text-decoration:none;color:inherit" href="atlas.html#${encodeURIComponent(d.district)}"><span>${d.district}</span><span class="track"><span class="fill" style="display:block;width:${d.anaemia_rate / max * 100}%"></span></span><span class="v">${pct(d.anaemia_rate)}</span></a>`).join("");
 });
 </script>
 </body>

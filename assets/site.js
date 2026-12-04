@@ -63,6 +63,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 // helpers
 const fmt = (n) => Math.round(n).toLocaleString("en-IN");
+const pct = (v) => Number(v).toFixed(1) + "%";
 const fmtM = (n) => (n / 1e6).toFixed(1) + " million";
 const fmtL = (n) => n >= 1e7 ? (n / 1e7).toFixed(2) + " crore" : (n / 1e5).toFixed(1) + " lakh";
 const loadJSON = (u) => fetch(u).then((r) => r.json());

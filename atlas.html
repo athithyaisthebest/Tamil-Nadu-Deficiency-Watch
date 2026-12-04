@@ -111,26 +111,44 @@ function redraw() {
   const rows = [...E.districts].sort((a, b) => value(b) - value(a)), max = value(rows[0]);
   $("ranking").innerHTML = rows.map(d => `<div class="bar-row${d.district === sel ? " sel" : ""}" data-d="${d.district}" tabindex="0"><span>${d.district}</span><span class="track"><span class="fill" style="display:block;width:${value(d) / max * 100}%"></span></span><span class="v">${show(value(d))}</span></div>`).join("");
   $("ranking").querySelectorAll(".bar-row").forEach(r => { r.onclick = () => select(r.dataset.d); r.onkeydown = e => e.key === "Enter" && select(r.dataset.d); });
+  renderPanel();
 }
+let selAlias = null;
 function select(name, alias) {
-  sel = name; const d = E.districts.find(x => x.district === name); if (!d) return;
-  history.replaceState(null, "", "#" + encodeURIComponent(name)); redraw();
-  const aliases = Object.entries(NEWDIST).filter(([k, v]) => v === name && !["Villupuram","Nilgiris","Kanyakumari","Thoothukudi","Tuticorin","Trichy","Tiruvallur","Kanchipuram"].includes(k)).map(([k]) => k);
-  const rank = [...E.districts].sort((a, b) => b.anaemia_rate - a.anaemia_rate).findIndex(x => x.district === name) + 1;
+  if (!E.districts.some(x => x.district === name)) return;
+  sel = name; selAlias = alias || null;
+  history.replaceState(null, "", "#" + encodeURIComponent(name));
+  redraw();
+}
+const ALIAS_ONLY = ["Villupuram","Nilgiris","Kanyakumari","Thoothukudi","Tuticorin","Trichy","Tiruvallur","Kanchipuram"];
+function renderPanel() {
+  const name = sel, d = E.districts.find(x => x.district === name); if (!d) return;
+  const g = $("group").value, G = g === "all" ? null : d.groups[g];
+  const aliases = Object.entries(NEWDIST).filter(([k, v]) => v === name && !ALIAS_ONLY.includes(k)).map(([k]) => k);
+  const ranked = [...E.districts].sort((a, b) => value(b) - value(a));
+  const rank = ranked.findIndex(x => x.district === name) + 1;
+  const mLab = $("metric").selectedOptions[0].text.replace(/, everyone 1\+/, "").replace(/ \(.*\)$/, "").toLowerCase();
+  const stateRate = g === "all" ? E.summary.anaemia_cases / E.summary.covered_population * 100
+    : E.districts.reduce((s, x) => s + x.groups[g].cases, 0) / E.districts.reduce((s, x) => s + x.groups[g].population, 0) * 100;
+  const k = G
+    ? [[fmtL(G.cases), `${GROUP_LABEL[g].toLowerCase()} with anaemia (likely ${fmtL(G.cases_ci[0])} to ${fmtL(G.cases_ci[1])})`],
+       [pct(G.prevalence), `of ${fmtL(G.population)} ${GROUP_LABEL[g].toLowerCase()} (likely ${G.prevalence_ci[0].toFixed(1)}–${pct(G.prevalence_ci[1])}; state ${stateRate.toFixed(1)}%)`],
+       [fmtL(G.iron_cases), `with iron deficiency (${pct(G.iron_def)})`],
+       [fmtL(G.b12_cases), `with low vitamin B12 (${pct(G.b12_def)}, national-rate estimate)`]]
+    : [[fmtL(d.anaemia_cases), `people with anaemia (likely ${fmtL(d.anaemia_cases_ci[0])} to ${fmtL(d.anaemia_cases_ci[1])})`],
+       [pct(d.anaemia_rate), `of residents aged 1+ (state: ${stateRate.toFixed(1)}%)`],
+       [fmtL(d.iron_cases), "with iron deficiency"],
+       [fmtL(d.b12_cases), "with low vitamin B12 (national-rate estimate)"]];
   $("panel").innerHTML = `
-    ${alias ? `<p class="small" style="background:var(--blush);padding:8px 12px;border-radius:8px">${alias} was part of ${name} district in the 2011 Census. Its figures are included here.</p>` : ""}
+    ${selAlias ? `<p class="small" style="background:var(--blush);padding:8px 12px;border-radius:8px">${selAlias} was part of ${name} district in the 2011 Census. Its figures are included here.</p>` : ""}
     <h2>${name}</h2>
-    <p class="muted small">Population 2026 (est.): ${fmtL(d.population_2026)}${aliases.length ? ` · includes ${aliases.join(", ")}` : ""} · ranked ${rank} of 32 by anaemia rate</p>
-    <div class="kpis">
-      <div class="kpi"><b>${fmtL(d.anaemia_cases)}</b><span>people with anaemia (likely ${fmtL(d.anaemia_cases_ci[0])} to ${fmtL(d.anaemia_cases_ci[1])})</span></div>
-      <div class="kpi"><b>${d.anaemia_rate}%</b><span>of residents aged 1+ (state: ${(E.summary.anaemia_cases / E.summary.covered_population * 100).toFixed(1)}%)</span></div>
-      <div class="kpi"><b>${fmtL(d.iron_cases)}</b><span>with iron deficiency</span></div>
-      <div class="kpi"><b>${fmtL(d.b12_cases)}</b><span>with low vitamin B12 (national-rate estimate)</span></div>
-    </div>
+    <p class="muted small">Population 2026 (est.): ${fmtL(d.population_2026)}${aliases.length ? ` · includes ${aliases.join(", ")}` : ""}</p>
+    <p class="small" id="showing"><b>Showing:</b> ${g === "all" ? "all ages (1+)" : GROUP_LABEL[g]} · ranked ${rank} of 32 by ${mLab}</p>
+    <div class="kpis">${k.map(([b, t]) => `<div class="kpi"><b>${b}</b><span>${t}</span></div>`).join("")}</div>
     <table class="data"><thead><tr><th>Group</th><th>Anaemia</th><th>95% range</th><th>Cases</th><th>Iron def.</th></tr></thead><tbody>
-    ${POPG.map(k => { const G = d.groups[k]; return `<tr><td>${GROUP_LABEL[k]}</td><td>${G.prevalence}%</td><td>${G.prevalence_ci[0]}–${G.prevalence_ci[1]}%</td><td>${fmt(G.cases)}</td><td>${G.iron_def}%</td></tr>`; }).join("")}
+    ${POPG.map(x => { const R = d.groups[x]; return `<tr${x === g ? ' class="hl"' : ""}><td>${GROUP_LABEL[x]}</td><td>${pct(R.prevalence)}</td><td>${R.prevalence_ci[0].toFixed(1)}–${pct(R.prevalence_ci[1])}</td><td>${fmt(R.cases)}</td><td>${pct(R.iron_def)}</td></tr>`; }).join("")}
     </tbody></table>
-    <p class="small muted" style="margin-top:12px">NFHS-5 (2019–21) measured ${d.nfhs5.women}% anaemia among non-pregnant women here (finger-prick test); our model smooths this to ${d.nfhs5_smoothed.women}% before converting it to SAMPADA's more accurate venous-blood scale.</p>`;
+    <p class="small muted" style="margin-top:12px">NFHS-5 (2019–21) measured ${pct(d.nfhs5.women)} anaemia among non-pregnant women here (finger-prick test); our model smooths this to ${pct(d.nfhs5_smoothed.women)} before converting it to SAMPADA's more accurate venous-blood scale.</p>`;
 }
 function showTip(ev, d) { const t = $("tip"); t.style.display = "block"; t.innerHTML = `<b>${d.district}</b><br>${$("metric").selectedOptions[0].text.split(",")[0]}: ${show(value(d))}`; moveTip(ev); }
 function moveTip(ev) { const t = $("tip"); t.style.left = ev.clientX + 14 + "px"; t.style.top = ev.clientY + 14 + "px"; }
@@ -139,8 +157,8 @@ function drawCmp() {
   const G = ["child_12_59m","child_5_9","adol_girls","adol_boys","women_20_59","men_20_59","women_60p","men_60p"];
   const S = E.states;
   $("cmp").innerHTML = G.map(g => {
-    const dots = Object.entries(S).filter(([s]) => s !== "India" && s !== "Tamil Nadu").map(([s, v]) => `<span class="dot st" style="left:${v[g]}%" data-t="${s}: ${v[g]}%"></span>`).join("");
-    return `<span>${GROUP_LABEL[g]}</span><div class="lane">${dots}<span class="dot in" style="left:${S.India[g]}%" data-t="India: ${S.India[g]}%"></span><span class="dot tn" style="left:${S["Tamil Nadu"][g]}%" data-t="Tamil Nadu: ${S["Tamil Nadu"][g]}%"></span></div>`;
+    const dots = Object.entries(S).filter(([s]) => s !== "India" && s !== "Tamil Nadu").map(([s, v]) => `<span class="dot st" style="left:${v[g]}%" data-t="${s}: ${pct(v[g])}"></span>`).join("");
+    return `<span>${GROUP_LABEL[g]}</span><div class="lane">${dots}<span class="dot in" style="left:${S.India[g]}%" data-t="India: ${pct(S.India[g])}"></span><span class="dot tn" style="left:${S["Tamil Nadu"][g]}%" data-t="Tamil Nadu: ${pct(S["Tamil Nadu"][g])}"></span></div>`;
   }).join("") + `<span></span><div class="small muted" style="display:flex;justify-content:space-between"><span>0%</span><span>50%</span><span>100%</span></div>`;
   $("cmp").querySelectorAll(".dot").forEach(el => { el.onmouseenter = e => { $("tip").style.display = "block"; $("tip").textContent = el.dataset.t; moveTip(e); }; el.onmousemove = moveTip; el.onmouseleave = hideTip; });
 }
