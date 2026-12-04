@@ -24,9 +24,7 @@ HEAD = """<!DOCTYPE html>
 <body>
 """
 
-LOGO = ('<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2S5 15 5 22a11 11 0 0 0 22 0C27 15 16 2 16 2Z" fill="#A4161A"/>'
-        '<rect x="11" y="20" width="3" height="6" rx="1" fill="#FCFBF8"/><rect x="15.5" y="16" width="3" height="10" rx="1" fill="#FCFBF8"/>'
-        '<rect x="20" y="22" width="3" height="4" rx="1" fill="#FCFBF8"/></svg>')
+LOGO = '<img src="assets/logo.svg" alt="" width="22" height="22">'
 RES = [("guide.html", "Deficiency guide", "What anaemia, iron, B12 and folate actually are"),
        ("care.html", "Care finder", "Where to get a free blood test"),
        ("atlas.html", "TN data atlas", "Every district, in numbers"),

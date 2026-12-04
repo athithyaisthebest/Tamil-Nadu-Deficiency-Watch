@@ -48,7 +48,7 @@ section{padding:88px 0}
 .site-head .wrap{display:flex;align-items:center;gap:20px;height:60px}
 .brand{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--ink);font:400 1.35rem/1 var(--serif);letter-spacing:-.01em}
 .brand:hover{color:var(--ink)}
-.brand svg{width:22px;height:22px}
+.brand svg,.brand img{width:22px;height:22px}
 .brand small{display:none}
 .nav{margin-left:auto;display:flex;gap:2px;align-items:center}
 .nav a,.nav .dd>button{font:500 .95rem var(--sans);color:var(--ink-2);text-decoration:none;background:none;border:0;padding:8px 12px;border-radius:var(--radius);cursor:pointer;transition:color .15s,background-color .15s}
