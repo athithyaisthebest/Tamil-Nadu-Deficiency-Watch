@@ -1,0 +1,8082 @@
+{
+ "summary": {
+  "state_population_2026": 77582000,
+  "covered_population": 76682049,
+  "anaemia_cases": 27149732,
+  "anaemia_cases_ci": [
+   25318976,
+   29216091
+  ],
+  "iron_cases": 12521567,
+  "b12_cases": 42955140,
+  "folate_cases": 6279331,
+  "by_group": {
+   "child_12_59m": 1558713,
+   "child_5_9": 1085062,
+   "adol_girls": 1848478,
+   "adol_boys": 837341,
+   "women_20_59": 10919961,
+   "men_20_59": 3894437,
+   "women_60p": 3508230,
+   "men_60p": 2702023,
+   "pregnant": 283168,
+   "lactating": 512323
+  }
+ },
+ "districts": [
+  {
+   "district": "Ariyalur",
+   "census_code": 15,
+   "population_2026": 811762,
+   "urban_share": 0.119,
+   "nfhs5": {
+    "child": 62.0,
+    "women": 62.4,
+    "girls": 58.8
+   },
+   "nfhs5_smoothed": {
+    "child": 61.2,
+    "women": 61.8,
+    "girls": 56.2
+   },
+   "groups": {
+    "child_12_59m": {
+     "prevalence": 47.4,
+     "prevalence_ci": [
+      39.1,
+      55.8
+     ],
+     "iron_def": 24.7,
+     "b12_def": 37.0,
+     "folate_def": 9.6,
+     "population": 40148,
+     "cases": 19024,
+     "cases_ci": [
+      15702,
+      22400
+     ],
+     "iron_cases": 9917,
+     "b12_cases": 14855,
+     "folate_cases": 3854
+    },
+    "child_5_9": {
+     "prevalence": 25.8,
+     "prevalence_ci": [
+      18.5,
+      34.2
+     ],
+     "iron_def": 17.0,
+     "b12_def": 45.7,
+     "folate_def": 10.0,
+     "population": 54511,
+     "cases": 14057,
+     "cases_ci": [
+      10079,
+      18649
+     ],
+     "iron_cases": 9267,
+     "b12_cases": 24912,
+     "folate_cases": 5451
+    },
+    "adol_girls": {
+     "prevalence": 40.5,
+     "prevalence_ci": [
+      34.6,
+      46.7
+     ],
+     "iron_def": 34.6,
+     "b12_def": 65.9,
+     "folate_def": 8.3,
+     "population": 57426,
+     "cases": 23253,
+     "cases_ci": [
+      19845,
+      26818
+     ],
+     "iron_cases": 19869,
+     "b12_cases": 37843,
+     "folate_cases": 4766
+    },
+    "adol_boys": {
+     "prevalence": 17.8,
+     "prevalence_ci": [
+      12.6,
+      24.6
+     ],
+     "iron_def": 9.2,
+     "b12_def": 65.7,
+     "folate_def": 5.6,
+     "population": 60250,
+     "cases": 10739,
+     "cases_ci": [
+      7577,
+      14818
+     ],
+     "iron_cases": 5543,
+     "b12_cases": 39584,
+     "folate_cases": 3374
+    },
+    "women_20_59": {
+     "prevalence": 56.2,
+     "prevalence_ci": [
+      50.2,
+      62.1
+     ],
+     "iron_def": 33.0,
+     "b12_def": 54.4,
+     "folate_def": 5.5,
+     "population": 217225,
+     "cases": 122100,
+     "cases_ci": [
+      109153,
+      134904
+     ],
+     "iron_cases": 71684,
+     "b12_cases": 118171,
+     "folate_cases": 11947
+    },
+    "wra_15_49": {
+     "prevalence": 57.7,
+     "prevalence_ci": [
+      52.0,
+      63.4
+     ],
+     "iron_def": 34.7,
+     "b12_def": 56.9,
+     "folate_def": 5.6
+    },
+    "men_20_59": {
+     "prevalence": 19.8,
+     "prevalence_ci": [
+      13.8,
+      28.1
+     ],
+     "iron_def": 3.2,
+     "b12_def": 58.5,
+     "folate_def": 6.3,
+     "population": 230171,
+     "cases": 45603,
+     "cases_ci": [
+      31670,
+      64670
+     ],
+     "iron_cases": 7365,
+     "b12_cases": 134650,
+     "folate_cases": 14501
+    },
+    "women_60p": {
+     "prevalence": 58.0,
+     "prevalence_ci": [
+      52.9,
+      63.2
+     ],
+     "iron_def": 9.1,
+     "b12_def": 41.6,
+     "folate_def": 5.0,
+     "population": 66427,
+     "cases": 38513,
+     "cases_ci": [
+      35155,
+      41990
+     ],
+     "iron_cases": 6045,
+     "b12_cases": 27634,
+     "folate_cases": 3321
+    },
+    "men_60p": {
+     "prevalence": 50.1,
+     "prevalence_ci": [
+      39.2,
+      61.3
+     ],
+     "iron_def": 5.2,
+     "b12_def": 46.6,
+     "folate_def": 5.4,
+     "population": 58907,
+     "cases": 29505,
+     "cases_ci": [
+      23068,
+      36085
+     ],
+     "iron_cases": 3063,
+     "b12_cases": 27451,
+     "folate_cases": 3181
+    },
+    "pregnant": {
+     "prevalence": 45.3,
+     "prevalence_ci": [
+      38.0,
+      52.7
+     ],
+     "iron_def": 30.1,
+     "b12_def": 62.2,
+     "folate_def": 3.0,
+     "population": 7139,
+     "cases": 3235,
+     "cases_ci": [
+      2715,
+      3764
+     ],
+     "iron_cases": 2149,
+     "b12_cases": 4441,
+     "folate_cases": 214
+    },
+    "lactating": {
+     "prevalence": 59.8,
+     "prevalence_ci": [
+      53.0,
+      66.6
+     ],
+     "iron_def": 27.1,
+     "b12_def": 51.4,
+     "folate_def": 4.4,
+     "population": 9519,
+     "cases": 5696,
+     "cases_ci": [
+      5048,
+      6342
+     ],
+     "iron_cases": 2580,
+     "b12_cases": 4893,
+     "folate_cases": 419
+    }
+   },
+   "covered_population": 801725,
+   "anaemia_cases": 311725,
+   "anaemia_cases_ci": [
+    289833,
+    336185
+   ],
+   "anaemia_rate": 38.9,
+   "iron_cases": 137482,
+   "b12_cases": 434434,
+   "folate_cases": 51028
+  },
+  {
+   "district": "Chennai",
+   "census_code": 2,
+   "population_2026": 4996779,
+   "urban_share": 1.0,
+   "nfhs5": {
+    "child": 55.3,
+    "women": 50.5,
+    "girls": 52.8
+   },
+   "nfhs5_smoothed": {
+    "child": 54.9,
+    "women": 50.3,
+    "girls": 51.0
+   },
+   "groups": {
+    "child_12_59m": {
+     "prevalence": 41.6,
+     "prevalence_ci": [
+      33.7,
+      49.7
+     ],
+     "iron_def": 22.9,
+     "b12_def": 38.1,
+     "folate_def": 10.2,
+     "population": 198587,
+     "cases": 82599,
+     "cases_ci": [
+      66884,
+      98787
+     ],
+     "iron_cases": 45476,
+     "b12_cases": 75662,
+     "folate_cases": 20256
+    },
+    "child_5_9": {
+     "prevalence": 20.7,
+     "prevalence_ci": [
+      14.7,
+      27.8
+     ],
+     "iron_def": 16.5,
+     "b12_def": 51.0,
+     "folate_def": 11.9,
+     "population": 269633,
+     "cases": 55756,
+     "cases_ci": [
+      39651,
+      74828
+     ],
+     "iron_cases": 44490,
+     "b12_cases": 137513,
+     "folate_cases": 32086
+    },
+    "adol_girls": {
+     "prevalence": 34.0,
+     "prevalence_ci": [
+      28.7,
+      39.5
+     ],
+     "iron_def": 32.7,
+     "b12_def": 61.7,
+     "folate_def": 10.8,
+     "population": 284048,
+     "cases": 96490,
+     "cases_ci": [
+      81624,
+      112255
+     ],
+     "iron_cases": 92884,
+     "b12_cases": 175258,
+     "folate_cases": 30677
+    },
+    "adol_boys": {
+     "prevalence": 14.5,
+     "prevalence_ci": [
+      10.3,
+      20.0
+     ],
+     "iron_def": 8.6,
+     "b12_def": 68.6,
+     "folate_def": 10.4,
+     "population": 298018,
+     "cases": 43255,
+     "cases_ci": [
+      30750,
+      59536
+     ],
+     "iron_cases": 25630,
+     "b12_cases": 204440,
+     "folate_cases": 30994
+    },
+    "women_20_59": {
+     "prevalence": 49.4,
+     "prevalence_ci": [
+      43.7,
+      54.9
+     ],
+     "iron_def": 30.9,
+     "b12_def": 58.3,
+     "folate_def": 9.2,
+     "population": 1436221,
+     "cases": 709699,
+     "cases_ci": [
+      628194,
+      788786
+     ],
+     "iron_cases": 443792,
+     "b12_cases": 837317,
+     "folate_cases": 132132
+    },
+    "wra_15_49": {
+     "prevalence": 50.8,
+     "prevalence_ci": [
+      45.2,
+      56.5
+     ],
+     "iron_def": 32.4,
+     "b12_def": 59.6,
+     "folate_def": 9.6
+    },
+    "men_20_59": {
+     "prevalence": 16.2,
+     "prevalence_ci": [
+      11.2,
+      23.1
+     ],
+     "iron_def": 3.0,
+     "b12_def": 69.0,
+     "folate_def": 13.6,
+     "population": 1521815,
+     "cases": 247285,
+     "cases_ci": [
+      171153,
+      351971
+     ],
+     "iron_cases": 45654,
+     "b12_cases": 1050053,
+     "folate_cases": 206967
+    },
+    "women_60p": {
+     "prevalence": 52.4,
+     "prevalence_ci": [
+      47.6,
+      56.8
+     ],
+     "iron_def": 8.4,
+     "b12_def": 38.1,
+     "folate_def": 4.1,
+     "population": 439195,
+     "cases": 229966,
+     "cases_ci": [
+      209010,
+      249504
+     ],
+     "iron_cases": 36892,
+     "b12_cases": 167333,
+     "folate_cases": 18007
+    },
+    "men_60p": {
+     "prevalence": 45.6,
+     "prevalence_ci": [
+      35.0,
+      56.5
+     ],
+     "iron_def": 4.9,
+     "b12_def": 48.6,
+     "folate_def": 14.6,
+     "population": 389475,
+     "cases": 177537,
+     "cases_ci": [
+      136323,
+      219959
+     ],
+     "iron_cases": 19084,
+     "b12_cases": 189285,
+     "folate_cases": 56863
+    },
+    "pregnant": {
+     "prevalence": 38.6,
+     "prevalence_ci": [
+      32.1,
+      45.5
+     ],
+     "iron_def": 28.2,
+     "b12_def": 65.8,
+     "folate_def": 2.5,
+     "population": 47203,
+     "cases": 18211,
+     "cases_ci": [
+      15171,
+      21479
+     ],
+     "iron_cases": 13311,
+     "b12_cases": 31059,
+     "folate_cases": 1180
+    },
+    "lactating": {
+     "prevalence": 53.0,
+     "prevalence_ci": [
+      46.1,
+      59.8
+     ],
+     "iron_def": 25.2,
+     "b12_def": 55.2,
+     "folate_def": 8.4,
+     "population": 62937,
+     "cases": 33387,
+     "cases_ci": [
+      29019,
+      37621
+     ],
+     "iron_cases": 15860,
+     "b12_cases": 34741,
+     "folate_cases": 5287
+    }
+   },
+   "covered_population": 4947132,
+   "anaemia_cases": 1694185,
+   "anaemia_cases_ci": [
+    1568406,
+    1838725
+   ],
+   "anaemia_rate": 34.2,
+   "iron_cases": 783073,
+   "b12_cases": 2902661,
+   "folate_cases": 534449
+  },
+  {
+   "district": "Coimbatore",
+   "census_code": 31,
+   "population_2026": 3718546,
+   "urban_share": 0.757,
+   "nfhs5": {
+    "child": 37.8,
+    "women": 48.8,
+    "girls": 51.4
+   },
+   "nfhs5_smoothed": {
+    "child": 41.7,
+    "women": 49.1,
+    "girls": 51.4
+   },
+   "groups": {
+    "child_12_59m": {
+     "prevalence": 41.0,
+     "prevalence_ci": [
+      32.9,
+      49.0
+     ],
+     "iron_def": 22.8,
+     "b12_def": 37.8,
+     "folate_def": 10.0,
+     "population": 158460,
+     "cases": 64977,
+     "cases_ci": [
+      52100,
+      77718
+     ],
+     "iron_cases": 36129,
+     "b12_cases": 59898,
+     "folate_cases": 15846
+    },
+    "child_5_9": {
+     "prevalence": 20.2,
+     "prevalence_ci": [
+      14.3,
+      27.5
+     ],
+     "iron_def": 16.4,
+     "b12_def": 49.5,
+     "folate_def": 11.4,
+     "population": 215150,
+     "cases": 43452,
+     "cases_ci": [
+      30673,
+      59179
+     ],
+     "iron_cases": 35285,
+     "b12_cases": 106499,
+     "folate_cases": 24527
+    },
+    "adol_girls": {
+     "prevalence": 33.3,
+     "prevalence_ci": [
+      28.0,
+      39.0
+     ],
+     "iron_def": 32.6,
+     "b12_def": 62.9,
+     "folate_def": 10.1,
+     "population": 226652,
+     "cases": 75531,
+     "cases_ci": [
+      63562,
+      88311
+     ],
+     "iron_cases": 73889,
+     "b12_cases": 142564,
+     "folate_cases": 22892
+    },
+    "adol_boys": {
+     "prevalence": 14.2,
+     "prevalence_ci": [
+      10.0,
+      19.6
+     ],
+     "iron_def": 8.6,
+     "b12_def": 67.8,
+     "folate_def": 9.1,
+     "population": 237799,
+     "cases": 33775,
+     "cases_ci": [
+      23895,
+      46544
+     ],
+     "iron_cases": 20451,
+     "b12_cases": 161228,
+     "folate_cases": 21640
+    },
+    "women_20_59": {
+     "prevalence": 48.7,
+     "prevalence_ci": [
+      43.0,
+      54.4
+     ],
+     "iron_def": 30.7,
+     "b12_def": 57.2,
+     "folate_def": 8.2,
+     "population": 1047031,
+     "cases": 510005,
+     "cases_ci": [
+      449750,
+      569137
+     ],
+     "iron_cases": 321438,
+     "b12_cases": 598902,
+     "folate_cases": 85857
+    },
+    "wra_15_49": {
+     "prevalence": 50.1,
+     "prevalence_ci": [
+      44.4,
+      55.6
+     ],
+     "iron_def": 32.2,
+     "b12_def": 58.8,
+     "folate_def": 8.5
+    },
+    "men_20_59": {
+     "prevalence": 15.9,
+     "prevalence_ci": [
+      11.0,
+      22.8
+     ],
+     "iron_def": 3.0,
+     "b12_def": 66.1,
+     "folate_def": 11.6,
+     "population": 1109430,
+     "cases": 176538,
+     "cases_ci": [
+      121825,
+      252657
+     ],
+     "iron_cases": 33283,
+     "b12_cases": 733334,
+     "folate_cases": 128694
+    },
+    "women_60p": {
+     "prevalence": 51.8,
+     "prevalence_ci": [
+      47.0,
+      56.2
+     ],
+     "iron_def": 8.3,
+     "b12_def": 39.1,
+     "folate_def": 4.3,
+     "population": 320181,
+     "cases": 165774,
+     "cases_ci": [
+      150326,
+      179984
+     ],
+     "iron_cases": 26575,
+     "b12_cases": 125191,
+     "folate_cases": 13768
+    },
+    "men_60p": {
+     "prevalence": 45.1,
+     "prevalence_ci": [
+      34.5,
+      55.9
+     ],
+     "iron_def": 4.8,
+     "b12_def": 48.0,
+     "folate_def": 12.0,
+     "population": 283934,
+     "cases": 128116,
+     "cases_ci": [
+      97826,
+      158799
+     ],
+     "iron_cases": 13629,
+     "b12_cases": 136288,
+     "folate_cases": 34072
+    },
+    "pregnant": {
+     "prevalence": 37.9,
+     "prevalence_ci": [
+      31.3,
+      44.8
+     ],
+     "iron_def": 28.0,
+     "b12_def": 64.8,
+     "folate_def": 2.6,
+     "population": 34412,
+     "cases": 13044,
+     "cases_ci": [
+      10769,
+      15421
+     ],
+     "iron_cases": 9635,
+     "b12_cases": 22299,
+     "folate_cases": 895
+    },
+    "lactating": {
+     "prevalence": 52.3,
+     "prevalence_ci": [
+      45.4,
+      58.9
+     ],
+     "iron_def": 25.0,
+     "b12_def": 54.2,
+     "folate_def": 7.3,
+     "population": 45882,
+     "cases": 24012,
+     "cases_ci": [
+      20826,
+      27037
+     ],
+     "iron_cases": 11471,
+     "b12_cases": 24868,
+     "folate_cases": 3349
+    }
+   },
+   "covered_population": 3678931,
+   "anaemia_cases": 1235224,
+   "anaemia_cases_ci": [
+    1142949,
+    1339823
+   ],
+   "anaemia_rate": 33.6,
+   "iron_cases": 581785,
+   "b12_cases": 2111071,
+   "folate_cases": 351540
+  },
+  {
+   "district": "Cuddalore",
+   "census_code": 16,
+   "population_2026": 2802222,
+   "urban_share": 0.344,
+   "nfhs5": {
+    "child": 64.8,
+    "women": 58.6,
+    "girls": 55.6
+   },
+   "nfhs5_smoothed": {
+    "child": 63.5,
+    "women": 58.3,
+    "girls": 53.8
+   },
+   "groups": {
+    "child_12_59m": {
+     "prevalence": 45.5,
+     "prevalence_ci": [
+      37.4,
+      54.0
+     ],
+     "iron_def": 24.2,
+     "b12_def": 37.2,
+     "folate_def": 9.7,
+     "population": 141686,
+     "cases": 64522,
+     "cases_ci": [
+      52957,
+      76451
+     ],
+     "iron_cases": 34288,
+     "b12_cases": 52707,
+     "folate_cases": 13744
+    },
+    "child_5_9": {
+     "prevalence": 24.1,
+     "prevalence_ci": [
+      17.1,
+      32.3
+     ],
+     "iron_def": 16.9,
+     "b12_def": 47.1,
+     "folate_def": 10.5,
+     "population": 192375,
+     "cases": 46339,
+     "cases_ci": [
+      32975,
+      62208
+     ],
+     "iron_cases": 32511,
+     "b12_cases": 90609,
+     "folate_cases": 20199
+    },
+    "adol_girls": {
+     "prevalence": 38.4,
+     "prevalence_ci": [
+      32.8,
+      44.5
+     ],
+     "iron_def": 34.0,
+     "b12_def": 64.8,
+     "folate_def": 9.0,
+     "population": 202660,
+     "cases": 77782,
+     "cases_ci": [
+      66463,
+      90201
+     ],
+     "iron_cases": 68904,
+     "b12_cases": 131323,
+     "folate_cases": 18239
+    },
+    "adol_boys": {
+     "prevalence": 16.7,
+     "prevalence_ci": [
+      11.8,
+      22.8
+     ],
+     "iron_def": 9.0,
+     "b12_def": 66.4,
+     "folate_def": 6.9,
+     "population": 212627,
+     "cases": 35547,
+     "cases_ci": [
+      25143,
+      48563
+     ],
+     "iron_cases": 19136,
+     "b12_cases": 141184,
+     "folate_cases": 14671
+    },
+    "women_20_59": {
+     "prevalence": 54.1,
+     "prevalence_ci": [
+      48.3,
+      59.8
+     ],
+     "iron_def": 32.4,
+     "b12_def": 55.4,
+     "folate_def": 6.4,
+     "population": 743552,
+     "cases": 402066,
+     "cases_ci": [
+      358852,
+      444463
+     ],
+     "iron_cases": 240911,
+     "b12_cases": 411928,
+     "folate_cases": 47587
+    },
+    "wra_15_49": {
+     "prevalence": 55.5,
+     "prevalence_ci": [
+      49.9,
+      61.2
+     ],
+     "iron_def": 34.0,
+     "b12_def": 57.6,
+     "folate_def": 6.6
+    },
+    "men_20_59": {
+     "prevalence": 18.6,
+     "prevalence_ci": [
+      13.0,
+      26.2
+     ],
+     "iron_def": 3.2,
+     "b12_def": 61.2,
+     "folate_def": 8.2,
+     "population": 787866,
+     "cases": 146752,
+     "cases_ci": [
+      102303,
+      206647
+     ],
+     "iron_cases": 25212,
+     "b12_cases": 482174,
+     "folate_cases": 64605
+    },
+    "women_60p": {
+     "prevalence": 56.2,
+     "prevalence_ci": [
+      51.5,
+      60.9
+     ],
+     "iron_def": 8.9,
+     "b12_def": 40.7,
+     "folate_def": 4.8,
+     "population": 227378,
+     "cases": 127824,
+     "cases_ci": [
+      117200,
+      138474
+     ],
+     "iron_cases": 20237,
+     "b12_cases": 92543,
+     "folate_cases": 10914
+    },
+    "men_60p": {
+     "prevalence": 48.7,
+     "prevalence_ci": [
+      37.8,
+      59.3
+     ],
+     "iron_def": 5.1,
+     "b12_def": 47.1,
+     "folate_def": 7.7,
+     "population": 201637,
+     "cases": 98116,
+     "cases_ci": [
+      76201,
+      119548
+     ],
+     "iron_cases": 10283,
+     "b12_cases": 94971,
+     "folate_cases": 15526
+    },
+    "pregnant": {
+     "prevalence": 43.2,
+     "prevalence_ci": [
+      36.4,
+      50.3
+     ],
+     "iron_def": 29.5,
+     "b12_def": 63.1,
+     "folate_def": 2.9,
+     "population": 24438,
+     "cases": 10545,
+     "cases_ci": [
+      8886,
+      12284
+     ],
+     "iron_cases": 7209,
+     "b12_cases": 15420,
+     "folate_cases": 709
+    },
+    "lactating": {
+     "prevalence": 57.7,
+     "prevalence_ci": [
+      50.9,
+      64.1
+     ],
+     "iron_def": 26.5,
+     "b12_def": 52.4,
+     "folate_def": 5.4,
+     "population": 32583,
+     "cases": 18808,
+     "cases_ci": [
+      16600,
+      20895
+     ],
+     "iron_cases": 8635,
+     "b12_cases": 17074,
+     "folate_cases": 1760
+    }
+   },
+   "covered_population": 2766801,
+   "anaemia_cases": 1028300,
+   "anaemia_cases_ci": [
+    958887,
+    1109120
+   ],
+   "anaemia_rate": 37.2,
+   "iron_cases": 467326,
+   "b12_cases": 1529933,
+   "folate_cases": 207954
+  },
+  {
+   "district": "Dharmapuri",
+   "census_code": 29,
+   "population_2026": 1620356,
+   "urban_share": 0.187,
+   "nfhs5": {
+    "child": 54.2,
+    "women": 42.0,
+    "girls": 31.9
+   },
+   "nfhs5_smoothed": {
+    "child": 55.0,
+    "women": 43.2,
+    "girls": 41.5
+   },
+   "groups": {
+    "child_12_59m": {
+     "prevalence": 38.2,
+     "prevalence_ci": [
+      30.1,
+      46.5
+     ],
+     "iron_def": 21.9,
+     "b12_def": 37.0,
+     "folate_def": 9.6,
+     "population": 85148,
+     "cases": 32486,
+     "cases_ci": [
+      25616,
+      39607
+     ],
+     "iron_cases": 18647,
+     "b12_cases": 31505,
+     "folate_cases": 8174
+    },
+    "child_5_9": {
+     "prevalence": 17.9,
+     "prevalence_ci": [
+      12.3,
+      24.9
+     ],
+     "iron_def": 16.2,
+     "b12_def": 46.1,
+     "folate_def": 10.1,
+     "population": 115611,
+     "cases": 20745,
+     "cases_ci": [
+      14272,
+      28794
+     ],
+     "iron_cases": 18729,
+     "b12_cases": 53297,
+     "folate_cases": 11677
+    },
+    "adol_girls": {
+     "prevalence": 30.2,
+     "prevalence_ci": [
+      25.0,
+      35.9
+     ],
+     "iron_def": 31.7,
+     "b12_def": 65.6,
+     "folate_def": 8.5,
+     "population": 121791,
+     "cases": 36836,
+     "cases_ci": [
+      30399,
+      43749
+     ],
+     "iron_cases": 38608,
+     "b12_cases": 79895,
+     "folate_cases": 10352
+    },
+    "adol_boys": {
+     "prevalence": 12.8,
+     "prevalence_ci": [
+      8.9,
+      18.0
+     ],
+     "iron_def": 8.3,
+     "b12_def": 65.9,
+     "folate_def": 6.0,
+     "population": 127781,
+     "cases": 16296,
+     "cases_ci": [
+      11364,
+      22984
+     ],
+     "iron_cases": 10606,
+     "b12_cases": 84208,
+     "folate_cases": 7667
+    },
+    "women_20_59": {
+     "prevalence": 45.3,
+     "prevalence_ci": [
+      39.0,
+      51.3
+     ],
+     "iron_def": 29.6,
+     "b12_def": 54.7,
+     "folate_def": 5.8,
+     "population": 423379,
+     "cases": 191594,
+     "cases_ci": [
+      165006,
+      217239
+     ],
+     "iron_cases": 125320,
+     "b12_cases": 231588,
+     "folate_cases": 24556
+    },
+    "wra_15_49": {
+     "prevalence": 46.6,
+     "prevalence_ci": [
+      40.3,
+      52.6
+     ],
+     "iron_def": 31.1,
+     "b12_def": 57.1,
+     "folate_def": 5.9
+    },
+    "men_20_59": {
+     "prevalence": 14.3,
+     "prevalence_ci": [
+      9.7,
+      20.8
+     ],
+     "iron_def": 2.9,
+     "b12_def": 59.3,
+     "folate_def": 6.8,
+     "population": 448611,
+     "cases": 64314,
+     "cases_ci": [
+      43588,
+      93480
+     ],
+     "iron_cases": 13010,
+     "b12_cases": 266026,
+     "folate_cases": 30506
+    },
+    "women_60p": {
+     "prevalence": 48.9,
+     "prevalence_ci": [
+      43.0,
+      54.3
+     ],
+     "iron_def": 8.0,
+     "b12_def": 41.4,
+     "folate_def": 4.9,
+     "population": 129469,
+     "cases": 63294,
+     "cases_ci": [
+      55654,
+      70334
+     ],
+     "iron_cases": 10357,
+     "b12_cases": 53600,
+     "folate_cases": 6344
+    },
+    "men_60p": {
+     "prevalence": 42.9,
+     "prevalence_ci": [
+      32.2,
+      53.9
+     ],
+     "iron_def": 4.7,
+     "b12_def": 46.7,
+     "folate_def": 6.1,
+     "population": 114812,
+     "cases": 49209,
+     "cases_ci": [
+      36942,
+      61908
+     ],
+     "iron_cases": 5396,
+     "b12_cases": 53617,
+     "folate_cases": 7004
+    },
+    "pregnant": {
+     "prevalence": 34.7,
+     "prevalence_ci": [
+      28.2,
+      41.7
+     ],
+     "iron_def": 27.1,
+     "b12_def": 62.5,
+     "folate_def": 3.0,
+     "population": 13915,
+     "cases": 4822,
+     "cases_ci": [
+      3923,
+      5807
+     ],
+     "iron_cases": 3771,
+     "b12_cases": 8697,
+     "folate_cases": 417
+    },
+    "lactating": {
+     "prevalence": 48.8,
+     "prevalence_ci": [
+      41.8,
+      55.9
+     ],
+     "iron_def": 24.0,
+     "b12_def": 51.7,
+     "folate_def": 4.7,
+     "population": 18553,
+     "cases": 9057,
+     "cases_ci": [
+      7753,
+      10369
+     ],
+     "iron_cases": 4453,
+     "b12_cases": 9592,
+     "folate_cases": 872
+    }
+   },
+   "covered_population": 1599069,
+   "anaemia_cases": 488652,
+   "anaemia_cases_ci": [
+    451525,
+    532114
+   ],
+   "anaemia_rate": 30.6,
+   "iron_cases": 248897,
+   "b12_cases": 872025,
+   "folate_cases": 107569
+  },
+  {
+   "district": "Dindigul",
+   "census_code": 11,
+   "population_2026": 2322475,
+   "urban_share": 0.378,
+   "nfhs5": {
+    "child": 50.2,
+    "women": 42.9,
+    "girls": 41.4
+   },
+   "nfhs5_smoothed": {
+    "child": 52.1,
+    "women": 44.2,
+    "girls": 47.1
+   },
+   "groups": {
+    "child_12_59m": {
+     "prevalence": 38.6,
+     "prevalence_ci": [
+      30.6,
+      47.0
+     ],
+     "iron_def": 22.0,
+     "b12_def": 37.3,
+     "folate_def": 9.8,
+     "population": 125121,
+     "cases": 48315,
+     "cases_ci": [
+      38318,
+      58793
+     ],
+     "iron_cases": 27527,
+     "b12_cases": 46670,
+     "folate_cases": 12262
+    },
+    "child_5_9": {
+     "prevalence": 18.3,
+     "prevalence_ci": [
+      12.6,
+      25.3
+     ],
+     "iron_def": 16.3,
+     "b12_def": 47.3,
+     "folate_def": 10.5,
+     "population": 169884,
+     "cases": 31087,
+     "cases_ci": [
+      21452,
+      42922
+     ],
+     "iron_cases": 27691,
+     "b12_cases": 80355,
+     "folate_cases": 17838
+    },
+    "adol_girls": {
+     "prevalence": 30.7,
+     "prevalence_ci": [
+      25.4,
+      36.5
+     ],
+     "iron_def": 31.8,
+     "b12_def": 64.7,
+     "folate_def": 9.1,
+     "population": 178966,
+     "cases": 55012,
+     "cases_ci": [
+      45521,
+      65319
+     ],
+     "iron_cases": 56911,
+     "b12_cases": 115791,
+     "folate_cases": 16286
+    },
+    "adol_boys": {
+     "prevalence": 13.0,
+     "prevalence_ci": [
+      9.0,
+      18.3
+     ],
+     "iron_def": 8.4,
+     "b12_def": 66.5,
+     "folate_def": 7.0,
+     "population": 187767,
+     "cases": 24375,
+     "cases_ci": [
+      16921,
+      34393
+     ],
+     "iron_cases": 15772,
+     "b12_cases": 124865,
+     "folate_cases": 13144
+    },
+    "women_20_59": {
+     "prevalence": 45.8,
+     "prevalence_ci": [
+      39.7,
+      51.8
+     ],
+     "iron_def": 29.7,
+     "b12_def": 55.6,
+     "folate_def": 6.6,
+     "population": 600552,
+     "cases": 275160,
+     "cases_ci": [
+      238282,
+      310911
+     ],
+     "iron_cases": 178364,
+     "b12_cases": 333907,
+     "folate_cases": 39636
+    },
+    "wra_15_49": {
+     "prevalence": 47.1,
+     "prevalence_ci": [
+      41.0,
+      53.0
+     ],
+     "iron_def": 31.2,
+     "b12_def": 57.7,
+     "folate_def": 6.8
+    },
+    "men_20_59": {
+     "prevalence": 14.6,
+     "prevalence_ci": [
+      9.9,
+      21.0
+     ],
+     "iron_def": 2.9,
+     "b12_def": 61.6,
+     "folate_def": 8.4,
+     "population": 636343,
+     "cases": 92813,
+     "cases_ci": [
+      63243,
+      133823
+     ],
+     "iron_cases": 18454,
+     "b12_cases": 391988,
+     "folate_cases": 53453
+    },
+    "women_60p": {
+     "prevalence": 49.4,
+     "prevalence_ci": [
+      43.7,
+      54.5
+     ],
+     "iron_def": 8.0,
+     "b12_def": 40.6,
+     "folate_def": 4.7,
+     "population": 183648,
+     "cases": 90650,
+     "cases_ci": [
+      80317,
+      100035
+     ],
+     "iron_cases": 14692,
+     "b12_cases": 74561,
+     "folate_cases": 8631
+    },
+    "men_60p": {
+     "prevalence": 43.2,
+     "prevalence_ci": [
+      32.4,
+      54.2
+     ],
+     "iron_def": 4.7,
+     "b12_def": 47.2,
+     "folate_def": 8.1,
+     "population": 162858,
+     "cases": 70402,
+     "cases_ci": [
+      52825,
+      88276
+     ],
+     "iron_cases": 7654,
+     "b12_cases": 76869,
+     "folate_cases": 13191
+    },
+    "pregnant": {
+     "prevalence": 35.2,
+     "prevalence_ci": [
+      28.5,
+      42.1
+     ],
+     "iron_def": 27.2,
+     "b12_def": 63.2,
+     "folate_def": 2.9,
+     "population": 19738,
+     "cases": 6943,
+     "cases_ci": [
+      5632,
+      8304
+     ],
+     "iron_cases": 5369,
+     "b12_cases": 12474,
+     "folate_cases": 572
+    },
+    "lactating": {
+     "prevalence": 49.4,
+     "prevalence_ci": [
+      42.3,
+      56.3
+     ],
+     "iron_def": 24.2,
+     "b12_def": 52.5,
+     "folate_def": 5.6,
+     "population": 26317,
+     "cases": 12999,
+     "cases_ci": [
+      11133,
+      14816
+     ],
+     "iron_cases": 6369,
+     "b12_cases": 13816,
+     "folate_cases": 1474
+    }
+   },
+   "covered_population": 2291195,
+   "anaemia_cases": 707758,
+   "anaemia_cases_ci": [
+    653112,
+    771225
+   ],
+   "anaemia_rate": 30.9,
+   "iron_cases": 358803,
+   "b12_cases": 1271296,
+   "folate_cases": 176487
+  },
+  {
+   "district": "Erode",
+   "census_code": 9,
+   "population_2026": 2421372,
+   "urban_share": 0.513,
+   "nfhs5": {
+    "child": 46.5,
+    "women": 55.3,
+    "girls": 64.2
+   },
+   "nfhs5_smoothed": {
+    "child": 48.9,
+    "women": 55.3,
+    "girls": 59.4
+   },
+   "groups": {
+    "child_12_59m": {
+     "prevalence": 44.0,
+     "prevalence_ci": [
+      36.1,
+      52.2
+     ],
+     "iron_def": 23.7,
+     "b12_def": 37.5,
+     "folate_def": 9.9,
+     "population": 97302,
+     "cases": 42829,
+     "cases_ci": [
+      35078,
+      50799
+     ],
+     "iron_cases": 23061,
+     "b12_cases": 36488,
+     "folate_cases": 9633
+    },
+    "child_5_9": {
+     "prevalence": 22.7,
+     "prevalence_ci": [
+      16.2,
+      30.3
+     ],
+     "iron_def": 16.7,
+     "b12_def": 48.1,
+     "folate_def": 10.8,
+     "population": 132113,
+     "cases": 30037,
+     "cases_ci": [
+      21374,
+      40091
+     ],
+     "iron_cases": 22063,
+     "b12_cases": 63546,
+     "folate_cases": 14268
+    },
+    "adol_girls": {
+     "prevalence": 36.7,
+     "prevalence_ci": [
+      31.4,
+      42.6
+     ],
+     "iron_def": 33.5,
+     "b12_def": 64.0,
+     "folate_def": 9.4,
+     "population": 139175,
+     "cases": 51023,
+     "cases_ci": [
+      43640,
+      59220
+     ],
+     "iron_cases": 46624,
+     "b12_cases": 89072,
+     "folate_cases": 13082
+    },
+    "adol_boys": {
+     "prevalence": 15.8,
+     "prevalence_ci": [
+      11.2,
+      21.8
+     ],
+     "iron_def": 8.8,
+     "b12_def": 67.0,
+     "folate_def": 7.8,
+     "population": 146020,
+     "cases": 23134,
+     "cases_ci": [
+      16382,
+      31845
+     ],
+     "iron_cases": 12850,
+     "b12_cases": 97833,
+     "folate_cases": 11390
+    },
+    "women_20_59": {
+     "prevalence": 52.3,
+     "prevalence_ci": [
+      46.5,
+      57.9
+     ],
+     "iron_def": 31.8,
+     "b12_def": 56.2,
+     "folate_def": 7.2,
+     "population": 693791,
+     "cases": 362787,
+     "cases_ci": [
+      322728,
+      401692
+     ],
+     "iron_cases": 220625,
+     "b12_cases": 389910,
+     "folate_cases": 49953
+    },
+    "wra_15_49": {
+     "prevalence": 53.7,
+     "prevalence_ci": [
+      48.4,
+      59.1
+     ],
+     "iron_def": 33.4,
+     "b12_def": 58.1,
+     "folate_def": 7.4
+    },
+    "men_20_59": {
+     "prevalence": 17.7,
+     "prevalence_ci": [
+      12.3,
+      25.2
+     ],
+     "iron_def": 3.1,
+     "b12_def": 63.2,
+     "folate_def": 9.6,
+     "population": 735138,
+     "cases": 130005,
+     "cases_ci": [
+      90694,
+      185574
+     ],
+     "iron_cases": 22789,
+     "b12_cases": 464607,
+     "folate_cases": 70573
+    },
+    "women_60p": {
+     "prevalence": 54.7,
+     "prevalence_ci": [
+      50.2,
+      59.2
+     ],
+     "iron_def": 8.7,
+     "b12_def": 40.0,
+     "folate_def": 4.6,
+     "population": 212161,
+     "cases": 116145,
+     "cases_ci": [
+      106502,
+      125588
+     ],
+     "iron_cases": 18458,
+     "b12_cases": 84864,
+     "folate_cases": 9759
+    },
+    "men_60p": {
+     "prevalence": 47.5,
+     "prevalence_ci": [
+      36.8,
+      58.2
+     ],
+     "iron_def": 5.0,
+     "b12_def": 47.5,
+     "folate_def": 9.5,
+     "population": 188142,
+     "cases": 89325,
+     "cases_ci": [
+      69177,
+      109534
+     ],
+     "iron_cases": 9407,
+     "b12_cases": 89368,
+     "folate_cases": 17874
+    },
+    "pregnant": {
+     "prevalence": 41.4,
+     "prevalence_ci": [
+      34.7,
+      48.4
+     ],
+     "iron_def": 29.0,
+     "b12_def": 63.8,
+     "folate_def": 2.8,
+     "population": 22802,
+     "cases": 9435,
+     "cases_ci": [
+      7921,
+      11026
+     ],
+     "iron_cases": 6613,
+     "b12_cases": 14548,
+     "folate_cases": 638
+    },
+    "lactating": {
+     "prevalence": 55.9,
+     "prevalence_ci": [
+      49.2,
+      62.4
+     ],
+     "iron_def": 26.0,
+     "b12_def": 53.1,
+     "folate_def": 6.2,
+     "population": 30403,
+     "cases": 17007,
+     "cases_ci": [
+      14951,
+      18980
+     ],
+     "iron_cases": 7905,
+     "b12_cases": 16144,
+     "folate_cases": 1885
+    }
+   },
+   "covered_population": 2397047,
+   "anaemia_cases": 871728,
+   "anaemia_cases_ci": [
+    807921,
+    944541
+   ],
+   "anaemia_rate": 36.4,
+   "iron_cases": 390395,
+   "b12_cases": 1346380,
+   "folate_cases": 199055
+  },
+  {
+   "district": "Kancheepuram",
+   "census_code": 3,
+   "population_2026": 4299448,
+   "urban_share": 0.638,
+   "nfhs5": {
+    "child": 68.8,
+    "women": 57.0,
+    "girls": 62.7
+   },
+   "nfhs5_smoothed": {
+    "child": 66.3,
+    "women": 56.6,
+    "girls": 57.2
+   },
+   "groups": {
+    "child_12_59m": {
+     "prevalence": 44.7,
+     "prevalence_ci": [
+      36.4,
+      52.8
+     ],
+     "iron_def": 23.9,
+     "b12_def": 37.6,
+     "folate_def": 9.9,
+     "population": 182265,
+     "cases": 81493,
+     "cases_ci": [
+      66417,
+      96203
+     ],
+     "iron_cases": 43561,
+     "b12_cases": 68532,
+     "folate_cases": 18044
+    },
+    "child_5_9": {
+     "prevalence": 23.3,
+     "prevalence_ci": [
+      16.8,
+      31.4
+     ],
+     "iron_def": 16.8,
+     "b12_def": 48.8,
+     "folate_def": 11.1,
+     "population": 247471,
+     "cases": 57779,
+     "cases_ci": [
+      41565,
+      77596
+     ],
+     "iron_cases": 41575,
+     "b12_cases": 120766,
+     "folate_cases": 27469
+    },
+    "adol_girls": {
+     "prevalence": 37.4,
+     "prevalence_ci": [
+      32.1,
+      43.3
+     ],
+     "iron_def": 33.7,
+     "b12_def": 63.4,
+     "folate_def": 9.8,
+     "population": 260701,
+     "cases": 97616,
+     "cases_ci": [
+      83600,
+      112776
+     ],
+     "iron_cases": 87856,
+     "b12_cases": 165285,
+     "folate_cases": 25549
+    },
+    "adol_boys": {
+     "prevalence": 16.2,
+     "prevalence_ci": [
+      11.5,
+      22.3
+     ],
+     "iron_def": 8.9,
+     "b12_def": 67.4,
+     "folate_def": 8.4,
+     "population": 273523,
+     "cases": 44416,
+     "cases_ci": [
+      31400,
+      61038
+     ],
+     "iron_cases": 24344,
+     "b12_cases": 184354,
+     "folate_cases": 22976
+    },
+    "women_20_59": {
+     "prevalence": 53.1,
+     "prevalence_ci": [
+      47.4,
+      58.8
+     ],
+     "iron_def": 32.1,
+     "b12_def": 56.7,
+     "folate_def": 7.7,
+     "population": 1212533,
+     "cases": 643941,
+     "cases_ci": [
+      574879,
+      712809
+     ],
+     "iron_cases": 389223,
+     "b12_cases": 687506,
+     "folate_cases": 93365
+    },
+    "wra_15_49": {
+     "prevalence": 54.5,
+     "prevalence_ci": [
+      49.1,
+      60.0
+     ],
+     "iron_def": 33.7,
+     "b12_def": 58.5,
+     "folate_def": 8.0
+    },
+    "men_20_59": {
+     "prevalence": 18.1,
+     "prevalence_ci": [
+      12.6,
+      25.6
+     ],
+     "iron_def": 3.1,
+     "b12_def": 64.7,
+     "folate_def": 10.6,
+     "population": 1284796,
+     "cases": 232684,
+     "cases_ci": [
+      162346,
+      328567
+     ],
+     "iron_cases": 39829,
+     "b12_cases": 831263,
+     "folate_cases": 136188
+    },
+    "women_60p": {
+     "prevalence": 55.4,
+     "prevalence_ci": [
+      50.8,
+      60.0
+     ],
+     "iron_def": 8.8,
+     "b12_def": 39.5,
+     "folate_def": 4.5,
+     "population": 370791,
+     "cases": 205488,
+     "cases_ci": [
+      188529,
+      222365
+     ],
+     "iron_cases": 32630,
+     "b12_cases": 146463,
+     "folate_cases": 16686
+    },
+    "men_60p": {
+     "prevalence": 48.0,
+     "prevalence_ci": [
+      37.3,
+      58.8
+     ],
+     "iron_def": 5.0,
+     "b12_def": 47.8,
+     "folate_def": 10.8,
+     "population": 328815,
+     "cases": 157890,
+     "cases_ci": [
+      122540,
+      193403
+     ],
+     "iron_cases": 16441,
+     "b12_cases": 157174,
+     "folate_cases": 35512
+    },
+    "pregnant": {
+     "prevalence": 42.2,
+     "prevalence_ci": [
+      35.4,
+      49.1
+     ],
+     "iron_def": 29.2,
+     "b12_def": 64.3,
+     "folate_def": 2.7,
+     "population": 39851,
+     "cases": 16812,
+     "cases_ci": [
+      14105,
+      19575
+     ],
+     "iron_cases": 11636,
+     "b12_cases": 25624,
+     "folate_cases": 1076
+    },
+    "lactating": {
+     "prevalence": 56.8,
+     "prevalence_ci": [
+      50.0,
+      63.2
+     ],
+     "iron_def": 26.2,
+     "b12_def": 53.6,
+     "folate_def": 6.8,
+     "population": 53135,
+     "cases": 30158,
+     "cases_ci": [
+      26579,
+      33607
+     ],
+     "iron_cases": 13921,
+     "b12_cases": 28480,
+     "folate_cases": 3613
+    }
+   },
+   "covered_population": 4253882,
+   "anaemia_cases": 1568276,
+   "anaemia_cases_ci": [
+    1457413,
+    1697523
+   ],
+   "anaemia_rate": 36.9,
+   "iron_cases": 701016,
+   "b12_cases": 2415447,
+   "folate_cases": 380478
+  },
+  {
+   "district": "Kanniyakumari",
+   "census_code": 28,
+   "population_2026": 2011273,
+   "urban_share": 0.826,
+   "nfhs5": {
+    "child": 39.1,
+    "women": 45.5,
+    "girls": 39.3
+   },
+   "nfhs5_smoothed": {
+    "child": 40.3,
+    "women": 45.5,
+    "girls": 40.8
+   },
+   "groups": {
+    "child_12_59m": {
+     "prevalence": 39.2,
+     "prevalence_ci": [
+      31.1,
+      47.5
+     ],
+     "iron_def": 22.2,
+     "b12_def": 37.9,
+     "folate_def": 10.1,
+     "population": 92368,
+     "cases": 36239,
+     "cases_ci": [
+      28732,
+      43901
+     ],
+     "iron_cases": 20506,
+     "b12_cases": 35008,
+     "folate_cases": 9329
+    },
+    "child_5_9": {
+     "prevalence": 18.8,
+     "prevalence_ci": [
+      13.0,
+      25.8
+     ],
+     "iron_def": 16.3,
+     "b12_def": 50.0,
+     "folate_def": 11.5,
+     "population": 125414,
+     "cases": 23552,
+     "cases_ci": [
+      16340,
+      32399
+     ],
+     "iron_cases": 20442,
+     "b12_cases": 62707,
+     "folate_cases": 14423
+    },
+    "adol_girls": {
+     "prevalence": 31.4,
+     "prevalence_ci": [
+      26.3,
+      36.9
+     ],
+     "iron_def": 32.0,
+     "b12_def": 62.5,
+     "folate_def": 10.3,
+     "population": 132119,
+     "cases": 41487,
+     "cases_ci": [
+      34695,
+      48799
+     ],
+     "iron_cases": 42278,
+     "b12_cases": 82574,
+     "folate_cases": 13608
+    },
+    "adol_boys": {
+     "prevalence": 13.3,
+     "prevalence_ci": [
+      9.3,
+      18.6
+     ],
+     "iron_def": 8.4,
+     "b12_def": 68.0,
+     "folate_def": 9.5,
+     "population": 138616,
+     "cases": 18423,
+     "cases_ci": [
+      12875,
+      25764
+     ],
+     "iron_cases": 11644,
+     "b12_cases": 94259,
+     "folate_cases": 13169
+    },
+    "women_20_59": {
+     "prevalence": 46.6,
+     "prevalence_ci": [
+      40.6,
+      52.4
+     ],
+     "iron_def": 30.0,
+     "b12_def": 57.5,
+     "folate_def": 8.5,
+     "population": 552716,
+     "cases": 257396,
+     "cases_ci": [
+      224383,
+      289354
+     ],
+     "iron_cases": 165815,
+     "b12_cases": 317812,
+     "folate_cases": 46981
+    },
+    "wra_15_49": {
+     "prevalence": 47.9,
+     "prevalence_ci": [
+      42.0,
+      53.7
+     ],
+     "iron_def": 31.5,
+     "b12_def": 59.1,
+     "folate_def": 8.8
+    },
+    "men_20_59": {
+     "prevalence": 14.9,
+     "prevalence_ci": [
+      10.2,
+      21.6
+     ],
+     "iron_def": 2.9,
+     "b12_def": 66.9,
+     "folate_def": 12.2,
+     "population": 585656,
+     "cases": 87392,
+     "cases_ci": [
+      59709,
+      126762
+     ],
+     "iron_cases": 16984,
+     "b12_cases": 391804,
+     "folate_cases": 71450
+    },
+    "women_60p": {
+     "prevalence": 50.0,
+     "prevalence_ci": [
+      44.6,
+      55.1
+     ],
+     "iron_def": 8.1,
+     "b12_def": 38.8,
+     "folate_def": 4.3,
+     "population": 169020,
+     "cases": 84492,
+     "cases_ci": [
+      75456,
+      93055
+     ],
+     "iron_cases": 13691,
+     "b12_cases": 65580,
+     "folate_cases": 7268
+    },
+    "men_60p": {
+     "prevalence": 43.7,
+     "prevalence_ci": [
+      33.2,
+      54.7
+     ],
+     "iron_def": 4.7,
+     "b12_def": 48.2,
+     "folate_def": 12.8,
+     "population": 149886,
+     "cases": 65531,
+     "cases_ci": [
+      49709,
+      82022
+     ],
+     "iron_cases": 7045,
+     "b12_cases": 72245,
+     "folate_cases": 19185
+    },
+    "pregnant": {
+     "prevalence": 35.9,
+     "prevalence_ci": [
+      29.5,
+      42.9
+     ],
+     "iron_def": 27.4,
+     "b12_def": 65.1,
+     "folate_def": 2.6,
+     "population": 18166,
+     "cases": 6518,
+     "cases_ci": [
+      5354,
+      7793
+     ],
+     "iron_cases": 4977,
+     "b12_cases": 11826,
+     "folate_cases": 472
+    },
+    "lactating": {
+     "prevalence": 50.2,
+     "prevalence_ci": [
+      43.0,
+      57.2
+     ],
+     "iron_def": 24.4,
+     "b12_def": 54.5,
+     "folate_def": 7.6,
+     "population": 24221,
+     "cases": 12150,
+     "cases_ci": [
+      10417,
+      13845
+     ],
+     "iron_cases": 5910,
+     "b12_cases": 13200,
+     "folate_cases": 1841
+    }
+   },
+   "covered_population": 1988181,
+   "anaemia_cases": 633179,
+   "anaemia_cases_ci": [
+    584172,
+    690379
+   ],
+   "anaemia_rate": 31.8,
+   "iron_cases": 309292,
+   "b12_cases": 1147015,
+   "folate_cases": 197726
+  },
+  {
+   "district": "Karur",
+   "census_code": 12,
+   "population_2026": 1144683,
+   "urban_share": 0.418,
+   "nfhs5": {
+    "child": 73.2,
+    "women": 65.5,
+    "girls": 60.7
+   },
+   "nfhs5_smoothed": {
+    "child": 70.6,
+    "women": 64.7,
+    "girls": 58.2
+   },
+   "groups": {
+    "child_12_59m": {
+     "prevalence": 48.9,
+     "prevalence_ci": [
+      40.2,
+      57.8
+     ],
+     "iron_def": 25.2,
+     "b12_def": 37.3,
+     "folate_def": 9.8,
+     "population": 48273,
+     "cases": 23621,
+     "cases_ci": [
+      19418,
+      27897
+     ],
+     "iron_cases": 12165,
+     "b12_cases": 18006,
+     "folate_cases": 4731
+    },
+    "child_5_9": {
+     "prevalence": 27.3,
+     "prevalence_ci": [
+      19.5,
+      36.4
+     ],
+     "iron_def": 17.2,
+     "b12_def": 47.5,
+     "folate_def": 10.6,
+     "population": 65544,
+     "cases": 17871,
+     "cases_ci": [
+      12788,
+      23847
+     ],
+     "iron_cases": 11273,
+     "b12_cases": 31133,
+     "folate_cases": 6948
+    },
+    "adol_girls": {
+     "prevalence": 42.3,
+     "prevalence_ci": [
+      36.1,
+      49.0
+     ],
+     "iron_def": 35.1,
+     "b12_def": 64.5,
+     "folate_def": 9.2,
+     "population": 69048,
+     "cases": 29194,
+     "cases_ci": [
+      24957,
+      33863
+     ],
+     "iron_cases": 24236,
+     "b12_cases": 44536,
+     "folate_cases": 6352
+    },
+    "adol_boys": {
+     "prevalence": 18.8,
+     "prevalence_ci": [
+      13.1,
+      25.9
+     ],
+     "iron_def": 9.3,
+     "b12_def": 66.7,
+     "folate_def": 7.3,
+     "population": 72443,
+     "cases": 13612,
+     "cases_ci": [
+      9517,
+      18762
+     ],
+     "iron_cases": 6737,
+     "b12_cases": 48320,
+     "folate_cases": 5288
+    },
+    "women_20_59": {
+     "prevalence": 58.0,
+     "prevalence_ci": [
+      52.1,
+      64.0
+     ],
+     "iron_def": 33.6,
+     "b12_def": 55.7,
+     "folate_def": 6.8,
+     "population": 323340,
+     "cases": 187451,
+     "cases_ci": [
+      168318,
+      206996
+     ],
+     "iron_cases": 108642,
+     "b12_cases": 180101,
+     "folate_cases": 21987
+    },
+    "wra_15_49": {
+     "prevalence": 59.4,
+     "prevalence_ci": [
+      53.5,
+      65.5
+     ],
+     "iron_def": 35.2,
+     "b12_def": 57.8,
+     "folate_def": 7.0
+    },
+    "men_20_59": {
+     "prevalence": 20.8,
+     "prevalence_ci": [
+      14.6,
+      29.5
+     ],
+     "iron_def": 3.3,
+     "b12_def": 62.1,
+     "folate_def": 8.8,
+     "population": 342610,
+     "cases": 71419,
+     "cases_ci": [
+      49877,
+      101224
+     ],
+     "iron_cases": 11306,
+     "b12_cases": 212761,
+     "folate_cases": 30150
+    },
+    "women_60p": {
+     "prevalence": 59.4,
+     "prevalence_ci": [
+      53.9,
+      65.3
+     ],
+     "iron_def": 9.3,
+     "b12_def": 40.4,
+     "folate_def": 4.7,
+     "population": 98877,
+     "cases": 58763,
+     "cases_ci": [
+      53341,
+      64591
+     ],
+     "iron_cases": 9196,
+     "b12_cases": 39946,
+     "folate_cases": 4647
+    },
+    "men_60p": {
+     "prevalence": 51.3,
+     "prevalence_ci": [
+      39.8,
+      62.3
+     ],
+     "iron_def": 5.3,
+     "b12_def": 47.3,
+     "folate_def": 8.5,
+     "population": 87683,
+     "cases": 44962,
+     "cases_ci": [
+      34934,
+      54589
+     ],
+     "iron_cases": 4647,
+     "b12_cases": 41474,
+     "folate_cases": 7453
+    },
+    "pregnant": {
+     "prevalence": 47.1,
+     "prevalence_ci": [
+      39.6,
+      54.9
+     ],
+     "iron_def": 30.6,
+     "b12_def": 63.4,
+     "folate_def": 2.8,
+     "population": 10627,
+     "cases": 5008,
+     "cases_ci": [
+      4212,
+      5832
+     ],
+     "iron_cases": 3252,
+     "b12_cases": 6737,
+     "folate_cases": 298
+    },
+    "lactating": {
+     "prevalence": 61.6,
+     "prevalence_ci": [
+      54.6,
+      68.2
+     ],
+     "iron_def": 27.6,
+     "b12_def": 52.7,
+     "folate_def": 5.8,
+     "population": 14169,
+     "cases": 8726,
+     "cases_ci": [
+      7734,
+      9658
+     ],
+     "iron_cases": 3911,
+     "b12_cases": 7467,
+     "folate_cases": 822
+    }
+   },
+   "covered_population": 1132615,
+   "anaemia_cases": 460626,
+   "anaemia_cases_ci": [
+    428601,
+    498868
+   ],
+   "anaemia_rate": 40.7,
+   "iron_cases": 195365,
+   "b12_cases": 630481,
+   "folate_cases": 88676
+  },
+  {
+   "district": "Krishnagiri",
+   "census_code": 30,
+   "population_2026": 2021419,
+   "urban_share": 0.246,
+   "nfhs5": {
+    "child": 46.5,
+    "women": 44.3,
+    "girls": 39.4
+   },
+   "nfhs5_smoothed": {
+    "child": 48.9,
+    "women": 45.2,
+    "girls": 45.0
+   },
+   "groups": {
+    "child_12_59m": {
+     "prevalence": 39.1,
+     "prevalence_ci": [
+      31.1,
+      47.5
+     ],
+     "iron_def": 22.2,
+     "b12_def": 37.1,
+     "folate_def": 9.7,
+     "population": 108009,
+     "cases": 42232,
+     "cases_ci": [
+      33566,
+      51298
+     ],
+     "iron_cases": 23978,
+     "b12_cases": 40071,
+     "folate_cases": 10477
+    },
+    "child_5_9": {
+     "prevalence": 18.7,
+     "prevalence_ci": [
+      12.9,
+      25.7
+     ],
+     "iron_def": 16.3,
+     "b12_def": 46.5,
+     "folate_def": 10.2,
+     "population": 146650,
+     "cases": 27388,
+     "cases_ci": [
+      18965,
+      37699
+     ],
+     "iron_cases": 23904,
+     "b12_cases": 68192,
+     "folate_cases": 14958
+    },
+    "adol_girls": {
+     "prevalence": 31.3,
+     "prevalence_ci": [
+      26.0,
+      36.8
+     ],
+     "iron_def": 32.0,
+     "b12_def": 65.3,
+     "folate_def": 8.7,
+     "population": 154490,
+     "cases": 48292,
+     "cases_ci": [
+      40104,
+      56854
+     ],
+     "iron_cases": 49437,
+     "b12_cases": 100882,
+     "folate_cases": 13441
+    },
+    "adol_boys": {
+     "prevalence": 13.2,
+     "prevalence_ci": [
+      9.3,
+      18.6
+     ],
+     "iron_def": 8.4,
+     "b12_def": 66.1,
+     "folate_def": 6.3,
+     "population": 162088,
+     "cases": 21435,
+     "cases_ci": [
+      15037,
+      30092
+     ],
+     "iron_cases": 13615,
+     "b12_cases": 107140,
+     "folate_cases": 10212
+    },
+    "women_20_59": {
+     "prevalence": 46.4,
+     "prevalence_ci": [
+      40.4,
+      52.3
+     ],
+     "iron_def": 29.9,
+     "b12_def": 55.0,
+     "folate_def": 6.0,
+     "population": 524527,
+     "cases": 243424,
+     "cases_ci": [
+      211812,
+      274541
+     ],
+     "iron_cases": 156833,
+     "b12_cases": 288490,
+     "folate_cases": 31472
+    },
+    "wra_15_49": {
+     "prevalence": 47.7,
+     "prevalence_ci": [
+      41.8,
+      53.6
+     ],
+     "iron_def": 31.4,
+     "b12_def": 57.3,
+     "folate_def": 6.2
+    },
+    "men_20_59": {
+     "prevalence": 14.8,
+     "prevalence_ci": [
+      10.1,
+      21.3
+     ],
+     "iron_def": 2.9,
+     "b12_def": 60.0,
+     "folate_def": 7.3,
+     "population": 555787,
+     "cases": 82531,
+     "cases_ci": [
+      56127,
+      118643
+     ],
+     "iron_cases": 16118,
+     "b12_cases": 333472,
+     "folate_cases": 40572
+    },
+    "women_60p": {
+     "prevalence": 49.9,
+     "prevalence_ci": [
+      44.5,
+      55.0
+     ],
+     "iron_def": 8.1,
+     "b12_def": 41.1,
+     "folate_def": 4.9,
+     "population": 160400,
+     "cases": 79967,
+     "cases_ci": [
+      71324,
+      88156
+     ],
+     "iron_cases": 12992,
+     "b12_cases": 65924,
+     "folate_cases": 7860
+    },
+    "men_60p": {
+     "prevalence": 43.6,
+     "prevalence_ci": [
+      32.9,
+      54.7
+     ],
+     "iron_def": 4.7,
+     "b12_def": 46.9,
+     "folate_def": 6.7,
+     "population": 142241,
+     "cases": 62039,
+     "cases_ci": [
+      46780,
+      77743
+     ],
+     "iron_cases": 6685,
+     "b12_cases": 66711,
+     "folate_cases": 9530
+    },
+    "pregnant": {
+     "prevalence": 35.7,
+     "prevalence_ci": [
+      29.1,
+      42.7
+     ],
+     "iron_def": 27.4,
+     "b12_def": 62.7,
+     "folate_def": 3.0,
+     "population": 17239,
+     "cases": 6159,
+     "cases_ci": [
+      5023,
+      7356
+     ],
+     "iron_cases": 4723,
+     "b12_cases": 10809,
+     "folate_cases": 517
+    },
+    "lactating": {
+     "prevalence": 50.0,
+     "prevalence_ci": [
+      42.9,
+      56.9
+     ],
+     "iron_def": 24.3,
+     "b12_def": 52.0,
+     "folate_def": 5.0,
+     "population": 22985,
+     "cases": 11492,
+     "cases_ci": [
+      9858,
+      13080
+     ],
+     "iron_cases": 5585,
+     "b12_cases": 11952,
+     "folate_cases": 1149
+    }
+   },
+   "covered_population": 1994416,
+   "anaemia_cases": 624959,
+   "anaemia_cases_ci": [
+    575755,
+    679748
+   ],
+   "anaemia_rate": 31.3,
+   "iron_cases": 313870,
+   "b12_cases": 1093643,
+   "folate_cases": 140188
+  },
+  {
+   "district": "Madurai",
+   "census_code": 22,
+   "population_2026": 3267129,
+   "urban_share": 0.587,
+   "nfhs5": {
+    "child": 54.3,
+    "women": 48.3,
+    "girls": 46.9
+   },
+   "nfhs5_smoothed": {
+    "child": 55.5,
+    "women": 48.7,
+    "girls": 48.8
+   },
+   "groups": {
+    "child_12_59m": {
+     "prevalence": 40.8,
+     "prevalence_ci": [
+      32.9,
+      49.0
+     ],
+     "iron_def": 22.7,
+     "b12_def": 37.6,
+     "folate_def": 9.9,
+     "population": 143552,
+     "cases": 58562,
+     "cases_ci": [
+      47273,
+      70412
+     ],
+     "iron_cases": 32586,
+     "b12_cases": 53975,
+     "folate_cases": 14212
+    },
+    "child_5_9": {
+     "prevalence": 20.0,
+     "prevalence_ci": [
+      14.0,
+      27.1
+     ],
+     "iron_def": 16.4,
+     "b12_def": 48.5,
+     "folate_def": 11.0,
+     "population": 194908,
+     "cases": 39030,
+     "cases_ci": [
+      27236,
+      52864
+     ],
+     "iron_cases": 31965,
+     "b12_cases": 94531,
+     "folate_cases": 21440
+    },
+    "adol_girls": {
+     "prevalence": 33.1,
+     "prevalence_ci": [
+      28.0,
+      38.5
+     ],
+     "iron_def": 32.5,
+     "b12_def": 63.7,
+     "folate_def": 9.6,
+     "population": 205328,
+     "cases": 67954,
+     "cases_ci": [
+      57491,
+      79142
+     ],
+     "iron_cases": 66732,
+     "b12_cases": 130794,
+     "folate_cases": 19712
+    },
+    "adol_boys": {
+     "prevalence": 14.1,
+     "prevalence_ci": [
+      10.0,
+      19.4
+     ],
+     "iron_def": 8.6,
+     "b12_def": 67.2,
+     "folate_def": 8.2,
+     "population": 215426,
+     "cases": 30360,
+     "cases_ci": [
+      21509,
+      41800
+     ],
+     "iron_cases": 18527,
+     "b12_cases": 144767,
+     "folate_cases": 17665
+    },
+    "women_20_59": {
+     "prevalence": 48.5,
+     "prevalence_ci": [
+      42.7,
+      54.1
+     ],
+     "iron_def": 30.6,
+     "b12_def": 56.5,
+     "folate_def": 7.5,
+     "population": 911090,
+     "cases": 441487,
+     "cases_ci": [
+      388988,
+      492911
+     ],
+     "iron_cases": 278794,
+     "b12_cases": 514766,
+     "folate_cases": 68332
+    },
+    "wra_15_49": {
+     "prevalence": 49.8,
+     "prevalence_ci": [
+      44.1,
+      55.4
+     ],
+     "iron_def": 32.1,
+     "b12_def": 58.3,
+     "folate_def": 7.7
+    },
+    "men_20_59": {
+     "prevalence": 15.8,
+     "prevalence_ci": [
+      11.0,
+      22.7
+     ],
+     "iron_def": 3.0,
+     "b12_def": 64.1,
+     "folate_def": 10.2,
+     "population": 965388,
+     "cases": 152464,
+     "cases_ci": [
+      106083,
+      218776
+     ],
+     "iron_cases": 28962,
+     "b12_cases": 618814,
+     "folate_cases": 98470
+    },
+    "women_60p": {
+     "prevalence": 51.6,
+     "prevalence_ci": [
+      46.6,
+      56.1
+     ],
+     "iron_def": 8.3,
+     "b12_def": 39.8,
+     "folate_def": 4.5,
+     "population": 278610,
+     "cases": 143665,
+     "cases_ci": [
+      129726,
+      156406
+     ],
+     "iron_cases": 23125,
+     "b12_cases": 110887,
+     "folate_cases": 12537
+    },
+    "men_60p": {
+     "prevalence": 45.0,
+     "prevalence_ci": [
+      34.3,
+      55.9
+     ],
+     "iron_def": 4.8,
+     "b12_def": 47.6,
+     "folate_def": 10.3,
+     "population": 247070,
+     "cases": 111073,
+     "cases_ci": [
+      84805,
+      138010
+     ],
+     "iron_cases": 11859,
+     "b12_cases": 117605,
+     "folate_cases": 25448
+    },
+    "pregnant": {
+     "prevalence": 37.7,
+     "prevalence_ci": [
+      31.2,
+      44.6
+     ],
+     "iron_def": 27.9,
+     "b12_def": 64.1,
+     "folate_def": 2.7,
+     "population": 29944,
+     "cases": 11278,
+     "cases_ci": [
+      9349,
+      13361
+     ],
+     "iron_cases": 8354,
+     "b12_cases": 19194,
+     "folate_cases": 808
+    },
+    "lactating": {
+     "prevalence": 52.1,
+     "prevalence_ci": [
+      45.3,
+      58.8
+     ],
+     "iron_def": 24.9,
+     "b12_def": 53.4,
+     "folate_def": 6.5,
+     "population": 39925,
+     "cases": 20793,
+     "cases_ci": [
+      18089,
+      23473
+     ],
+     "iron_cases": 9941,
+     "b12_cases": 21320,
+     "folate_cases": 2595
+    }
+   },
+   "covered_population": 3231241,
+   "anaemia_cases": 1076666,
+   "anaemia_cases_ci": [
+    997835,
+    1168936
+   ],
+   "anaemia_rate": 33.3,
+   "iron_cases": 510845,
+   "b12_cases": 1826653,
+   "folate_cases": 281219
+  },
+  {
+   "district": "Nagapattinam",
+   "census_code": 17,
+   "population_2026": 1738220,
+   "urban_share": 0.229,
+   "nfhs5": {
+    "child": 60.9,
+    "women": 63.2,
+    "girls": 58.8
+   },
+   "nfhs5_smoothed": {
+    "child": 60.4,
+    "women": 62.5,
+    "girls": 56.1
+   },
+   "groups": {
+    "child_12_59m": {
+     "prevalence": 47.8,
+     "prevalence_ci": [
+      39.3,
+      56.2
+     ],
+     "iron_def": 24.9,
+     "b12_def": 37.1,
+     "folate_def": 9.7,
+     "population": 79828,
+     "cases": 38123,
+     "cases_ci": [
+      31389,
+      44871
+     ],
+     "iron_cases": 19877,
+     "b12_cases": 29616,
+     "folate_cases": 7743
+    },
+    "child_5_9": {
+     "prevalence": 26.1,
+     "prevalence_ci": [
+      18.7,
+      34.9
+     ],
+     "iron_def": 17.1,
+     "b12_def": 46.4,
+     "folate_def": 10.2,
+     "population": 108388,
+     "cases": 28330,
+     "cases_ci": [
+      20292,
+      37787
+     ],
+     "iron_cases": 18534,
+     "b12_cases": 50292,
+     "folate_cases": 11056
+    },
+    "adol_girls": {
+     "prevalence": 40.9,
+     "prevalence_ci": [
+      35.1,
+      47.4
+     ],
+     "iron_def": 34.8,
+     "b12_def": 65.4,
+     "folate_def": 8.6,
+     "population": 114182,
+     "cases": 46722,
+     "cases_ci": [
+      40025,
+      54065
+     ],
+     "iron_cases": 39735,
+     "b12_cases": 74675,
+     "folate_cases": 9820
+    },
+    "adol_boys": {
+     "prevalence": 18.1,
+     "prevalence_ci": [
+      12.7,
+      24.8
+     ],
+     "iron_def": 9.2,
+     "b12_def": 66.1,
+     "folate_def": 6.2,
+     "population": 119797,
+     "cases": 21627,
+     "cases_ci": [
+      15225,
+      29709
+     ],
+     "iron_cases": 11021,
+     "b12_cases": 79186,
+     "folate_cases": 7427
+    },
+    "women_20_59": {
+     "prevalence": 56.6,
+     "prevalence_ci": [
+      50.8,
+      62.5
+     ],
+     "iron_def": 33.2,
+     "b12_def": 54.9,
+     "folate_def": 6.0,
+     "population": 477679,
+     "cases": 270530,
+     "cases_ci": [
+      242452,
+      298556
+     ],
+     "iron_cases": 158589,
+     "b12_cases": 262246,
+     "folate_cases": 28661
+    },
+    "wra_15_49": {
+     "prevalence": 58.1,
+     "prevalence_ci": [
+      52.3,
+      64.0
+     ],
+     "iron_def": 34.8,
+     "b12_def": 57.2,
+     "folate_def": 6.1
+    },
+    "men_20_59": {
+     "prevalence": 20.1,
+     "prevalence_ci": [
+      14.0,
+      28.2
+     ],
+     "iron_def": 3.3,
+     "b12_def": 59.8,
+     "folate_def": 7.2,
+     "population": 506147,
+     "cases": 101520,
+     "cases_ci": [
+      70717,
+      142789
+     ],
+     "iron_cases": 16703,
+     "b12_cases": 302676,
+     "folate_cases": 36443
+    },
+    "women_60p": {
+     "prevalence": 58.3,
+     "prevalence_ci": [
+      53.3,
+      63.6
+     ],
+     "iron_def": 9.1,
+     "b12_def": 41.2,
+     "folate_def": 4.9,
+     "population": 146074,
+     "cases": 85201,
+     "cases_ci": [
+      77873,
+      92892
+     ],
+     "iron_cases": 13293,
+     "b12_cases": 60182,
+     "folate_cases": 7158
+    },
+    "men_60p": {
+     "prevalence": 50.4,
+     "prevalence_ci": [
+      39.3,
+      61.4
+     ],
+     "iron_def": 5.2,
+     "b12_def": 46.8,
+     "folate_def": 6.5,
+     "population": 129537,
+     "cases": 65251,
+     "cases_ci": [
+      50951,
+      79573
+     ],
+     "iron_cases": 6736,
+     "b12_cases": 60623,
+     "folate_cases": 8420
+    },
+    "pregnant": {
+     "prevalence": 45.7,
+     "prevalence_ci": [
+      38.6,
+      53.1
+     ],
+     "iron_def": 30.2,
+     "b12_def": 62.6,
+     "folate_def": 3.0,
+     "population": 15699,
+     "cases": 7182,
+     "cases_ci": [
+      6061,
+      8339
+     ],
+     "iron_cases": 4741,
+     "b12_cases": 9828,
+     "folate_cases": 471
+    },
+    "lactating": {
+     "prevalence": 60.3,
+     "prevalence_ci": [
+      53.3,
+      67.0
+     ],
+     "iron_def": 27.2,
+     "b12_def": 51.9,
+     "folate_def": 4.9,
+     "population": 20932,
+     "cases": 12614,
+     "cases_ci": [
+      11147,
+      14020
+     ],
+     "iron_cases": 5694,
+     "b12_cases": 10864,
+     "folate_cases": 1026
+    }
+   },
+   "covered_population": 1718263,
+   "anaemia_cases": 677101,
+   "anaemia_cases_ci": [
+    630019,
+    730930
+   ],
+   "anaemia_rate": 39.4,
+   "iron_cases": 294923,
+   "b12_cases": 940188,
+   "folate_cases": 118225
+  },
+  {
+   "district": "Namakkal",
+   "census_code": 8,
+   "population_2026": 1856669,
+   "urban_share": 0.41,
+   "nfhs5": {
+    "child": 67.9,
+    "women": 51.9,
+    "girls": 50.3
+   },
+   "nfhs5_smoothed": {
+    "child": 66.0,
+    "women": 51.9,
+    "girls": 50.5
+   },
+   "groups": {
+    "child_12_59m": {
+     "prevalence": 42.4,
+     "prevalence_ci": [
+      34.6,
+      50.5
+     ],
+     "iron_def": 23.2,
+     "b12_def": 37.3,
+     "folate_def": 9.8,
+     "population": 70920,
+     "cases": 30044,
+     "cases_ci": [
+      24506,
+      35838
+     ],
+     "iron_cases": 16453,
+     "b12_cases": 26453,
+     "folate_cases": 6950
+    },
+    "child_5_9": {
+     "prevalence": 21.3,
+     "prevalence_ci": [
+      15.1,
+      28.7
+     ],
+     "iron_def": 16.6,
+     "b12_def": 47.5,
+     "folate_def": 10.6,
+     "population": 96292,
+     "cases": 20530,
+     "cases_ci": [
+      14496,
+      27629
+     ],
+     "iron_cases": 15985,
+     "b12_cases": 45739,
+     "folate_cases": 10207
+    },
+    "adol_girls": {
+     "prevalence": 34.8,
+     "prevalence_ci": [
+      29.6,
+      40.4
+     ],
+     "iron_def": 33.0,
+     "b12_def": 64.5,
+     "folate_def": 9.1,
+     "population": 101440,
+     "cases": 35320,
+     "cases_ci": [
+      29982,
+      40942
+     ],
+     "iron_cases": 33475,
+     "b12_cases": 65429,
+     "folate_cases": 9231
+    },
+    "adol_boys": {
+     "prevalence": 14.9,
+     "prevalence_ci": [
+      10.6,
+      20.6
+     ],
+     "iron_def": 8.7,
+     "b12_def": 66.7,
+     "folate_def": 7.2,
+     "population": 106429,
+     "cases": 15888,
+     "cases_ci": [
+      11249,
+      21902
+     ],
+     "iron_cases": 9259,
+     "b12_cases": 70988,
+     "folate_cases": 7663
+    },
+    "women_20_59": {
+     "prevalence": 50.3,
+     "prevalence_ci": [
+      44.5,
+      55.9
+     ],
+     "iron_def": 31.2,
+     "b12_def": 55.7,
+     "folate_def": 6.7,
+     "population": 539519,
+     "cases": 271558,
+     "cases_ci": [
+      240281,
+      301403
+     ],
+     "iron_cases": 168330,
+     "b12_cases": 300512,
+     "folate_cases": 36148
+    },
+    "wra_15_49": {
+     "prevalence": 51.7,
+     "prevalence_ci": [
+      46.3,
+      57.2
+     ],
+     "iron_def": 32.7,
+     "b12_def": 57.8,
+     "folate_def": 6.9
+    },
+    "men_20_59": {
+     "prevalence": 16.7,
+     "prevalence_ci": [
+      11.6,
+      23.7
+     ],
+     "iron_def": 3.0,
+     "b12_def": 62.0,
+     "folate_def": 8.7,
+     "population": 571673,
+     "cases": 95453,
+     "cases_ci": [
+      66510,
+      135456
+     ],
+     "iron_cases": 17150,
+     "b12_cases": 354437,
+     "folate_cases": 49736
+    },
+    "women_60p": {
+     "prevalence": 53.1,
+     "prevalence_ci": [
+      48.3,
+      57.6
+     ],
+     "iron_def": 8.5,
+     "b12_def": 40.5,
+     "folate_def": 4.7,
+     "population": 164984,
+     "cases": 87646,
+     "cases_ci": [
+      79759,
+      94964
+     ],
+     "iron_cases": 14024,
+     "b12_cases": 66819,
+     "folate_cases": 7754
+    },
+    "men_60p": {
+     "prevalence": 46.2,
+     "prevalence_ci": [
+      35.5,
+      56.9
+     ],
+     "iron_def": 4.9,
+     "b12_def": 47.2,
+     "folate_def": 8.4,
+     "population": 146307,
+     "cases": 67575,
+     "cases_ci": [
+      51891,
+      83276
+     ],
+     "iron_cases": 7169,
+     "b12_cases": 69057,
+     "folate_cases": 12290
+    },
+    "pregnant": {
+     "prevalence": 39.5,
+     "prevalence_ci": [
+      33.0,
+      46.3
+     ],
+     "iron_def": 28.4,
+     "b12_def": 63.4,
+     "folate_def": 2.9,
+     "population": 17732,
+     "cases": 6998,
+     "cases_ci": [
+      5857,
+      8215
+     ],
+     "iron_cases": 5036,
+     "b12_cases": 11242,
+     "folate_cases": 514
+    },
+    "lactating": {
+     "prevalence": 54.0,
+     "prevalence_ci": [
+      47.2,
+      60.5
+     ],
+     "iron_def": 25.4,
+     "b12_def": 52.7,
+     "folate_def": 5.7,
+     "population": 23642,
+     "cases": 12761,
+     "cases_ci": [
+      11157,
+      14299
+     ],
+     "iron_cases": 6005,
+     "b12_cases": 12460,
+     "folate_cases": 1348
+    }
+   },
+   "covered_population": 1838939,
+   "anaemia_cases": 643774,
+   "anaemia_cases_ci": [
+    596541,
+    698954
+   ],
+   "anaemia_rate": 35.0,
+   "iron_cases": 292886,
+   "b12_cases": 1023136,
+   "folate_cases": 141841
+  },
+  {
+   "district": "Perambalur",
+   "census_code": 14,
+   "population_2026": 607802,
+   "urban_share": 0.176,
+   "nfhs5": {
+    "child": 69.2,
+    "women": 66.9,
+    "girls": 61.6
+   },
+   "nfhs5_smoothed": {
+    "child": 67.5,
+    "women": 65.9,
+    "girls": 58.2
+   },
+   "groups": {
+    "child_12_59m": {
+     "prevalence": 49.6,
+     "prevalence_ci": [
+      40.7,
+      58.4
+     ],
+     "iron_def": 25.4,
+     "b12_def": 37.0,
+     "folate_def": 9.6,
+     "population": 30329,
+     "cases": 15042,
+     "cases_ci": [
+      12346,
+      17710
+     ],
+     "iron_cases": 7704,
+     "b12_cases": 11222,
+     "folate_cases": 2912
+    },
+    "child_5_9": {
+     "prevalence": 27.9,
+     "prevalence_ci": [
+      20.0,
+      37.4
+     ],
+     "iron_def": 17.2,
+     "b12_def": 46.1,
+     "folate_def": 10.1,
+     "population": 41180,
+     "cases": 11496,
+     "cases_ci": [
+      8217,
+      15384
+     ],
+     "iron_cases": 7083,
+     "b12_cases": 18984,
+     "folate_cases": 4159
+    },
+    "adol_girls": {
+     "prevalence": 43.1,
+     "prevalence_ci": [
+      36.7,
+      49.7
+     ],
+     "iron_def": 35.4,
+     "b12_def": 65.7,
+     "folate_def": 8.5,
+     "population": 43381,
+     "cases": 18678,
+     "cases_ci": [
+      15902,
+      21570
+     ],
+     "iron_cases": 15357,
+     "b12_cases": 28501,
+     "folate_cases": 3687
+    },
+    "adol_boys": {
+     "prevalence": 19.2,
+     "prevalence_ci": [
+      13.3,
+      26.5
+     ],
+     "iron_def": 9.4,
+     "b12_def": 65.9,
+     "folate_def": 6.0,
+     "population": 45515,
+     "cases": 8747,
+     "cases_ci": [
+      6058,
+      12069
+     ],
+     "iron_cases": 4278,
+     "b12_cases": 29994,
+     "folate_cases": 2731
+    },
+    "women_20_59": {
+     "prevalence": 58.7,
+     "prevalence_ci": [
+      52.5,
+      65.2
+     ],
+     "iron_def": 33.8,
+     "b12_def": 54.7,
+     "folate_def": 5.7,
+     "population": 162098,
+     "cases": 95194,
+     "cases_ci": [
+      85074,
+      105654
+     ],
+     "iron_cases": 54789,
+     "b12_cases": 88668,
+     "folate_cases": 9240
+    },
+    "wra_15_49": {
+     "prevalence": 60.2,
+     "prevalence_ci": [
+      54.1,
+      66.2
+     ],
+     "iron_def": 35.5,
+     "b12_def": 57.0,
+     "folate_def": 5.9
+    },
+    "men_20_59": {
+     "prevalence": 21.3,
+     "prevalence_ci": [
+      14.7,
+      30.2
+     ],
+     "iron_def": 3.4,
+     "b12_def": 59.2,
+     "folate_def": 6.8,
+     "population": 171759,
+     "cases": 36587,
+     "cases_ci": [
+      25183,
+      51918
+     ],
+     "iron_cases": 5840,
+     "b12_cases": 101681,
+     "folate_cases": 11680
+    },
+    "women_60p": {
+     "prevalence": 60.1,
+     "prevalence_ci": [
+      54.2,
+      66.0
+     ],
+     "iron_def": 9.3,
+     "b12_def": 41.4,
+     "folate_def": 4.9,
+     "population": 49570,
+     "cases": 29767,
+     "cases_ci": [
+      26875,
+      32692
+     ],
+     "iron_cases": 4610,
+     "b12_cases": 20522,
+     "folate_cases": 2429
+    },
+    "men_60p": {
+     "prevalence": 51.8,
+     "prevalence_ci": [
+      40.3,
+      63.2
+     ],
+     "iron_def": 5.3,
+     "b12_def": 46.7,
+     "folate_def": 5.9,
+     "population": 43958,
+     "cases": 22765,
+     "cases_ci": [
+      17734,
+      27765
+     ],
+     "iron_cases": 2330,
+     "b12_cases": 20528,
+     "folate_cases": 2594
+    },
+    "pregnant": {
+     "prevalence": 47.9,
+     "prevalence_ci": [
+      40.4,
+      55.7
+     ],
+     "iron_def": 30.8,
+     "b12_def": 62.4,
+     "folate_def": 3.0,
+     "population": 5328,
+     "cases": 2552,
+     "cases_ci": [
+      2151,
+      2969
+     ],
+     "iron_cases": 1641,
+     "b12_cases": 3324,
+     "folate_cases": 160
+    },
+    "lactating": {
+     "prevalence": 62.3,
+     "prevalence_ci": [
+      55.3,
+      69.0
+     ],
+     "iron_def": 27.8,
+     "b12_def": 51.7,
+     "folate_def": 4.7,
+     "population": 7103,
+     "cases": 4427,
+     "cases_ci": [
+      3929,
+      4904
+     ],
+     "iron_cases": 1975,
+     "b12_cases": 3672,
+     "folate_cases": 334
+    }
+   },
+   "covered_population": 600220,
+   "anaemia_cases": 245255,
+   "anaemia_cases_ci": [
+    227967,
+    264887
+   ],
+   "anaemia_rate": 40.9,
+   "iron_cases": 105607,
+   "b12_cases": 327096,
+   "folate_cases": 39926
+  },
+  {
+   "district": "Pudukkottai",
+   "census_code": 20,
+   "population_2026": 1740258,
+   "urban_share": 0.207,
+   "nfhs5": {
+    "child": 71.1,
+    "women": 62.5,
+    "girls": 61.8
+   },
+   "nfhs5_smoothed": {
+    "child": 68.7,
+    "women": 62.0,
+    "girls": 58.0
+   },
+   "groups": {
+    "child_12_59m": {
+     "prevalence": 47.5,
+     "prevalence_ci": [
+      39.1,
+      55.8
+     ],
+     "iron_def": 24.8,
+     "b12_def": 37.1,
+     "folate_def": 9.6,
+     "population": 91065,
+     "cases": 43224,
+     "cases_ci": [
+      35601,
+      50839
+     ],
+     "iron_cases": 22584,
+     "b12_cases": 33785,
+     "folate_cases": 8742
+    },
+    "child_5_9": {
+     "prevalence": 25.9,
+     "prevalence_ci": [
+      18.4,
+      34.6
+     ],
+     "iron_def": 17.0,
+     "b12_def": 46.2,
+     "folate_def": 10.2,
+     "population": 123644,
+     "cases": 31978,
+     "cases_ci": [
+      22726,
+      42837
+     ],
+     "iron_cases": 21019,
+     "b12_cases": 57124,
+     "folate_cases": 12612
+    },
+    "adol_girls": {
+     "prevalence": 40.6,
+     "prevalence_ci": [
+      34.5,
+      47.0
+     ],
+     "iron_def": 34.7,
+     "b12_def": 65.5,
+     "folate_def": 8.6,
+     "population": 130254,
+     "cases": 52862,
+     "cases_ci": [
+      44975,
+      61270
+     ],
+     "iron_cases": 45198,
+     "b12_cases": 85316,
+     "folate_cases": 11202
+    },
+    "adol_boys": {
+     "prevalence": 17.9,
+     "prevalence_ci": [
+      12.6,
+      24.7
+     ],
+     "iron_def": 9.2,
+     "b12_def": 66.0,
+     "folate_def": 6.1,
+     "population": 136660,
+     "cases": 24426,
+     "cases_ci": [
+      17161,
+      33747
+     ],
+     "iron_cases": 12573,
+     "b12_cases": 90196,
+     "folate_cases": 8336
+    },
+    "women_20_59": {
+     "prevalence": 56.3,
+     "prevalence_ci": [
+      50.3,
+      62.2
+     ],
+     "iron_def": 33.1,
+     "b12_def": 54.8,
+     "folate_def": 5.9,
+     "population": 455492,
+     "cases": 256445,
+     "cases_ci": [
+      229070,
+      283393
+     ],
+     "iron_cases": 150768,
+     "b12_cases": 249609,
+     "folate_cases": 26874
+    },
+    "wra_15_49": {
+     "prevalence": 57.7,
+     "prevalence_ci": [
+      52.0,
+      63.4
+     ],
+     "iron_def": 34.7,
+     "b12_def": 57.1,
+     "folate_def": 6.0
+    },
+    "men_20_59": {
+     "prevalence": 19.9,
+     "prevalence_ci": [
+      13.8,
+      27.9
+     ],
+     "iron_def": 3.3,
+     "b12_def": 59.6,
+     "folate_def": 7.0,
+     "population": 482638,
+     "cases": 95878,
+     "cases_ci": [
+      66688,
+      134821
+     ],
+     "iron_cases": 15927,
+     "b12_cases": 287652,
+     "folate_cases": 33785
+    },
+    "women_60p": {
+     "prevalence": 58.1,
+     "prevalence_ci": [
+      53.1,
+      63.5
+     ],
+     "iron_def": 9.1,
+     "b12_def": 41.3,
+     "folate_def": 4.9,
+     "population": 139289,
+     "cases": 80861,
+     "cases_ci": [
+      74022,
+      88458
+     ],
+     "iron_cases": 12675,
+     "b12_cases": 57526,
+     "folate_cases": 6825
+    },
+    "men_60p": {
+     "prevalence": 50.1,
+     "prevalence_ci": [
+      39.1,
+      61.0
+     ],
+     "iron_def": 5.2,
+     "b12_def": 46.8,
+     "folate_def": 6.3,
+     "population": 123520,
+     "cases": 61943,
+     "cases_ci": [
+      48269,
+      75389
+     ],
+     "iron_cases": 6423,
+     "b12_cases": 57808,
+     "folate_cases": 7782
+    },
+    "pregnant": {
+     "prevalence": 45.4,
+     "prevalence_ci": [
+      38.3,
+      52.7
+     ],
+     "iron_def": 30.1,
+     "b12_def": 62.5,
+     "folate_def": 3.0,
+     "population": 14970,
+     "cases": 6797,
+     "cases_ci": [
+      5737,
+      7886
+     ],
+     "iron_cases": 4506,
+     "b12_cases": 9356,
+     "folate_cases": 449
+    },
+    "lactating": {
+     "prevalence": 59.9,
+     "prevalence_ci": [
+      53.1,
+      66.6
+     ],
+     "iron_def": 27.1,
+     "b12_def": 51.8,
+     "folate_def": 4.8,
+     "population": 19960,
+     "cases": 11963,
+     "cases_ci": [
+      10603,
+      13297
+     ],
+     "iron_cases": 5409,
+     "b12_cases": 10339,
+     "folate_cases": 958
+    }
+   },
+   "covered_population": 1717492,
+   "anaemia_cases": 666377,
+   "anaemia_cases_ci": [
+    620527,
+    718696
+   ],
+   "anaemia_rate": 38.8,
+   "iron_cases": 297082,
+   "b12_cases": 938711,
+   "folate_cases": 117565
+  },
+  {
+   "district": "Ramanathapuram",
+   "census_code": 25,
+   "population_2026": 1455403,
+   "urban_share": 0.304,
+   "nfhs5": {
+    "child": 57.2,
+    "women": 53.8,
+    "girls": 52.2
+   },
+   "nfhs5_smoothed": {
+    "child": 57.3,
+    "women": 53.8,
+    "girls": 51.6
+   },
+   "groups": {
+    "child_12_59m": {
+     "prevalence": 43.3,
+     "prevalence_ci": [
+      35.4,
+      51.4
+     ],
+     "iron_def": 23.5,
+     "b12_def": 37.2,
+     "folate_def": 9.7,
+     "population": 78408,
+     "cases": 33954,
+     "cases_ci": [
+      27766,
+      40286
+     ],
+     "iron_cases": 18426,
+     "b12_cases": 29168,
+     "folate_cases": 7606
+    },
+    "child_5_9": {
+     "prevalence": 22.1,
+     "prevalence_ci": [
+      15.8,
+      29.6
+     ],
+     "iron_def": 16.6,
+     "b12_def": 46.8,
+     "folate_def": 10.4,
+     "population": 106459,
+     "cases": 23548,
+     "cases_ci": [
+      16786,
+      31554
+     ],
+     "iron_cases": 17672,
+     "b12_cases": 49823,
+     "folate_cases": 11072
+    },
+    "adol_girls": {
+     "prevalence": 35.9,
+     "prevalence_ci": [
+      30.5,
+      41.6
+     ],
+     "iron_def": 33.3,
+     "b12_def": 65.0,
+     "folate_def": 8.9,
+     "population": 112151,
+     "cases": 40222,
+     "cases_ci": [
+      34151,
+      46633
+     ],
+     "iron_cases": 37346,
+     "b12_cases": 72898,
+     "folate_cases": 9981
+    },
+    "adol_boys": {
+     "prevalence": 15.4,
+     "prevalence_ci": [
+      10.9,
+      21.2
+     ],
+     "iron_def": 8.8,
+     "b12_def": 66.3,
+     "folate_def": 6.6,
+     "population": 117666,
+     "cases": 18173,
+     "cases_ci": [
+      12846,
+      24889
+     ],
+     "iron_cases": 10355,
+     "b12_cases": 78013,
+     "folate_cases": 7766
+    },
+    "women_20_59": {
+     "prevalence": 51.4,
+     "prevalence_ci": [
+      45.8,
+      57.0
+     ],
+     "iron_def": 31.5,
+     "b12_def": 55.2,
+     "folate_def": 6.3,
+     "population": 376342,
+     "cases": 193628,
+     "cases_ci": [
+      172422,
+      214398
+     ],
+     "iron_cases": 118548,
+     "b12_cases": 207741,
+     "folate_cases": 23710
+    },
+    "wra_15_49": {
+     "prevalence": 52.9,
+     "prevalence_ci": [
+      47.5,
+      58.3
+     ],
+     "iron_def": 33.1,
+     "b12_def": 57.4,
+     "folate_def": 6.5
+    },
+    "men_20_59": {
+     "prevalence": 17.3,
+     "prevalence_ci": [
+      12.0,
+      24.6
+     ],
+     "iron_def": 3.1,
+     "b12_def": 60.7,
+     "folate_def": 7.8,
+     "population": 398771,
+     "cases": 68806,
+     "cases_ci": [
+      47713,
+      97958
+     ],
+     "iron_cases": 12362,
+     "b12_cases": 242054,
+     "folate_cases": 31104
+    },
+    "women_60p": {
+     "prevalence": 54.0,
+     "prevalence_ci": [
+      49.4,
+      58.6
+     ],
+     "iron_def": 8.6,
+     "b12_def": 40.9,
+     "folate_def": 4.8,
+     "population": 115085,
+     "cases": 62202,
+     "cases_ci": [
+      56888,
+      67422
+     ],
+     "iron_cases": 9897,
+     "b12_cases": 47070,
+     "folate_cases": 5524
+    },
+    "men_60p": {
+     "prevalence": 46.9,
+     "prevalence_ci": [
+      36.3,
+      57.6
+     ],
+     "iron_def": 5.0,
+     "b12_def": 47.0,
+     "folate_def": 7.3,
+     "population": 102057,
+     "cases": 47887,
+     "cases_ci": [
+      37061,
+      58761
+     ],
+     "iron_cases": 5103,
+     "b12_cases": 47967,
+     "folate_cases": 7450
+    },
+    "pregnant": {
+     "prevalence": 40.6,
+     "prevalence_ci": [
+      33.8,
+      47.5
+     ],
+     "iron_def": 28.7,
+     "b12_def": 62.9,
+     "folate_def": 2.9,
+     "population": 12369,
+     "cases": 5016,
+     "cases_ci": [
+      4182,
+      5877
+     ],
+     "iron_cases": 3550,
+     "b12_cases": 7780,
+     "folate_cases": 359
+    },
+    "lactating": {
+     "prevalence": 55.1,
+     "prevalence_ci": [
+      48.4,
+      61.5
+     ],
+     "iron_def": 25.8,
+     "b12_def": 52.2,
+     "folate_def": 5.3,
+     "population": 16492,
+     "cases": 9087,
+     "cases_ci": [
+      7984,
+      10150
+     ],
+     "iron_cases": 4255,
+     "b12_cases": 8609,
+     "folate_cases": 874
+    }
+   },
+   "covered_population": 1435800,
+   "anaemia_cases": 502523,
+   "anaemia_cases_ci": [
+    467260,
+    542318
+   ],
+   "anaemia_rate": 35.0,
+   "iron_cases": 237514,
+   "b12_cases": 791123,
+   "folate_cases": 105446
+  },
+  {
+   "district": "Salem",
+   "census_code": 7,
+   "population_2026": 3744366,
+   "urban_share": 0.511,
+   "nfhs5": {
+    "child": 51.3,
+    "women": 46.5,
+    "girls": 40.9
+   },
+   "nfhs5_smoothed": {
+    "child": 52.9,
+    "women": 47.2,
+    "girls": 46.0
+   },
+   "groups": {
+    "child_12_59m": {
+     "prevalence": 40.1,
+     "prevalence_ci": [
+      32.2,
+      48.3
+     ],
+     "iron_def": 22.5,
+     "b12_def": 37.5,
+     "folate_def": 9.9,
+     "population": 166174,
+     "cases": 66610,
+     "cases_ci": [
+      53494,
+      80284
+     ],
+     "iron_cases": 37389,
+     "b12_cases": 62315,
+     "folate_cases": 16451
+    },
+    "child_5_9": {
+     "prevalence": 19.5,
+     "prevalence_ci": [
+      13.7,
+      26.4
+     ],
+     "iron_def": 16.4,
+     "b12_def": 48.1,
+     "folate_def": 10.8,
+     "population": 225624,
+     "cases": 43890,
+     "cases_ci": [
+      30930,
+      59628
+     ],
+     "iron_cases": 37002,
+     "b12_cases": 108525,
+     "folate_cases": 24367
+    },
+    "adol_girls": {
+     "prevalence": 32.3,
+     "prevalence_ci": [
+      26.9,
+      38.0
+     ],
+     "iron_def": 32.3,
+     "b12_def": 64.0,
+     "folate_def": 9.4,
+     "population": 237686,
+     "cases": 76824,
+     "cases_ci": [
+      64037,
+      90393
+     ],
+     "iron_cases": 76773,
+     "b12_cases": 152119,
+     "folate_cases": 22342
+    },
+    "adol_boys": {
+     "prevalence": 13.7,
+     "prevalence_ci": [
+      9.6,
+      19.0
+     ],
+     "iron_def": 8.5,
+     "b12_def": 67.0,
+     "folate_def": 7.8,
+     "population": 249376,
+     "cases": 34226,
+     "cases_ci": [
+      23980,
+      47439
+     ],
+     "iron_cases": 21197,
+     "b12_cases": 167082,
+     "folate_cases": 19451
+    },
+    "women_20_59": {
+     "prevalence": 47.6,
+     "prevalence_ci": [
+      41.8,
+      53.4
+     ],
+     "iron_def": 30.3,
+     "b12_def": 56.1,
+     "folate_def": 7.1,
+     "population": 1040799,
+     "cases": 495424,
+     "cases_ci": [
+      434569,
+      555701
+     ],
+     "iron_cases": 315362,
+     "b12_cases": 583888,
+     "folate_cases": 73897
+    },
+    "wra_15_49": {
+     "prevalence": 49.0,
+     "prevalence_ci": [
+      43.0,
+      54.4
+     ],
+     "iron_def": 31.8,
+     "b12_def": 58.1,
+     "folate_def": 7.4
+    },
+    "men_20_59": {
+     "prevalence": 15.4,
+     "prevalence_ci": [
+      10.6,
+      22.1
+     ],
+     "iron_def": 2.9,
+     "b12_def": 63.2,
+     "folate_def": 9.5,
+     "population": 1102828,
+     "cases": 169760,
+     "cases_ci": [
+      116677,
+      244176
+     ],
+     "iron_cases": 31982,
+     "b12_cases": 696987,
+     "folate_cases": 104769
+    },
+    "women_60p": {
+     "prevalence": 50.9,
+     "prevalence_ci": [
+      45.6,
+      55.6
+     ],
+     "iron_def": 8.2,
+     "b12_def": 40.1,
+     "folate_def": 4.6,
+     "population": 318275,
+     "cases": 161846,
+     "cases_ci": [
+      145137,
+      176826
+     ],
+     "iron_cases": 26099,
+     "b12_cases": 127628,
+     "folate_cases": 14641
+    },
+    "men_60p": {
+     "prevalence": 44.4,
+     "prevalence_ci": [
+      33.9,
+      55.4
+     ],
+     "iron_def": 4.8,
+     "b12_def": 47.5,
+     "folate_def": 9.5,
+     "population": 282244,
+     "cases": 125303,
+     "cases_ci": [
+      95627,
+      156378
+     ],
+     "iron_cases": 13548,
+     "b12_cases": 134066,
+     "folate_cases": 26813
+    },
+    "pregnant": {
+     "prevalence": 36.9,
+     "prevalence_ci": [
+      30.3,
+      43.7
+     ],
+     "iron_def": 27.7,
+     "b12_def": 63.8,
+     "folate_def": 2.8,
+     "population": 34207,
+     "cases": 12606,
+     "cases_ci": [
+      10378,
+      14965
+     ],
+     "iron_cases": 9475,
+     "b12_cases": 21824,
+     "folate_cases": 958
+    },
+    "lactating": {
+     "prevalence": 51.2,
+     "prevalence_ci": [
+      44.3,
+      58.0
+     ],
+     "iron_def": 24.7,
+     "b12_def": 53.1,
+     "folate_def": 6.2,
+     "population": 45609,
+     "cases": 23357,
+     "cases_ci": [
+      20210,
+      26454
+     ],
+     "iron_cases": 11265,
+     "b12_cases": 24218,
+     "folate_cases": 2828
+    }
+   },
+   "covered_population": 3702822,
+   "anaemia_cases": 1209845,
+   "anaemia_cases_ci": [
+    1118932,
+    1317789
+   ],
+   "anaemia_rate": 32.7,
+   "iron_cases": 580092,
+   "b12_cases": 2078652,
+   "folate_cases": 306517
+  },
+  {
+   "district": "Sivaganga",
+   "census_code": 21,
+   "population_2026": 1439978,
+   "urban_share": 0.317,
+   "nfhs5": {
+    "child": 56.4,
+    "women": 51.6,
+    "girls": 36.4
+   },
+   "nfhs5_smoothed": {
+    "child": 56.5,
+    "women": 51.9,
+    "girls": 43.5
+   },
+   "groups": {
+    "child_12_59m": {
+     "prevalence": 42.3,
+     "prevalence_ci": [
+      34.3,
+      50.3
+     ],
+     "iron_def": 23.2,
+     "b12_def": 37.2,
+     "folate_def": 9.7,
+     "population": 69311,
+     "cases": 29345,
+     "cases_ci": [
+      23780,
+      34850
+     ],
+     "iron_cases": 16080,
+     "b12_cases": 25784,
+     "folate_cases": 6723
+    },
+    "child_5_9": {
+     "prevalence": 21.3,
+     "prevalence_ci": [
+      15.2,
+      28.7
+     ],
+     "iron_def": 16.6,
+     "b12_def": 46.9,
+     "folate_def": 10.4,
+     "population": 94107,
+     "cases": 20044,
+     "cases_ci": [
+      14307,
+      27031
+     ],
+     "iron_cases": 15622,
+     "b12_cases": 44136,
+     "folate_cases": 9787
+    },
+    "adol_girls": {
+     "prevalence": 34.8,
+     "prevalence_ci": [
+      29.6,
+      40.4
+     ],
+     "iron_def": 33.0,
+     "b12_def": 65.0,
+     "folate_def": 8.9,
+     "population": 99138,
+     "cases": 34492,
+     "cases_ci": [
+      29307,
+      40009
+     ],
+     "iron_cases": 32716,
+     "b12_cases": 64440,
+     "folate_cases": 8823
+    },
+    "adol_boys": {
+     "prevalence": 14.9,
+     "prevalence_ci": [
+      10.7,
+      20.5
+     ],
+     "iron_def": 8.7,
+     "b12_def": 66.3,
+     "folate_def": 6.7,
+     "population": 104014,
+     "cases": 15513,
+     "cases_ci": [
+      11093,
+      21287
+     ],
+     "iron_cases": 9049,
+     "b12_cases": 68961,
+     "folate_cases": 6969
+    },
+    "women_20_59": {
+     "prevalence": 50.3,
+     "prevalence_ci": [
+      44.5,
+      55.9
+     ],
+     "iron_def": 31.2,
+     "b12_def": 55.3,
+     "folate_def": 6.3,
+     "population": 389229,
+     "cases": 195797,
+     "cases_ci": [
+      173251,
+      217477
+     ],
+     "iron_cases": 121439,
+     "b12_cases": 215243,
+     "folate_cases": 24521
+    },
+    "wra_15_49": {
+     "prevalence": 51.7,
+     "prevalence_ci": [
+      46.3,
+      57.1
+     ],
+     "iron_def": 32.7,
+     "b12_def": 57.5,
+     "folate_def": 6.5
+    },
+    "men_20_59": {
+     "prevalence": 16.7,
+     "prevalence_ci": [
+      11.6,
+      23.7
+     ],
+     "iron_def": 3.0,
+     "b12_def": 60.9,
+     "folate_def": 7.9,
+     "population": 412425,
+     "cases": 68803,
+     "cases_ci": [
+      47810,
+      97768
+     ],
+     "iron_cases": 12373,
+     "b12_cases": 251167,
+     "folate_cases": 32582
+    },
+    "women_60p": {
+     "prevalence": 53.1,
+     "prevalence_ci": [
+      48.3,
+      57.6
+     ],
+     "iron_def": 8.5,
+     "b12_def": 40.8,
+     "folate_def": 4.8,
+     "population": 119026,
+     "cases": 63202,
+     "cases_ci": [
+      57503,
+      68528
+     ],
+     "iron_cases": 10117,
+     "b12_cases": 48562,
+     "folate_cases": 5713
+    },
+    "men_60p": {
+     "prevalence": 46.2,
+     "prevalence_ci": [
+      35.7,
+      56.9
+     ],
+     "iron_def": 4.9,
+     "b12_def": 47.0,
+     "folate_def": 7.4,
+     "population": 105551,
+     "cases": 48731,
+     "cases_ci": [
+      37700,
+      60057
+     ],
+     "iron_cases": 5172,
+     "b12_cases": 49609,
+     "folate_cases": 7811
+    },
+    "pregnant": {
+     "prevalence": 39.4,
+     "prevalence_ci": [
+      32.9,
+      46.5
+     ],
+     "iron_def": 28.4,
+     "b12_def": 63.0,
+     "folate_def": 2.9,
+     "population": 12792,
+     "cases": 5045,
+     "cases_ci": [
+      4202,
+      5943
+     ],
+     "iron_cases": 3633,
+     "b12_cases": 8059,
+     "folate_cases": 371
+    },
+    "lactating": {
+     "prevalence": 53.9,
+     "prevalence_ci": [
+      47.1,
+      60.4
+     ],
+     "iron_def": 25.4,
+     "b12_def": 52.3,
+     "folate_def": 5.3,
+     "population": 17056,
+     "cases": 9201,
+     "cases_ci": [
+      8030,
+      10305
+     ],
+     "iron_cases": 4332,
+     "b12_cases": 8921,
+     "folate_cases": 904
+    }
+   },
+   "covered_population": 1422650,
+   "anaemia_cases": 490174,
+   "anaemia_cases_ci": [
+    454481,
+    530494
+   ],
+   "anaemia_rate": 34.5,
+   "iron_cases": 230533,
+   "b12_cases": 784882,
+   "folate_cases": 104204
+  },
+  {
+   "district": "Thanjavur",
+   "census_code": 19,
+   "population_2026": 2587130,
+   "urban_share": 0.364,
+   "nfhs5": {
+    "child": 64.8,
+    "women": 59.1,
+    "girls": 60.0
+   },
+   "nfhs5_smoothed": {
+    "child": 62.6,
+    "women": 58.6,
+    "girls": 55.4
+   },
+   "groups": {
+    "child_12_59m": {
+     "prevalence": 45.7,
+     "prevalence_ci": [
+      37.4,
+      53.7
+     ],
+     "iron_def": 24.2,
+     "b12_def": 37.3,
+     "folate_def": 9.8,
+     "population": 111960,
+     "cases": 51145,
+     "cases_ci": [
+      41894,
+      60074
+     ],
+     "iron_cases": 27094,
+     "b12_cases": 41761,
+     "folate_cases": 10972
+    },
+    "child_5_9": {
+     "prevalence": 24.2,
+     "prevalence_ci": [
+      17.3,
+      32.5
+     ],
+     "iron_def": 16.9,
+     "b12_def": 47.2,
+     "folate_def": 10.5,
+     "population": 152015,
+     "cases": 36812,
+     "cases_ci": [
+      26292,
+      49382
+     ],
+     "iron_cases": 25690,
+     "b12_cases": 71751,
+     "folate_cases": 15962
+    },
+    "adol_girls": {
+     "prevalence": 38.5,
+     "prevalence_ci": [
+      33.0,
+      44.6
+     ],
+     "iron_def": 34.1,
+     "b12_def": 64.8,
+     "folate_def": 9.0,
+     "population": 160141,
+     "cases": 61722,
+     "cases_ci": [
+      52926,
+      71426
+     ],
+     "iron_cases": 54608,
+     "b12_cases": 103772,
+     "folate_cases": 14413
+    },
+    "adol_boys": {
+     "prevalence": 16.8,
+     "prevalence_ci": [
+      11.9,
+      23.0
+     ],
+     "iron_def": 9.0,
+     "b12_def": 66.5,
+     "folate_def": 7.0,
+     "population": 168017,
+     "cases": 28230,
+     "cases_ci": [
+      20052,
+      38642
+     ],
+     "iron_cases": 15122,
+     "b12_cases": 111731,
+     "folate_cases": 11761
+    },
+    "women_20_59": {
+     "prevalence": 54.2,
+     "prevalence_ci": [
+      48.5,
+      60.1
+     ],
+     "iron_def": 32.4,
+     "b12_def": 55.5,
+     "folate_def": 6.5,
+     "population": 724960,
+     "cases": 393214,
+     "cases_ci": [
+      351486,
+      435585
+     ],
+     "iron_cases": 234887,
+     "b12_cases": 402353,
+     "folate_cases": 47122
+    },
+    "wra_15_49": {
+     "prevalence": 55.7,
+     "prevalence_ci": [
+      50.0,
+      61.3
+     ],
+     "iron_def": 34.0,
+     "b12_def": 57.6,
+     "folate_def": 6.7
+    },
+    "men_20_59": {
+     "prevalence": 18.7,
+     "prevalence_ci": [
+      13.2,
+      26.6
+     ],
+     "iron_def": 3.2,
+     "b12_def": 61.4,
+     "folate_def": 8.3,
+     "population": 768165,
+     "cases": 143771,
+     "cases_ci": [
+      101411,
+      204511
+     ],
+     "iron_cases": 24581,
+     "b12_cases": 471653,
+     "folate_cases": 63758
+    },
+    "women_60p": {
+     "prevalence": 56.4,
+     "prevalence_ci": [
+      51.7,
+      61.1
+     ],
+     "iron_def": 8.9,
+     "b12_def": 40.6,
+     "folate_def": 4.7,
+     "population": 221692,
+     "cases": 124931,
+     "cases_ci": [
+      114573,
+      135398
+     ],
+     "iron_cases": 19731,
+     "b12_cases": 90007,
+     "folate_cases": 10420
+    },
+    "men_60p": {
+     "prevalence": 48.8,
+     "prevalence_ci": [
+      37.7,
+      59.6
+     ],
+     "iron_def": 5.1,
+     "b12_def": 47.1,
+     "folate_def": 7.9,
+     "population": 196595,
+     "cases": 95879,
+     "cases_ci": [
+      74081,
+      117203
+     ],
+     "iron_cases": 10026,
+     "b12_cases": 92596,
+     "folate_cases": 15531
+    },
+    "pregnant": {
+     "prevalence": 43.3,
+     "prevalence_ci": [
+      36.6,
+      50.7
+     ],
+     "iron_def": 29.5,
+     "b12_def": 63.2,
+     "folate_def": 2.9,
+     "population": 23826,
+     "cases": 10321,
+     "cases_ci": [
+      8730,
+      12076
+     ],
+     "iron_cases": 7029,
+     "b12_cases": 15058,
+     "folate_cases": 691
+    },
+    "lactating": {
+     "prevalence": 57.9,
+     "prevalence_ci": [
+      51.1,
+      64.5
+     ],
+     "iron_def": 26.5,
+     "b12_def": 52.5,
+     "folate_def": 5.5,
+     "population": 31769,
+     "cases": 18390,
+     "cases_ci": [
+      16246,
+      20500
+     ],
+     "iron_cases": 8419,
+     "b12_cases": 16679,
+     "folate_cases": 1747
+    }
+   },
+   "covered_population": 2559140,
+   "anaemia_cases": 964415,
+   "anaemia_cases_ci": [
+    897830,
+    1041245
+   ],
+   "anaemia_rate": 37.7,
+   "iron_cases": 427187,
+   "b12_cases": 1417361,
+   "folate_cases": 192377
+  },
+  {
+   "district": "The Nilgiris",
+   "census_code": 10,
+   "population_2026": 790793,
+   "urban_share": 0.575,
+   "nfhs5": {
+    "child": 45.9,
+    "women": 44.4,
+    "girls": 37.7
+   },
+   "nfhs5_smoothed": {
+    "child": 47.6,
+    "women": 45.2,
+    "girls": 43.5
+   },
+   "groups": {
+    "child_12_59m": {
+     "prevalence": 39.1,
+     "prevalence_ci": [
+      31.2,
+      47.5
+     ],
+     "iron_def": 22.2,
+     "b12_def": 37.5,
+     "folate_def": 9.9,
+     "population": 34397,
+     "cases": 13446,
+     "cases_ci": [
+      10728,
+      16336
+     ],
+     "iron_cases": 7636,
+     "b12_cases": 12899,
+     "folate_cases": 3405
+    },
+    "child_5_9": {
+     "prevalence": 18.7,
+     "prevalence_ci": [
+      13.0,
+      25.7
+     ],
+     "iron_def": 16.3,
+     "b12_def": 48.5,
+     "folate_def": 11.0,
+     "population": 46702,
+     "cases": 8719,
+     "cases_ci": [
+      6093,
+      12016
+     ],
+     "iron_cases": 7613,
+     "b12_cases": 22651,
+     "folate_cases": 5137
+    },
+    "adol_girls": {
+     "prevalence": 31.2,
+     "prevalence_ci": [
+      26.0,
+      36.9
+     ],
+     "iron_def": 32.0,
+     "b12_def": 63.7,
+     "folate_def": 9.6,
+     "population": 49199,
+     "cases": 15374,
+     "cases_ci": [
+      12799,
+      18138
+     ],
+     "iron_cases": 15744,
+     "b12_cases": 31340,
+     "folate_cases": 4723
+    },
+    "adol_boys": {
+     "prevalence": 13.2,
+     "prevalence_ci": [
+      9.2,
+      18.5
+     ],
+     "iron_def": 8.4,
+     "b12_def": 67.2,
+     "folate_def": 8.1,
+     "population": 51619,
+     "cases": 6824,
+     "cases_ci": [
+      4773,
+      9528
+     ],
+     "iron_cases": 4336,
+     "b12_cases": 34688,
+     "folate_cases": 4181
+    },
+    "women_20_59": {
+     "prevalence": 46.4,
+     "prevalence_ci": [
+      40.2,
+      52.3
+     ],
+     "iron_def": 29.9,
+     "b12_def": 56.4,
+     "folate_def": 7.4,
+     "population": 221238,
+     "cases": 102648,
+     "cases_ci": [
+      88950,
+      115639
+     ],
+     "iron_cases": 66150,
+     "b12_cases": 124778,
+     "folate_cases": 16372
+    },
+    "wra_15_49": {
+     "prevalence": 47.7,
+     "prevalence_ci": [
+      41.6,
+      53.4
+     ],
+     "iron_def": 31.4,
+     "b12_def": 58.3,
+     "folate_def": 7.7
+    },
+    "men_20_59": {
+     "prevalence": 14.8,
+     "prevalence_ci": [
+      10.1,
+      21.5
+     ],
+     "iron_def": 2.9,
+     "b12_def": 63.9,
+     "folate_def": 10.1,
+     "population": 234423,
+     "cases": 34799,
+     "cases_ci": [
+      23786,
+      50317
+     ],
+     "iron_cases": 6798,
+     "b12_cases": 149796,
+     "folate_cases": 23677
+    },
+    "women_60p": {
+     "prevalence": 49.8,
+     "prevalence_ci": [
+      44.3,
+      55.0
+     ],
+     "iron_def": 8.1,
+     "b12_def": 39.8,
+     "folate_def": 4.5,
+     "population": 67654,
+     "cases": 33723,
+     "cases_ci": [
+      29971,
+      37184
+     ],
+     "iron_cases": 5480,
+     "b12_cases": 26926,
+     "folate_cases": 3044
+    },
+    "men_60p": {
+     "prevalence": 43.6,
+     "prevalence_ci": [
+      32.8,
+      54.5
+     ],
+     "iron_def": 4.7,
+     "b12_def": 47.6,
+     "folate_def": 10.1,
+     "population": 59995,
+     "cases": 26163,
+     "cases_ci": [
+      19678,
+      32679
+     ],
+     "iron_cases": 2820,
+     "b12_cases": 28558,
+     "folate_cases": 6060
+    },
+    "pregnant": {
+     "prevalence": 35.7,
+     "prevalence_ci": [
+      29.1,
+      42.7
+     ],
+     "iron_def": 27.4,
+     "b12_def": 64.1,
+     "folate_def": 2.8,
+     "population": 7271,
+     "cases": 2597,
+     "cases_ci": [
+      2116,
+      3108
+     ],
+     "iron_cases": 1992,
+     "b12_cases": 4661,
+     "folate_cases": 204
+    },
+    "lactating": {
+     "prevalence": 50.0,
+     "prevalence_ci": [
+      42.8,
+      56.9
+     ],
+     "iron_def": 24.3,
+     "b12_def": 53.4,
+     "folate_def": 6.5,
+     "population": 9695,
+     "cases": 4846,
+     "cases_ci": [
+      4153,
+      5519
+     ],
+     "iron_cases": 2356,
+     "b12_cases": 5177,
+     "folate_cases": 630
+    }
+   },
+   "covered_population": 782193,
+   "anaemia_cases": 249138,
+   "anaemia_cases_ci": [
+    230085,
+    271395
+   ],
+   "anaemia_rate": 31.9,
+   "iron_cases": 120925,
+   "b12_cases": 441474,
+   "folate_cases": 67433
+  },
+  {
+   "district": "Theni",
+   "census_code": 23,
+   "population_2026": 1339755,
+   "urban_share": 0.539,
+   "nfhs5": {
+    "child": 46.8,
+    "women": 41.3,
+    "girls": 35.5
+   },
+   "nfhs5_smoothed": {
+    "child": 48.8,
+    "women": 42.4,
+    "girls": 42.4
+   },
+   "groups": {
+    "child_12_59m": {
+     "prevalence": 37.8,
+     "prevalence_ci": [
+      29.5,
+      46.1
+     ],
+     "iron_def": 21.7,
+     "b12_def": 37.5,
+     "folate_def": 9.9,
+     "population": 70403,
+     "cases": 26586,
+     "cases_ci": [
+      20791,
+      32434
+     ],
+     "iron_cases": 15277,
+     "b12_cases": 26401,
+     "folate_cases": 6970
+    },
+    "child_5_9": {
+     "prevalence": 17.6,
+     "prevalence_ci": [
+      12.1,
+      24.6
+     ],
+     "iron_def": 16.2,
+     "b12_def": 48.2,
+     "folate_def": 10.9,
+     "population": 95590,
+     "cases": 16869,
+     "cases_ci": [
+      11573,
+      23484
+     ],
+     "iron_cases": 15486,
+     "b12_cases": 46074,
+     "folate_cases": 10419
+    },
+    "adol_girls": {
+     "prevalence": 29.8,
+     "prevalence_ci": [
+      24.4,
+      35.4
+     ],
+     "iron_def": 31.6,
+     "b12_def": 63.9,
+     "folate_def": 9.5,
+     "population": 100701,
+     "cases": 30040,
+     "cases_ci": [
+      24552,
+      35691
+     ],
+     "iron_cases": 31821,
+     "b12_cases": 64348,
+     "folate_cases": 9567
+    },
+    "adol_boys": {
+     "prevalence": 12.6,
+     "prevalence_ci": [
+      8.7,
+      17.8
+     ],
+     "iron_def": 8.3,
+     "b12_def": 67.1,
+     "folate_def": 7.9,
+     "population": 105653,
+     "cases": 13272,
+     "cases_ci": [
+      9217,
+      18777
+     ],
+     "iron_cases": 8769,
+     "b12_cases": 70893,
+     "folate_cases": 8347
+    },
+    "women_20_59": {
+     "prevalence": 44.8,
+     "prevalence_ci": [
+      38.5,
+      50.8
+     ],
+     "iron_def": 29.4,
+     "b12_def": 56.3,
+     "folate_def": 7.3,
+     "population": 350061,
+     "cases": 156749,
+     "cases_ci": [
+      134904,
+      177952
+     ],
+     "iron_cases": 102918,
+     "b12_cases": 197084,
+     "folate_cases": 25554
+    },
+    "wra_15_49": {
+     "prevalence": 46.1,
+     "prevalence_ci": [
+      39.8,
+      52.1
+     ],
+     "iron_def": 30.9,
+     "b12_def": 58.2,
+     "folate_def": 7.5
+    },
+    "men_20_59": {
+     "prevalence": 14.1,
+     "prevalence_ci": [
+      9.6,
+      20.6
+     ],
+     "iron_def": 2.9,
+     "b12_def": 63.5,
+     "folate_def": 9.8,
+     "population": 370923,
+     "cases": 52406,
+     "cases_ci": [
+      35493,
+      76557
+     ],
+     "iron_cases": 10757,
+     "b12_cases": 235536,
+     "folate_cases": 36350
+    },
+    "women_60p": {
+     "prevalence": 48.5,
+     "prevalence_ci": [
+      42.4,
+      54.1
+     ],
+     "iron_def": 7.9,
+     "b12_def": 39.9,
+     "folate_def": 4.6,
+     "population": 107048,
+     "cases": 51905,
+     "cases_ci": [
+      45409,
+      57889
+     ],
+     "iron_cases": 8457,
+     "b12_cases": 42712,
+     "folate_cases": 4924
+    },
+    "men_60p": {
+     "prevalence": 42.5,
+     "prevalence_ci": [
+      31.6,
+      53.6
+     ],
+     "iron_def": 4.7,
+     "b12_def": 47.5,
+     "folate_def": 9.8,
+     "population": 94930,
+     "cases": 40392,
+     "cases_ci": [
+      30044,
+      50871
+     ],
+     "iron_cases": 4462,
+     "b12_cases": 45092,
+     "folate_cases": 9303
+    },
+    "pregnant": {
+     "prevalence": 34.2,
+     "prevalence_ci": [
+      27.5,
+      41.2
+     ],
+     "iron_def": 26.9,
+     "b12_def": 63.9,
+     "folate_def": 2.8,
+     "population": 11505,
+     "cases": 3936,
+     "cases_ci": [
+      3169,
+      4741
+     ],
+     "iron_cases": 3095,
+     "b12_cases": 7352,
+     "folate_cases": 322
+    },
+    "lactating": {
+     "prevalence": 48.3,
+     "prevalence_ci": [
+      41.0,
+      55.6
+     ],
+     "iron_def": 23.9,
+     "b12_def": 53.2,
+     "folate_def": 6.3,
+     "population": 15340,
+     "cases": 7414,
+     "cases_ci": [
+      6296,
+      8524
+     ],
+     "iron_cases": 3666,
+     "b12_cases": 8161,
+     "folate_cases": 966
+    }
+   },
+   "covered_population": 1322154,
+   "anaemia_cases": 399569,
+   "anaemia_cases_ci": [
+    367675,
+    437039
+   ],
+   "anaemia_rate": 30.2,
+   "iron_cases": 204708,
+   "b12_cases": 743653,
+   "folate_cases": 112722
+  },
+  {
+   "district": "Thiruvallur",
+   "census_code": 1,
+   "population_2026": 4008949,
+   "urban_share": 0.654,
+   "nfhs5": {
+    "child": 58.4,
+    "women": 56.9,
+    "girls": 64.4
+   },
+   "nfhs5_smoothed": {
+    "child": 58.1,
+    "women": 56.5,
+    "girls": 58.3
+   },
+   "groups": {
+    "child_12_59m": {
+     "prevalence": 44.6,
+     "prevalence_ci": [
+      36.5,
+      52.8
+     ],
+     "iron_def": 23.9,
+     "b12_def": 37.7,
+     "folate_def": 10.0,
+     "population": 191193,
+     "cases": 85360,
+     "cases_ci": [
+      69829,
+      100919
+     ],
+     "iron_cases": 45695,
+     "b12_cases": 72080,
+     "folate_cases": 19119
+    },
+    "child_5_9": {
+     "prevalence": 23.3,
+     "prevalence_ci": [
+      16.6,
+      31.3
+     ],
+     "iron_def": 16.8,
+     "b12_def": 48.9,
+     "folate_def": 11.1,
+     "population": 259594,
+     "cases": 60459,
+     "cases_ci": [
+      43157,
+      81180
+     ],
+     "iron_cases": 43612,
+     "b12_cases": 126942,
+     "folate_cases": 28815
+    },
+    "adol_girls": {
+     "prevalence": 37.4,
+     "prevalence_ci": [
+      32.0,
+      43.2
+     ],
+     "iron_def": 33.7,
+     "b12_def": 63.4,
+     "folate_def": 9.8,
+     "population": 273472,
+     "cases": 102196,
+     "cases_ci": [
+      87444,
+      118035
+     ],
+     "iron_cases": 92160,
+     "b12_cases": 173382,
+     "folate_cases": 26800
+    },
+    "adol_boys": {
+     "prevalence": 16.2,
+     "prevalence_ci": [
+      11.5,
+      22.1
+     ],
+     "iron_def": 8.9,
+     "b12_def": 67.5,
+     "folate_def": 8.5,
+     "population": 286922,
+     "cases": 46484,
+     "cases_ci": [
+      33088,
+      63488
+     ],
+     "iron_cases": 25536,
+     "b12_cases": 193672,
+     "folate_cases": 24388
+    },
+    "women_20_59": {
+     "prevalence": 53.0,
+     "prevalence_ci": [
+      47.2,
+      58.7
+     ],
+     "iron_def": 32.0,
+     "b12_def": 56.8,
+     "folate_def": 7.7,
+     "population": 1087240,
+     "cases": 576568,
+     "cases_ci": [
+      513703,
+      638127
+     ],
+     "iron_cases": 347917,
+     "b12_cases": 617552,
+     "folate_cases": 83717
+    },
+    "wra_15_49": {
+     "prevalence": 54.5,
+     "prevalence_ci": [
+      49.0,
+      60.0
+     ],
+     "iron_def": 33.6,
+     "b12_def": 58.5,
+     "folate_def": 8.0
+    },
+    "men_20_59": {
+     "prevalence": 18.1,
+     "prevalence_ci": [
+      12.6,
+      25.5
+     ],
+     "iron_def": 3.1,
+     "b12_def": 64.9,
+     "folate_def": 10.7,
+     "population": 1152036,
+     "cases": 208175,
+     "cases_ci": [
+      145024,
+      294042
+     ],
+     "iron_cases": 35713,
+     "b12_cases": 747671,
+     "folate_cases": 123268
+    },
+    "women_60p": {
+     "prevalence": 55.4,
+     "prevalence_ci": [
+      50.8,
+      60.0
+     ],
+     "iron_def": 8.8,
+     "b12_def": 39.5,
+     "folate_def": 4.4,
+     "population": 332477,
+     "cases": 184044,
+     "cases_ci": [
+      168747,
+      199542
+     ],
+     "iron_cases": 29258,
+     "b12_cases": 131328,
+     "folate_cases": 14629
+    },
+    "men_60p": {
+     "prevalence": 48.0,
+     "prevalence_ci": [
+      37.1,
+      58.7
+     ],
+     "iron_def": 5.0,
+     "b12_def": 47.8,
+     "folate_def": 11.0,
+     "population": 294838,
+     "cases": 141425,
+     "cases_ci": [
+      109375,
+      173042
+     ],
+     "iron_cases": 14742,
+     "b12_cases": 140933,
+     "folate_cases": 32432
+    },
+    "pregnant": {
+     "prevalence": 42.1,
+     "prevalence_ci": [
+      35.4,
+      49.1
+     ],
+     "iron_def": 29.2,
+     "b12_def": 64.4,
+     "folate_def": 2.7,
+     "population": 35733,
+     "cases": 15048,
+     "cases_ci": [
+      12663,
+      17561
+     ],
+     "iron_cases": 10434,
+     "b12_cases": 23012,
+     "folate_cases": 965
+    },
+    "lactating": {
+     "prevalence": 56.7,
+     "prevalence_ci": [
+      50.1,
+      63.3
+     ],
+     "iron_def": 26.2,
+     "b12_def": 53.7,
+     "folate_def": 6.8,
+     "population": 47644,
+     "cases": 27005,
+     "cases_ci": [
+      23852,
+      30165
+     ],
+     "iron_cases": 12483,
+     "b12_cases": 25585,
+     "folate_cases": 3240
+    }
+   },
+   "covered_population": 3961151,
+   "anaemia_cases": 1446764,
+   "anaemia_cases_ci": [
+    1345656,
+    1561980
+   ],
+   "anaemia_rate": 36.5,
+   "iron_cases": 657550,
+   "b12_cases": 2252157,
+   "folate_cases": 357373
+  },
+  {
+   "district": "Thiruvarur",
+   "census_code": 18,
+   "population_2026": 1359517,
+   "urban_share": 0.213,
+   "nfhs5": {
+    "child": 45.0,
+    "women": 58.3,
+    "girls": 49.0
+   },
+   "nfhs5_smoothed": {
+    "child": 46.7,
+    "women": 58.0,
+    "girls": 49.8
+   },
+   "groups": {
+    "child_12_59m": {
+     "prevalence": 45.4,
+     "prevalence_ci": [
+      37.2,
+      53.5
+     ],
+     "iron_def": 24.1,
+     "b12_def": 37.1,
+     "folate_def": 9.6,
+     "population": 58834,
+     "cases": 26708,
+     "cases_ci": [
+      21910,
+      31486
+     ],
+     "iron_cases": 14179,
+     "b12_cases": 21827,
+     "folate_cases": 5648
+    },
+    "child_5_9": {
+     "prevalence": 24.0,
+     "prevalence_ci": [
+      17.1,
+      32.0
+     ],
+     "iron_def": 16.8,
+     "b12_def": 46.3,
+     "folate_def": 10.2,
+     "population": 79883,
+     "cases": 19138,
+     "cases_ci": [
+      13641,
+      25533
+     ],
+     "iron_cases": 13420,
+     "b12_cases": 36986,
+     "folate_cases": 8148
+    },
+    "adol_girls": {
+     "prevalence": 38.2,
+     "prevalence_ci": [
+      32.6,
+      44.1
+     ],
+     "iron_def": 34.0,
+     "b12_def": 65.5,
+     "folate_def": 8.6,
+     "population": 84153,
+     "cases": 32161,
+     "cases_ci": [
+      27435,
+      37149
+     ],
+     "iron_cases": 28612,
+     "b12_cases": 55120,
+     "folate_cases": 7237
+    },
+    "adol_boys": {
+     "prevalence": 16.6,
+     "prevalence_ci": [
+      11.8,
+      22.8
+     ],
+     "iron_def": 9.0,
+     "b12_def": 66.0,
+     "folate_def": 6.1,
+     "population": 88292,
+     "cases": 14686,
+     "cases_ci": [
+      10433,
+      20111
+     ],
+     "iron_cases": 7946,
+     "b12_cases": 58273,
+     "folate_cases": 5386
+    },
+    "women_20_59": {
+     "prevalence": 53.9,
+     "prevalence_ci": [
+      48.1,
+      59.8
+     ],
+     "iron_def": 32.3,
+     "b12_def": 54.8,
+     "folate_def": 5.9,
+     "population": 380961,
+     "cases": 205360,
+     "cases_ci": [
+      183363,
+      227764
+     ],
+     "iron_cases": 123050,
+     "b12_cases": 208767,
+     "folate_cases": 22477
+    },
+    "wra_15_49": {
+     "prevalence": 55.3,
+     "prevalence_ci": [
+      49.8,
+      60.9
+     ],
+     "iron_def": 33.9,
+     "b12_def": 57.2,
+     "folate_def": 6.1
+    },
+    "men_20_59": {
+     "prevalence": 18.5,
+     "prevalence_ci": [
+      12.9,
+      26.2
+     ],
+     "iron_def": 3.2,
+     "b12_def": 59.6,
+     "folate_def": 7.1,
+     "population": 403665,
+     "cases": 74823,
+     "cases_ci": [
+      52174,
+      105729
+     ],
+     "iron_cases": 12917,
+     "b12_cases": 240584,
+     "folate_cases": 28660
+    },
+    "women_60p": {
+     "prevalence": 56.1,
+     "prevalence_ci": [
+      51.4,
+      60.6
+     ],
+     "iron_def": 8.8,
+     "b12_def": 41.2,
+     "folate_def": 4.9,
+     "population": 116497,
+     "cases": 65330,
+     "cases_ci": [
+      59831,
+      70649
+     ],
+     "iron_cases": 10252,
+     "b12_cases": 47997,
+     "folate_cases": 5708
+    },
+    "men_60p": {
+     "prevalence": 48.5,
+     "prevalence_ci": [
+      37.6,
+      59.4
+     ],
+     "iron_def": 5.1,
+     "b12_def": 46.8,
+     "folate_def": 6.3,
+     "population": 103309,
+     "cases": 50154,
+     "cases_ci": [
+      38832,
+      61391
+     ],
+     "iron_cases": 5269,
+     "b12_cases": 48349,
+     "folate_cases": 6508
+    },
+    "pregnant": {
+     "prevalence": 43.0,
+     "prevalence_ci": [
+      36.1,
+      50.3
+     ],
+     "iron_def": 29.4,
+     "b12_def": 62.6,
+     "folate_def": 3.0,
+     "population": 12521,
+     "cases": 5382,
+     "cases_ci": [
+      4518,
+      6297
+     ],
+     "iron_cases": 3681,
+     "b12_cases": 7838,
+     "folate_cases": 376
+    },
+    "lactating": {
+     "prevalence": 57.6,
+     "prevalence_ci": [
+      50.8,
+      64.3
+     ],
+     "iron_def": 26.4,
+     "b12_def": 51.8,
+     "folate_def": 4.9,
+     "population": 16694,
+     "cases": 9608,
+     "cases_ci": [
+      8487,
+      10734
+     ],
+     "iron_cases": 4407,
+     "b12_cases": 8648,
+     "folate_cases": 818
+    }
+   },
+   "covered_population": 1344809,
+   "anaemia_cases": 503349,
+   "anaemia_cases_ci": [
+    467837,
+    544883
+   ],
+   "anaemia_rate": 37.4,
+   "iron_cases": 223733,
+   "b12_cases": 734389,
+   "folate_cases": 90966
+  },
+  {
+   "district": "Thoothukkudi",
+   "census_code": 26,
+   "population_2026": 1882020,
+   "urban_share": 0.472,
+   "nfhs5": {
+    "child": 55.6,
+    "women": 56.3,
+    "girls": 44.3
+   },
+   "nfhs5_smoothed": {
+    "child": 55.6,
+    "women": 56.0,
+    "girls": 47.1
+   },
+   "groups": {
+    "child_12_59m": {
+     "prevalence": 44.4,
+     "prevalence_ci": [
+      36.3,
+      52.5
+     ],
+     "iron_def": 23.8,
+     "b12_def": 37.4,
+     "folate_def": 9.8,
+     "population": 86848,
+     "cases": 38546,
+     "cases_ci": [
+      31565,
+      45631
+     ],
+     "iron_cases": 20670,
+     "b12_cases": 32481,
+     "folate_cases": 8511
+    },
+    "child_5_9": {
+     "prevalence": 23.1,
+     "prevalence_ci": [
+      16.5,
+      30.9
+     ],
+     "iron_def": 16.7,
+     "b12_def": 47.8,
+     "folate_def": 10.7,
+     "population": 117918,
+     "cases": 27189,
+     "cases_ci": [
+      19423,
+      36460
+     ],
+     "iron_cases": 19692,
+     "b12_cases": 56365,
+     "folate_cases": 12617
+    },
+    "adol_girls": {
+     "prevalence": 37.1,
+     "prevalence_ci": [
+      31.7,
+      42.9
+     ],
+     "iron_def": 33.6,
+     "b12_def": 64.2,
+     "folate_def": 9.3,
+     "population": 124222,
+     "cases": 46053,
+     "cases_ci": [
+      39324,
+      53293
+     ],
+     "iron_cases": 41739,
+     "b12_cases": 79751,
+     "folate_cases": 11553
+    },
+    "adol_boys": {
+     "prevalence": 16.1,
+     "prevalence_ci": [
+      11.3,
+      21.9
+     ],
+     "iron_def": 8.9,
+     "b12_def": 66.9,
+     "folate_def": 7.5,
+     "population": 130332,
+     "cases": 20919,
+     "cases_ci": [
+      14760,
+      28501
+     ],
+     "iron_cases": 11600,
+     "b12_cases": 87192,
+     "folate_cases": 9775
+    },
+    "women_20_59": {
+     "prevalence": 52.7,
+     "prevalence_ci": [
+      47.1,
+      58.2
+     ],
+     "iron_def": 31.9,
+     "b12_def": 56.0,
+     "folate_def": 7.0,
+     "population": 516348,
+     "cases": 272227,
+     "cases_ci": [
+      243073,
+      300400
+     ],
+     "iron_cases": 164715,
+     "b12_cases": 289155,
+     "folate_cases": 36144
+    },
+    "wra_15_49": {
+     "prevalence": 54.1,
+     "prevalence_ci": [
+      48.7,
+      59.6
+     ],
+     "iron_def": 33.5,
+     "b12_def": 58.0,
+     "folate_def": 7.2
+    },
+    "men_20_59": {
+     "prevalence": 17.9,
+     "prevalence_ci": [
+      12.4,
+      25.3
+     ],
+     "iron_def": 3.1,
+     "b12_def": 62.7,
+     "folate_def": 9.2,
+     "population": 547121,
+     "cases": 97980,
+     "cases_ci": [
+      68096,
+      138445
+     ],
+     "iron_cases": 16961,
+     "b12_cases": 343045,
+     "folate_cases": 50335
+    },
+    "women_60p": {
+     "prevalence": 55.1,
+     "prevalence_ci": [
+      50.5,
+      59.6
+     ],
+     "iron_def": 8.7,
+     "b12_def": 40.2,
+     "folate_def": 4.6,
+     "population": 157899,
+     "cases": 87003,
+     "cases_ci": [
+      79771,
+      94126
+     ],
+     "iron_cases": 13737,
+     "b12_cases": 63475,
+     "folate_cases": 7263
+    },
+    "men_60p": {
+     "prevalence": 47.8,
+     "prevalence_ci": [
+      36.9,
+      58.5
+     ],
+     "iron_def": 5.0,
+     "b12_def": 47.4,
+     "folate_def": 9.1,
+     "population": 140023,
+     "cases": 66879,
+     "cases_ci": [
+      51618,
+      81857
+     ],
+     "iron_cases": 7001,
+     "b12_cases": 66371,
+     "folate_cases": 12742
+    },
+    "pregnant": {
+     "prevalence": 41.8,
+     "prevalence_ci": [
+      35.2,
+      49.0
+     ],
+     "iron_def": 29.1,
+     "b12_def": 63.6,
+     "folate_def": 2.8,
+     "population": 16970,
+     "cases": 7094,
+     "cases_ci": [
+      5966,
+      8314
+     ],
+     "iron_cases": 4938,
+     "b12_cases": 10793,
+     "folate_cases": 475
+    },
+    "lactating": {
+     "prevalence": 56.4,
+     "prevalence_ci": [
+      49.6,
+      62.9
+     ],
+     "iron_def": 26.1,
+     "b12_def": 52.9,
+     "folate_def": 6.0,
+     "population": 22627,
+     "cases": 12755,
+     "cases_ci": [
+      11225,
+      14223
+     ],
+     "iron_cases": 5906,
+     "b12_cases": 11970,
+     "folate_cases": 1358
+    }
+   },
+   "covered_population": 1860308,
+   "anaemia_cases": 676645,
+   "anaemia_cases_ci": [
+    628435,
+    730139
+   ],
+   "anaemia_rate": 36.4,
+   "iron_cases": 306959,
+   "b12_cases": 1040598,
+   "folate_cases": 150773
+  },
+  {
+   "district": "Tiruchirappalli",
+   "census_code": 13,
+   "population_2026": 2927365,
+   "urban_share": 0.483,
+   "nfhs5": {
+    "child": 82.3,
+    "women": 62.5,
+    "girls": 64.7
+   },
+   "nfhs5_smoothed": {
+    "child": 76.4,
+    "women": 61.9,
+    "girls": 59.6
+   },
+   "groups": {
+    "child_12_59m": {
+     "prevalence": 47.4,
+     "prevalence_ci": [
+      39.0,
+      55.8
+     ],
+     "iron_def": 24.8,
+     "b12_def": 37.4,
+     "folate_def": 9.8,
+     "population": 138965,
+     "cases": 65899,
+     "cases_ci": [
+      54127,
+      77564
+     ],
+     "iron_cases": 34463,
+     "b12_cases": 51973,
+     "folate_cases": 13619
+    },
+    "child_5_9": {
+     "prevalence": 25.8,
+     "prevalence_ci": [
+      18.5,
+      34.6
+     ],
+     "iron_def": 17.0,
+     "b12_def": 47.9,
+     "folate_def": 10.8,
+     "population": 188680,
+     "cases": 48720,
+     "cases_ci": [
+      34956,
+      65342
+     ],
+     "iron_cases": 32076,
+     "b12_cases": 90378,
+     "folate_cases": 20377
+    },
+    "adol_girls": {
+     "prevalence": 40.5,
+     "prevalence_ci": [
+      34.8,
+      46.6
+     ],
+     "iron_def": 34.6,
+     "b12_def": 64.2,
+     "folate_def": 9.4,
+     "population": 198767,
+     "cases": 80566,
+     "cases_ci": [
+      69123,
+      92687
+     ],
+     "iron_cases": 68773,
+     "b12_cases": 127609,
+     "folate_cases": 18684
+    },
+    "adol_boys": {
+     "prevalence": 17.8,
+     "prevalence_ci": [
+      12.6,
+      24.5
+     ],
+     "iron_def": 9.2,
+     "b12_def": 66.9,
+     "folate_def": 7.6,
+     "population": 208543,
+     "cases": 37217,
+     "cases_ci": [
+      26290,
+      51100
+     ],
+     "iron_cases": 19186,
+     "b12_cases": 139515,
+     "folate_cases": 15849
+    },
+    "women_20_59": {
+     "prevalence": 56.3,
+     "prevalence_ci": [
+      50.3,
+      62.1
+     ],
+     "iron_def": 33.1,
+     "b12_def": 56.0,
+     "folate_def": 7.0,
+     "population": 795230,
+     "cases": 447318,
+     "cases_ci": [
+      399908,
+      493700
+     ],
+     "iron_cases": 263221,
+     "b12_cases": 445329,
+     "folate_cases": 55666
+    },
+    "wra_15_49": {
+     "prevalence": 57.7,
+     "prevalence_ci": [
+      52.0,
+      63.4
+     ],
+     "iron_def": 34.7,
+     "b12_def": 58.0,
+     "folate_def": 7.3
+    },
+    "men_20_59": {
+     "prevalence": 19.8,
+     "prevalence_ci": [
+      13.8,
+      28.1
+     ],
+     "iron_def": 3.2,
+     "b12_def": 62.8,
+     "folate_def": 9.3,
+     "population": 842624,
+     "cases": 167146,
+     "cases_ci": [
+      116020,
+      236564
+     ],
+     "iron_cases": 26964,
+     "b12_cases": 529168,
+     "folate_cases": 78364
+    },
+    "women_60p": {
+     "prevalence": 58.0,
+     "prevalence_ci": [
+      53.1,
+      63.3
+     ],
+     "iron_def": 9.1,
+     "b12_def": 40.2,
+     "folate_def": 4.6,
+     "population": 243181,
+     "cases": 141072,
+     "cases_ci": [
+      129052,
+      153841
+     ],
+     "iron_cases": 22129,
+     "b12_cases": 97759,
+     "folate_cases": 11186
+    },
+    "men_60p": {
+     "prevalence": 50.1,
+     "prevalence_ci": [
+      39.2,
+      60.9
+     ],
+     "iron_def": 5.2,
+     "b12_def": 47.4,
+     "folate_def": 9.2,
+     "population": 215651,
+     "cases": 108072,
+     "cases_ci": [
+      84536,
+      131280
+     ],
+     "iron_cases": 11214,
+     "b12_cases": 102218,
+     "folate_cases": 19840
+    },
+    "pregnant": {
+     "prevalence": 45.4,
+     "prevalence_ci": [
+      38.2,
+      52.6
+     ],
+     "iron_def": 30.1,
+     "b12_def": 63.7,
+     "folate_def": 2.8,
+     "population": 26136,
+     "cases": 11853,
+     "cases_ci": [
+      9991,
+      13749
+     ],
+     "iron_cases": 7867,
+     "b12_cases": 16649,
+     "folate_cases": 732
+    },
+    "lactating": {
+     "prevalence": 59.9,
+     "prevalence_ci": [
+      53.2,
+      66.6
+     ],
+     "iron_def": 27.1,
+     "b12_def": 53.0,
+     "folate_def": 6.1,
+     "population": 34848,
+     "cases": 20868,
+     "cases_ci": [
+      18528,
+      23202
+     ],
+     "iron_cases": 9444,
+     "b12_cases": 18469,
+     "folate_cases": 2126
+    }
+   },
+   "covered_population": 2892624,
+   "anaemia_cases": 1128730,
+   "anaemia_cases_ci": [
+    1049185,
+    1217755
+   ],
+   "anaemia_rate": 39.0,
+   "iron_cases": 495337,
+   "b12_cases": 1619067,
+   "folate_cases": 236443
+  },
+  {
+   "district": "Tirunelveli",
+   "census_code": 27,
+   "population_2026": 3309047,
+   "urban_share": 0.485,
+   "nfhs5": {
+    "child": 49.9,
+    "women": 51.5,
+    "girls": 54.5
+   },
+   "nfhs5_smoothed": {
+    "child": 51.6,
+    "women": 51.7,
+    "girls": 53.3
+   },
+   "groups": {
+    "child_12_59m": {
+     "prevalence": 42.3,
+     "prevalence_ci": [
+      34.3,
+      50.3
+     ],
+     "iron_def": 23.1,
+     "b12_def": 37.4,
+     "folate_def": 9.8,
+     "population": 161467,
+     "cases": 68243,
+     "cases_ci": [
+      55407,
+      81178
+     ],
+     "iron_cases": 37299,
+     "b12_cases": 60389,
+     "folate_cases": 15824
+    },
+    "child_5_9": {
+     "prevalence": 21.2,
+     "prevalence_ci": [
+      15.0,
+      28.6
+     ],
+     "iron_def": 16.6,
+     "b12_def": 47.9,
+     "folate_def": 10.8,
+     "population": 219233,
+     "cases": 46559,
+     "cases_ci": [
+      32835,
+      62716
+     ],
+     "iron_cases": 36393,
+     "b12_cases": 105013,
+     "folate_cases": 23677
+    },
+    "adol_girls": {
+     "prevalence": 34.7,
+     "prevalence_ci": [
+      29.4,
+      40.4
+     ],
+     "iron_def": 33.0,
+     "b12_def": 64.2,
+     "folate_def": 9.4,
+     "population": 230953,
+     "cases": 80162,
+     "cases_ci": [
+      67959,
+      93393
+     ],
+     "iron_cases": 76215,
+     "b12_cases": 148272,
+     "folate_cases": 21710
+    },
+    "adol_boys": {
+     "prevalence": 14.9,
+     "prevalence_ci": [
+      10.5,
+      20.3
+     ],
+     "iron_def": 8.7,
+     "b12_def": 66.9,
+     "folate_def": 7.6,
+     "population": 242312,
+     "cases": 36043,
+     "cases_ci": [
+      25417,
+      49163
+     ],
+     "iron_cases": 21081,
+     "b12_cases": 162107,
+     "folate_cases": 18416
+    },
+    "women_20_59": {
+     "prevalence": 50.2,
+     "prevalence_ci": [
+      44.5,
+      55.8
+     ],
+     "iron_def": 31.1,
+     "b12_def": 56.0,
+     "folate_def": 7.0,
+     "population": 889967,
+     "cases": 446900,
+     "cases_ci": [
+      396465,
+      496192
+     ],
+     "iron_cases": 276780,
+     "b12_cases": 498381,
+     "folate_cases": 62298
+    },
+    "wra_15_49": {
+     "prevalence": 51.6,
+     "prevalence_ci": [
+      46.0,
+      57.1
+     ],
+     "iron_def": 32.7,
+     "b12_def": 58.0,
+     "folate_def": 7.3
+    },
+    "men_20_59": {
+     "prevalence": 16.6,
+     "prevalence_ci": [
+      11.5,
+      23.8
+     ],
+     "iron_def": 3.0,
+     "b12_def": 62.9,
+     "folate_def": 9.3,
+     "population": 943006,
+     "cases": 156908,
+     "cases_ci": [
+      108305,
+      224122
+     ],
+     "iron_cases": 28290,
+     "b12_cases": 593151,
+     "folate_cases": 87700
+    },
+    "women_60p": {
+     "prevalence": 53.0,
+     "prevalence_ci": [
+      48.3,
+      57.4
+     ],
+     "iron_def": 8.5,
+     "b12_def": 40.2,
+     "folate_def": 4.6,
+     "population": 272151,
+     "cases": 144310,
+     "cases_ci": [
+      131555,
+      156264
+     ],
+     "iron_cases": 23133,
+     "b12_cases": 109405,
+     "folate_cases": 12519
+    },
+    "men_60p": {
+     "prevalence": 46.1,
+     "prevalence_ci": [
+      35.4,
+      57.0
+     ],
+     "iron_def": 4.9,
+     "b12_def": 47.4,
+     "folate_def": 9.2,
+     "population": 241341,
+     "cases": 111282,
+     "cases_ci": [
+      85555,
+      137521
+     ],
+     "iron_cases": 11826,
+     "b12_cases": 114396,
+     "folate_cases": 22203
+    },
+    "pregnant": {
+     "prevalence": 39.4,
+     "prevalence_ci": [
+      32.9,
+      46.2
+     ],
+     "iron_def": 28.4,
+     "b12_def": 63.7,
+     "folate_def": 2.8,
+     "population": 29250,
+     "cases": 11511,
+     "cases_ci": [
+      9625,
+      13520
+     ],
+     "iron_cases": 8307,
+     "b12_cases": 18632,
+     "folate_cases": 819
+    },
+    "lactating": {
+     "prevalence": 53.9,
+     "prevalence_ci": [
+      47.1,
+      60.3
+     ],
+     "iron_def": 25.4,
+     "b12_def": 53.0,
+     "folate_def": 6.1,
+     "population": 38999,
+     "cases": 21003,
+     "cases_ci": [
+      18362,
+      23533
+     ],
+     "iron_cases": 9906,
+     "b12_cases": 20670,
+     "folate_cases": 2379
+    }
+   },
+   "covered_population": 3268680,
+   "anaemia_cases": 1122922,
+   "anaemia_cases_ci": [
+    1043517,
+    1214474
+   ],
+   "anaemia_rate": 34.4,
+   "iron_cases": 529230,
+   "b12_cases": 1830416,
+   "folate_cases": 267545
+  },
+  {
+   "district": "Tiruppur",
+   "census_code": 32,
+   "population_2026": 2665804,
+   "urban_share": 0.601,
+   "nfhs5": {
+    "child": 44.8,
+    "women": 55.9,
+    "girls": 56.0
+   },
+   "nfhs5_smoothed": {
+    "child": 47.3,
+    "women": 55.7,
+    "girls": 54.6
+   },
+   "groups": {
+    "child_12_59m": {
+     "prevalence": 44.2,
+     "prevalence_ci": [
+      36.2,
+      52.5
+     ],
+     "iron_def": 23.8,
+     "b12_def": 37.6,
+     "folate_def": 9.9,
+     "population": 104770,
+     "cases": 46346,
+     "cases_ci": [
+      37892,
+      54998
+     ],
+     "iron_cases": 24935,
+     "b12_cases": 39394,
+     "folate_cases": 10372
+    },
+    "child_5_9": {
+     "prevalence": 22.9,
+     "prevalence_ci": [
+      16.4,
+      30.7
+     ],
+     "iron_def": 16.7,
+     "b12_def": 48.6,
+     "folate_def": 11.0,
+     "population": 142252,
+     "cases": 32616,
+     "cases_ci": [
+      23313,
+      43618
+     ],
+     "iron_cases": 23756,
+     "b12_cases": 69135,
+     "folate_cases": 15648
+    },
+    "adol_girls": {
+     "prevalence": 36.9,
+     "prevalence_ci": [
+      31.4,
+      42.6
+     ],
+     "iron_def": 33.6,
+     "b12_def": 63.6,
+     "folate_def": 9.7,
+     "population": 149857,
+     "cases": 55309,
+     "cases_ci": [
+      47063,
+      63909
+     ],
+     "iron_cases": 50352,
+     "b12_cases": 95309,
+     "folate_cases": 14536
+    },
+    "adol_boys": {
+     "prevalence": 16.0,
+     "prevalence_ci": [
+      11.3,
+      21.7
+     ],
+     "iron_def": 8.9,
+     "b12_def": 67.3,
+     "folate_def": 8.2,
+     "population": 157227,
+     "cases": 25104,
+     "cases_ci": [
+      17787,
+      34187
+     ],
+     "iron_cases": 13993,
+     "b12_cases": 105814,
+     "folate_cases": 12893
+    },
+    "women_20_59": {
+     "prevalence": 52.5,
+     "prevalence_ci": [
+      46.9,
+      58.3
+     ],
+     "iron_def": 31.9,
+     "b12_def": 56.5,
+     "folate_def": 7.5,
+     "population": 768633,
+     "cases": 403906,
+     "cases_ci": [
+      360111,
+      448064
+     ],
+     "iron_cases": 245194,
+     "b12_cases": 434278,
+     "folate_cases": 57647
+    },
+    "wra_15_49": {
+     "prevalence": 54.0,
+     "prevalence_ci": [
+      48.3,
+      59.3
+     ],
+     "iron_def": 33.5,
+     "b12_def": 58.4,
+     "folate_def": 7.8
+    },
+    "men_20_59": {
+     "prevalence": 17.8,
+     "prevalence_ci": [
+      12.5,
+      25.2
+     ],
+     "iron_def": 3.1,
+     "b12_def": 64.3,
+     "folate_def": 10.3,
+     "population": 814441,
+     "cases": 145118,
+     "cases_ci": [
+      101425,
+      205545
+     ],
+     "iron_cases": 25248,
+     "b12_cases": 523686,
+     "folate_cases": 83887
+    },
+    "women_60p": {
+     "prevalence": 55.0,
+     "prevalence_ci": [
+      50.4,
+      59.6
+     ],
+     "iron_def": 8.7,
+     "b12_def": 39.7,
+     "folate_def": 4.5,
+     "population": 235047,
+     "cases": 129176,
+     "cases_ci": [
+      118437,
+      140110
+     ],
+     "iron_cases": 20449,
+     "b12_cases": 93314,
+     "folate_cases": 10577
+    },
+    "men_60p": {
+     "prevalence": 47.6,
+     "prevalence_ci": [
+      36.8,
+      58.7
+     ],
+     "iron_def": 5.0,
+     "b12_def": 47.7,
+     "folate_def": 10.4,
+     "population": 208438,
+     "cases": 99317,
+     "cases_ci": [
+      76726,
+      122265
+     ],
+     "iron_cases": 10422,
+     "b12_cases": 99425,
+     "folate_cases": 21678
+    },
+    "pregnant": {
+     "prevalence": 41.6,
+     "prevalence_ci": [
+      34.7,
+      48.7
+     ],
+     "iron_def": 29.0,
+     "b12_def": 64.2,
+     "folate_def": 2.7,
+     "population": 25262,
+     "cases": 10518,
+     "cases_ci": [
+      8778,
+      12298
+     ],
+     "iron_cases": 7326,
+     "b12_cases": 16218,
+     "folate_cases": 682
+    },
+    "lactating": {
+     "prevalence": 56.2,
+     "prevalence_ci": [
+      49.2,
+      62.8
+     ],
+     "iron_def": 26.1,
+     "b12_def": 53.5,
+     "folate_def": 6.6,
+     "population": 33682,
+     "cases": 18929,
+     "cases_ci": [
+      16578,
+      21141
+     ],
+     "iron_cases": 8791,
+     "b12_cases": 18020,
+     "folate_cases": 2223
+    }
+   },
+   "covered_population": 2639611,
+   "anaemia_cases": 966338,
+   "anaemia_cases_ci": [
+    897066,
+    1045493
+   ],
+   "anaemia_rate": 36.6,
+   "iron_cases": 430466,
+   "b12_cases": 1494593,
+   "folate_cases": 230143
+  },
+  {
+   "district": "Tiruvannamalai",
+   "census_code": 5,
+   "population_2026": 2650559,
+   "urban_share": 0.207,
+   "nfhs5": {
+    "child": 64.7,
+    "women": 56.3,
+    "girls": 49.3
+   },
+   "nfhs5_smoothed": {
+    "child": 63.8,
+    "women": 56.2,
+    "girls": 51.3
+   },
+   "groups": {
+    "child_12_59m": {
+     "prevalence": 44.5,
+     "prevalence_ci": [
+      36.3,
+      52.9
+     ],
+     "iron_def": 23.8,
+     "b12_def": 37.1,
+     "folate_def": 9.6,
+     "population": 122313,
+     "cases": 54440,
+     "cases_ci": [
+      44404,
+      64685
+     ],
+     "iron_cases": 29110,
+     "b12_cases": 45378,
+     "folate_cases": 11742
+    },
+    "child_5_9": {
+     "prevalence": 23.2,
+     "prevalence_ci": [
+      16.6,
+      30.9
+     ],
+     "iron_def": 16.8,
+     "b12_def": 46.2,
+     "folate_def": 10.2,
+     "population": 166071,
+     "cases": 38476,
+     "cases_ci": [
+      27583,
+      51337
+     ],
+     "iron_cases": 27900,
+     "b12_cases": 76725,
+     "folate_cases": 16939
+    },
+    "adol_girls": {
+     "prevalence": 37.2,
+     "prevalence_ci": [
+      31.8,
+      43.0
+     ],
+     "iron_def": 33.7,
+     "b12_def": 65.5,
+     "folate_def": 8.6,
+     "population": 174950,
+     "cases": 65108,
+     "cases_ci": [
+      55565,
+      75271
+     ],
+     "iron_cases": 58958,
+     "b12_cases": 114592,
+     "folate_cases": 15046
+    },
+    "adol_boys": {
+     "prevalence": 16.1,
+     "prevalence_ci": [
+      11.4,
+      22.0
+     ],
+     "iron_def": 8.9,
+     "b12_def": 66.0,
+     "folate_def": 6.1,
+     "population": 183554,
+     "cases": 29593,
+     "cases_ci": [
+      20920,
+      40422
+     ],
+     "iron_cases": 16336,
+     "b12_cases": 121145,
+     "folate_cases": 11197
+    },
+    "women_20_59": {
+     "prevalence": 52.9,
+     "prevalence_ci": [
+      47.2,
+      58.5
+     ],
+     "iron_def": 32.0,
+     "b12_def": 54.8,
+     "folate_def": 5.9,
+     "population": 727203,
+     "cases": 384468,
+     "cases_ci": [
+      343125,
+      425602
+     ],
+     "iron_cases": 232705,
+     "b12_cases": 398507,
+     "folate_cases": 42905
+    },
+    "wra_15_49": {
+     "prevalence": 54.3,
+     "prevalence_ci": [
+      48.9,
+      59.7
+     ],
+     "iron_def": 33.6,
+     "b12_def": 57.1,
+     "folate_def": 6.0
+    },
+    "men_20_59": {
+     "prevalence": 18.0,
+     "prevalence_ci": [
+      12.5,
+      25.4
+     ],
+     "iron_def": 3.1,
+     "b12_def": 59.6,
+     "folate_def": 7.0,
+     "population": 770542,
+     "cases": 138587,
+     "cases_ci": [
+      96491,
+      195967
+     ],
+     "iron_cases": 23887,
+     "b12_cases": 459243,
+     "folate_cases": 53938
+    },
+    "women_60p": {
+     "prevalence": 55.2,
+     "prevalence_ci": [
+      50.7,
+      59.8
+     ],
+     "iron_def": 8.7,
+     "b12_def": 41.3,
+     "folate_def": 4.9,
+     "population": 222378,
+     "cases": 122803,
+     "cases_ci": [
+      112793,
+      132972
+     ],
+     "iron_cases": 19347,
+     "b12_cases": 91842,
+     "folate_cases": 10897
+    },
+    "men_60p": {
+     "prevalence": 47.9,
+     "prevalence_ci": [
+      36.8,
+      58.6
+     ],
+     "iron_def": 5.0,
+     "b12_def": 46.8,
+     "folate_def": 6.3,
+     "population": 197203,
+     "cases": 94382,
+     "cases_ci": [
+      72644,
+      115648
+     ],
+     "iron_cases": 9860,
+     "b12_cases": 92291,
+     "folate_cases": 12424
+    },
+    "pregnant": {
+     "prevalence": 42.0,
+     "prevalence_ci": [
+      35.1,
+      49.2
+     ],
+     "iron_def": 29.1,
+     "b12_def": 62.5,
+     "folate_def": 3.0,
+     "population": 23900,
+     "cases": 10027,
+     "cases_ci": [
+      8380,
+      11760
+     ],
+     "iron_cases": 6955,
+     "b12_cases": 14938,
+     "folate_cases": 717
+    },
+    "lactating": {
+     "prevalence": 56.5,
+     "prevalence_ci": [
+      49.9,
+      63.0
+     ],
+     "iron_def": 26.2,
+     "b12_def": 51.8,
+     "folate_def": 4.8,
+     "population": 31867,
+     "cases": 18011,
+     "cases_ci": [
+      15901,
+      20077
+     ],
+     "iron_cases": 8349,
+     "b12_cases": 16507,
+     "folate_cases": 1530
+    }
+   },
+   "covered_population": 2619980,
+   "anaemia_cases": 955895,
+   "anaemia_cases_ci": [
+    887966,
+    1031795
+   ],
+   "anaemia_rate": 36.5,
+   "iron_cases": 433407,
+   "b12_cases": 1431168,
+   "folate_cases": 177335
+  },
+  {
+   "district": "Vellore",
+   "census_code": 4,
+   "population_2026": 4232862,
+   "urban_share": 0.427,
+   "nfhs5": {
+    "child": 60.9,
+    "women": 50.7,
+    "girls": 47.2
+   },
+   "nfhs5_smoothed": {
+    "child": 60.5,
+    "women": 51.0,
+    "girls": 49.4
+   },
+   "groups": {
+    "child_12_59m": {
+     "prevalence": 41.9,
+     "prevalence_ci": [
+      33.9,
+      50.1
+     ],
+     "iron_def": 23.0,
+     "b12_def": 37.4,
+     "folate_def": 9.8,
+     "population": 209349,
+     "cases": 87728,
+     "cases_ci": [
+      71025,
+      104836
+     ],
+     "iron_cases": 48150,
+     "b12_cases": 78296,
+     "folate_cases": 20516
+    },
+    "child_5_9": {
+     "prevalence": 20.9,
+     "prevalence_ci": [
+      14.8,
+      28.3
+     ],
+     "iron_def": 16.5,
+     "b12_def": 47.6,
+     "folate_def": 10.6,
+     "population": 284245,
+     "cases": 59512,
+     "cases_ci": [
+      42081,
+      80498
+     ],
+     "iron_cases": 46900,
+     "b12_cases": 135301,
+     "folate_cases": 30130
+    },
+    "adol_girls": {
+     "prevalence": 34.3,
+     "prevalence_ci": [
+      29.2,
+      39.9
+     ],
+     "iron_def": 32.8,
+     "b12_def": 64.5,
+     "folate_def": 9.2,
+     "population": 299441,
+     "cases": 102746,
+     "cases_ci": [
+      87334,
+      119363
+     ],
+     "iron_cases": 98217,
+     "b12_cases": 193140,
+     "folate_cases": 27549
+    },
+    "adol_boys": {
+     "prevalence": 14.7,
+     "prevalence_ci": [
+      10.4,
+      20.2
+     ],
+     "iron_def": 8.7,
+     "b12_def": 66.7,
+     "folate_def": 7.3,
+     "population": 314168,
+     "cases": 46123,
+     "cases_ci": [
+      32672,
+      63428
+     ],
+     "iron_cases": 27333,
+     "b12_cases": 209550,
+     "folate_cases": 22934
+    },
+    "women_20_59": {
+     "prevalence": 49.8,
+     "prevalence_ci": [
+      44.1,
+      55.4
+     ],
+     "iron_def": 31.0,
+     "b12_def": 55.8,
+     "folate_def": 6.8,
+     "population": 1132703,
+     "cases": 563939,
+     "cases_ci": [
+      499748,
+      627764
+     ],
+     "iron_cases": 351138,
+     "b12_cases": 632048,
+     "folate_cases": 77024
+    },
+    "wra_15_49": {
+     "prevalence": 51.2,
+     "prevalence_ci": [
+      45.5,
+      56.6
+     ],
+     "iron_def": 32.6,
+     "b12_def": 57.8,
+     "folate_def": 7.0
+    },
+    "men_20_59": {
+     "prevalence": 16.4,
+     "prevalence_ci": [
+      11.4,
+      23.3
+     ],
+     "iron_def": 3.0,
+     "b12_def": 62.2,
+     "folate_def": 8.8,
+     "population": 1200209,
+     "cases": 197192,
+     "cases_ci": [
+      136375,
+      279722
+     ],
+     "iron_cases": 36006,
+     "b12_cases": 746530,
+     "folate_cases": 105618
+    },
+    "women_60p": {
+     "prevalence": 52.7,
+     "prevalence_ci": [
+      48.0,
+      57.0
+     ],
+     "iron_def": 8.4,
+     "b12_def": 40.4,
+     "folate_def": 4.7,
+     "population": 346379,
+     "cases": 182439,
+     "cases_ci": [
+      166114,
+      197360
+     ],
+     "iron_cases": 29096,
+     "b12_cases": 139937,
+     "folate_cases": 16280
+    },
+    "men_60p": {
+     "prevalence": 45.8,
+     "prevalence_ci": [
+      35.2,
+      56.5
+     ],
+     "iron_def": 4.9,
+     "b12_def": 47.3,
+     "folate_def": 8.6,
+     "population": 307167,
+     "cases": 140770,
+     "cases_ci": [
+      108215,
+      173484
+     ],
+     "iron_cases": 15051,
+     "b12_cases": 145290,
+     "folate_cases": 26416
+    },
+    "pregnant": {
+     "prevalence": 38.9,
+     "prevalence_ci": [
+      32.4,
+      45.9
+     ],
+     "iron_def": 28.3,
+     "b12_def": 63.5,
+     "folate_def": 2.8,
+     "population": 37227,
+     "cases": 14496,
+     "cases_ci": [
+      12044,
+      17070
+     ],
+     "iron_cases": 10535,
+     "b12_cases": 23639,
+     "folate_cases": 1042
+    },
+    "lactating": {
+     "prevalence": 53.4,
+     "prevalence_ci": [
+      46.5,
+      60.0
+     ],
+     "iron_def": 25.3,
+     "b12_def": 52.7,
+     "folate_def": 5.8,
+     "population": 49636,
+     "cases": 26518,
+     "cases_ci": [
+      23059,
+      29785
+     ],
+     "iron_cases": 12558,
+     "b12_cases": 26158,
+     "folate_cases": 2879
+    }
+   },
+   "covered_population": 4180525,
+   "anaemia_cases": 1421462,
+   "anaemia_cases_ci": [
+    1320636,
+    1538476
+   ],
+   "anaemia_rate": 34.0,
+   "iron_cases": 674984,
+   "b12_cases": 2329889,
+   "folate_cases": 330388
+  },
+  {
+   "district": "Viluppuram",
+   "census_code": 6,
+   "population_2026": 3719436,
+   "urban_share": 0.165,
+   "nfhs5": {
+    "child": 73.4,
+    "women": 62.6,
+    "girls": 67.2
+   },
+   "nfhs5_smoothed": {
+    "child": 70.5,
+    "women": 62.0,
+    "girls": 60.8
+   },
+   "groups": {
+    "child_12_59m": {
+     "prevalence": 47.5,
+     "prevalence_ci": [
+      39.1,
+      55.8
+     ],
+     "iron_def": 24.8,
+     "b12_def": 37.0,
+     "folate_def": 9.6,
+     "population": 203665,
+     "cases": 96744,
+     "cases_ci": [
+      79560,
+      113667
+     ],
+     "iron_cases": 50509,
+     "b12_cases": 75356,
+     "folate_cases": 19552
+    },
+    "child_5_9": {
+     "prevalence": 25.9,
+     "prevalence_ci": [
+      18.5,
+      34.7
+     ],
+     "iron_def": 17.0,
+     "b12_def": 46.0,
+     "folate_def": 10.1,
+     "population": 276529,
+     "cases": 71612,
+     "cases_ci": [
+      51247,
+      95958
+     ],
+     "iron_cases": 47010,
+     "b12_cases": 127203,
+     "folate_cases": 27929
+    },
+    "adol_girls": {
+     "prevalence": 40.6,
+     "prevalence_ci": [
+      34.7,
+      47.2
+     ],
+     "iron_def": 34.7,
+     "b12_def": 65.7,
+     "folate_def": 8.5,
+     "population": 291312,
+     "cases": 118345,
+     "cases_ci": [
+      101074,
+      137386
+     ],
+     "iron_cases": 101085,
+     "b12_cases": 191392,
+     "folate_cases": 24762
+    },
+    "adol_boys": {
+     "prevalence": 17.9,
+     "prevalence_ci": [
+      12.6,
+      24.6
+     ],
+     "iron_def": 9.2,
+     "b12_def": 65.8,
+     "folate_def": 5.9,
+     "population": 305639,
+     "cases": 54695,
+     "cases_ci": [
+      38632,
+      75265
+     ],
+     "iron_cases": 28119,
+     "b12_cases": 201110,
+     "folate_cases": 18033
+    },
+    "women_20_59": {
+     "prevalence": 56.3,
+     "prevalence_ci": [
+      50.4,
+      62.2
+     ],
+     "iron_def": 33.1,
+     "b12_def": 54.6,
+     "folate_def": 5.7,
+     "population": 955077,
+     "cases": 538107,
+     "cases_ci": [
+      481504,
+      593834
+     ],
+     "iron_cases": 316131,
+     "b12_cases": 521472,
+     "folate_cases": 54439
+    },
+    "wra_15_49": {
+     "prevalence": 57.8,
+     "prevalence_ci": [
+      52.2,
+      63.5
+     ],
+     "iron_def": 34.7,
+     "b12_def": 57.0,
+     "folate_def": 5.8
+    },
+    "men_20_59": {
+     "prevalence": 19.9,
+     "prevalence_ci": [
+      13.9,
+      28.0
+     ],
+     "iron_def": 3.3,
+     "b12_def": 59.1,
+     "folate_def": 6.7,
+     "population": 1011997,
+     "cases": 201275,
+     "cases_ci": [
+      140596,
+      283609
+     ],
+     "iron_cases": 33396,
+     "b12_cases": 598090,
+     "folate_cases": 67804
+    },
+    "women_60p": {
+     "prevalence": 58.1,
+     "prevalence_ci": [
+      53.2,
+      63.3
+     ],
+     "iron_def": 9.1,
+     "b12_def": 41.4,
+     "folate_def": 4.9,
+     "population": 292062,
+     "cases": 169649,
+     "cases_ci": [
+      155322,
+      184903
+     ],
+     "iron_cases": 26578,
+     "b12_cases": 120914,
+     "folate_cases": 14311
+    },
+    "men_60p": {
+     "prevalence": 50.2,
+     "prevalence_ci": [
+      39.2,
+      61.1
+     ],
+     "iron_def": 5.2,
+     "b12_def": 46.7,
+     "folate_def": 5.8,
+     "population": 258998,
+     "cases": 129955,
+     "cases_ci": [
+      101468,
+      158272
+     ],
+     "iron_cases": 13468,
+     "b12_cases": 120952,
+     "folate_cases": 15022
+    },
+    "pregnant": {
+     "prevalence": 45.4,
+     "prevalence_ci": [
+      38.3,
+      52.8
+     ],
+     "iron_def": 30.1,
+     "b12_def": 62.4,
+     "folate_def": 3.0,
+     "population": 31389,
+     "cases": 14265,
+     "cases_ci": [
+      12011,
+      16571
+     ],
+     "iron_cases": 9448,
+     "b12_cases": 19587,
+     "folate_cases": 942
+    },
+    "lactating": {
+     "prevalence": 60.0,
+     "prevalence_ci": [
+      53.2,
+      66.6
+     ],
+     "iron_def": 27.1,
+     "b12_def": 51.6,
+     "folate_def": 4.6,
+     "population": 41853,
+     "cases": 25100,
+     "cases_ci": [
+      22280,
+      27895
+     ],
+     "iron_cases": 11342,
+     "b12_cases": 21596,
+     "folate_cases": 1925
+    }
+   },
+   "covered_population": 3668520,
+   "anaemia_cases": 1419747,
+   "anaemia_cases_ci": [
+    1321266,
+    1530324
+   ],
+   "anaemia_rate": 38.7,
+   "iron_cases": 637086,
+   "b12_cases": 1997672,
+   "folate_cases": 244719
+  },
+  {
+   "district": "Virudhunagar",
+   "census_code": 24,
+   "population_2026": 2088604,
+   "urban_share": 0.505,
+   "nfhs5": {
+    "child": 58.9,
+    "women": 57.1,
+    "girls": 59.7
+   },
+   "nfhs5_smoothed": {
+    "child": 59.6,
+    "women": 57.0,
+    "girls": 57.2
+   },
+   "groups": {
+    "child_12_59m": {
+     "prevalence": 44.9,
+     "prevalence_ci": [
+      36.8,
+      53.1
+     ],
+     "iron_def": 24.0,
+     "b12_def": 37.5,
+     "folate_def": 9.9,
+     "population": 98687,
+     "cases": 44281,
+     "cases_ci": [
+      36285,
+      52393
+     ],
+     "iron_cases": 23685,
+     "b12_cases": 37008,
+     "folate_cases": 9770
+    },
+    "child_5_9": {
+     "prevalence": 23.5,
+     "prevalence_ci": [
+      16.7,
+      31.4
+     ],
+     "iron_def": 16.8,
+     "b12_def": 48.0,
+     "folate_def": 10.8,
+     "population": 133993,
+     "cases": 31472,
+     "cases_ci": [
+      22436,
+      42029
+     ],
+     "iron_cases": 22511,
+     "b12_cases": 64316,
+     "folate_cases": 14471
+    },
+    "adol_girls": {
+     "prevalence": 37.6,
+     "prevalence_ci": [
+      32.2,
+      43.5
+     ],
+     "iron_def": 33.8,
+     "b12_def": 64.1,
+     "folate_def": 9.4,
+     "population": 141156,
+     "cases": 53106,
+     "cases_ci": [
+      45441,
+      61427
+     ],
+     "iron_cases": 47711,
+     "b12_cases": 90481,
+     "folate_cases": 13269
+    },
+    "adol_boys": {
+     "prevalence": 16.3,
+     "prevalence_ci": [
+      11.6,
+      22.3
+     ],
+     "iron_def": 8.9,
+     "b12_def": 67.0,
+     "folate_def": 7.7,
+     "population": 148098,
+     "cases": 24184,
+     "cases_ci": [
+      17151,
+      33031
+     ],
+     "iron_cases": 13181,
+     "b12_cases": 99226,
+     "folate_cases": 11404
+    },
+    "women_20_59": {
+     "prevalence": 53.3,
+     "prevalence_ci": [
+      47.6,
+      59.1
+     ],
+     "iron_def": 32.1,
+     "b12_def": 56.1,
+     "folate_def": 7.1,
+     "population": 568319,
+     "cases": 302871,
+     "cases_ci": [
+      270743,
+      335785
+     ],
+     "iron_cases": 182430,
+     "b12_cases": 318827,
+     "folate_cases": 40351
+    },
+    "wra_15_49": {
+     "prevalence": 54.7,
+     "prevalence_ci": [
+      49.3,
+      60.2
+     ],
+     "iron_def": 33.7,
+     "b12_def": 58.1,
+     "folate_def": 7.4
+    },
+    "men_20_59": {
+     "prevalence": 18.2,
+     "prevalence_ci": [
+      12.7,
+      25.8
+     ],
+     "iron_def": 3.1,
+     "b12_def": 63.1,
+     "folate_def": 9.5,
+     "population": 602189,
+     "cases": 109650,
+     "cases_ci": [
+      76545,
+      155124
+     ],
+     "iron_cases": 18668,
+     "b12_cases": 379981,
+     "folate_cases": 57208
+    },
+    "women_60p": {
+     "prevalence": 55.6,
+     "prevalence_ci": [
+      51.1,
+      60.3
+     ],
+     "iron_def": 8.8,
+     "b12_def": 40.1,
+     "folate_def": 4.6,
+     "population": 173791,
+     "cases": 96579,
+     "cases_ci": [
+      88791,
+      104814
+     ],
+     "iron_cases": 15294,
+     "b12_cases": 69690,
+     "folate_cases": 7994
+    },
+    "men_60p": {
+     "prevalence": 48.1,
+     "prevalence_ci": [
+      37.3,
+      58.9
+     ],
+     "iron_def": 5.0,
+     "b12_def": 47.5,
+     "folate_def": 9.4,
+     "population": 154117,
+     "cases": 74193,
+     "cases_ci": [
+      57501,
+      90849
+     ],
+     "iron_cases": 7706,
+     "b12_cases": 73206,
+     "folate_cases": 14487
+    },
+    "pregnant": {
+     "prevalence": 42.4,
+     "prevalence_ci": [
+      35.6,
+      49.5
+     ],
+     "iron_def": 29.3,
+     "b12_def": 63.8,
+     "folate_def": 2.8,
+     "population": 18678,
+     "cases": 7914,
+     "cases_ci": [
+      6647,
+      9243
+     ],
+     "iron_cases": 5473,
+     "b12_cases": 11917,
+     "folate_cases": 523
+    },
+    "lactating": {
+     "prevalence": 56.9,
+     "prevalence_ci": [
+      50.3,
+      63.6
+     ],
+     "iron_def": 26.3,
+     "b12_def": 53.1,
+     "folate_def": 6.2,
+     "population": 24904,
+     "cases": 14181,
+     "cases_ci": [
+      12533,
+      15841
+     ],
+     "iron_cases": 6550,
+     "b12_cases": 13224,
+     "folate_cases": 1544
+    }
+   },
+   "covered_population": 2063933,
+   "anaemia_cases": 758431,
+   "anaemia_cases_ci": [
+    704773,
+    819102
+   ],
+   "anaemia_rate": 36.7,
+   "iron_cases": 343209,
+   "b12_cases": 1157876,
+   "folate_cases": 171021
+  }
+ ],
+ "model": {
+  "fay_herriot": {
+   "child": {
+    "sigma_u2": 0.1099,
+    "r2": 0.58,
+    "n": 653,
+    "covariates": {
+     "stunt": 0.1,
+     "uwt": -0.01,
+     "bmi": -0.028,
+     "school": -0.093,
+     "ifa": -0.035,
+     "sanit": -0.106,
+     "fuel": 0.08
+    }
+   },
+   "women": {
+    "sigma_u2": 0.076,
+    "r2": 0.715,
+    "n": 653,
+    "covariates": {
+     "stunt": -0.006,
+     "uwt": 0.044,
+     "bmi": 0.077,
+     "school": -0.027,
+     "ifa": 0.019,
+     "sanit": -0.079,
+     "fuel": 0.0
+    }
+   },
+   "girls": {
+    "sigma_u2": 0.0642,
+    "r2": 0.669,
+    "n": 653,
+    "covariates": {
+     "stunt": 0.028,
+     "uwt": 0.058,
+     "bmi": 0.009,
+     "school": -0.011,
+     "ifa": 0.026,
+     "sanit": -0.105,
+     "fuel": 0.035
+    }
+   }
+  },
+  "bridge": {
+   "child_12_59m": {
+    "predictor": "women",
+    "slope": 0.502,
+    "intercept": -0.788,
+    "se": 0.131,
+    "r2": 0.309,
+    "n": 35,
+    "candidates": [
+     {
+      "predictor": "child",
+      "slope": 0.506,
+      "r2": 0.25
+     },
+     {
+      "predictor": "women",
+      "slope": 0.502,
+      "r2": 0.309
+     },
+     {
+      "predictor": "girls",
+      "slope": 0.399,
+      "r2": 0.25
+     }
+    ]
+   },
+   "child_5_9": {
+    "predictor": "women",
+    "slope": 0.614,
+    "intercept": -1.123,
+    "se": 0.14,
+    "r2": 0.367,
+    "n": 35,
+    "candidates": [
+     {
+      "predictor": "child",
+      "slope": 0.533,
+      "r2": 0.22
+     },
+     {
+      "predictor": "women",
+      "slope": 0.614,
+      "r2": 0.367
+     },
+     {
+      "predictor": "girls",
+      "slope": 0.504,
+      "r2": 0.316
+     }
+    ]
+   },
+   "adol_girls": {
+    "predictor": "women",
+    "slope": 0.597,
+    "intercept": -0.378,
+    "se": 0.118,
+    "r2": 0.436,
+    "n": 35,
+    "candidates": [
+     {
+      "predictor": "child",
+      "slope": 0.51,
+      "r2": 0.252
+     },
+     {
+      "predictor": "women",
+      "slope": 0.597,
+      "r2": 0.436
+     },
+     {
+      "predictor": "girls",
+      "slope": 0.469,
+      "r2": 0.343
+     }
+    ]
+   },
+   "adol_boys": {
+    "predictor": "women",
+    "slope": 0.523,
+    "intercept": -1.518,
+    "se": 0.146,
+    "r2": 0.281,
+    "n": 35,
+    "candidates": [
+     {
+      "predictor": "child",
+      "slope": 0.499,
+      "r2": 0.203
+     },
+     {
+      "predictor": "women",
+      "slope": 0.523,
+      "r2": 0.281
+     },
+     {
+      "predictor": "girls",
+      "slope": 0.43,
+      "r2": 0.242
+     }
+    ]
+   },
+   "women_20_59": {
+    "predictor": "women",
+    "slope": 0.583,
+    "intercept": 0.015,
+    "se": 0.125,
+    "r2": 0.398,
+    "n": 35,
+    "candidates": [
+     {
+      "predictor": "child",
+      "slope": 0.4,
+      "r2": 0.149
+     },
+     {
+      "predictor": "women",
+      "slope": 0.583,
+      "r2": 0.398
+     },
+     {
+      "predictor": "girls",
+      "slope": 0.436,
+      "r2": 0.284
+     }
+    ]
+   },
+   "wra_15_49": {
+    "predictor": "women",
+    "slope": 0.591,
+    "intercept": 0.057,
+    "se": 0.121,
+    "r2": 0.418,
+    "n": 35,
+    "candidates": [
+     {
+      "predictor": "child",
+      "slope": 0.423,
+      "r2": 0.17
+     },
+     {
+      "predictor": "women",
+      "slope": 0.591,
+      "r2": 0.418
+     },
+     {
+      "predictor": "girls",
+      "slope": 0.449,
+      "r2": 0.307
+     }
+    ]
+   },
+   "men_20_59": {
+    "predictor": "women",
+    "slope": 0.516,
+    "intercept": -1.492,
+    "se": 0.143,
+    "r2": 0.284,
+    "n": 35,
+    "candidates": [
+     {
+      "predictor": "child",
+      "slope": 0.362,
+      "r2": 0.111
+     },
+     {
+      "predictor": "women",
+      "slope": 0.516,
+      "r2": 0.284
+     },
+     {
+      "predictor": "girls",
+      "slope": 0.381,
+      "r2": 0.197
+     }
+    ]
+   },
+   "women_60p": {
+    "predictor": "women",
+    "slope": 0.486,
+    "intercept": 0.072,
+    "se": 0.163,
+    "r2": 0.211,
+    "n": 35,
+    "candidates": [
+     {
+      "predictor": "child",
+      "slope": 0.206,
+      "r2": 0.03
+     },
+     {
+      "predictor": "women",
+      "slope": 0.486,
+      "r2": 0.211
+     },
+     {
+      "predictor": "girls",
+      "slope": 0.328,
+      "r2": 0.123
+     }
+    ]
+   },
+   "men_60p": {
+    "predictor": "women",
+    "slope": 0.386,
+    "intercept": -0.348,
+    "se": 0.139,
+    "r2": 0.188,
+    "n": 35,
+    "candidates": [
+     {
+      "predictor": "child",
+      "slope": 0.14,
+      "r2": 0.02
+     },
+     {
+      "predictor": "women",
+      "slope": 0.386,
+      "r2": 0.188
+     },
+     {
+      "predictor": "girls",
+      "slope": 0.265,
+      "r2": 0.113
+     }
+    ]
+   },
+   "pregnant": {
+    "predictor": "women",
+    "slope": 0.591,
+    "intercept": 0.057,
+    "se": 0.121,
+    "r2": 0.418,
+    "n": 35,
+    "candidates": [
+     {
+      "predictor": "child",
+      "slope": 0.423,
+      "r2": 0.17
+     },
+     {
+      "predictor": "women",
+      "slope": 0.591,
+      "r2": 0.418
+     },
+     {
+      "predictor": "girls",
+      "slope": 0.449,
+      "r2": 0.307
+     }
+    ]
+   },
+   "lactating": {
+    "predictor": "women",
+    "slope": 0.591,
+    "intercept": 0.057,
+    "se": 0.121,
+    "r2": 0.418,
+    "n": 35,
+    "candidates": [
+     {
+      "predictor": "child",
+      "slope": 0.423,
+      "r2": 0.17
+     },
+     {
+      "predictor": "women",
+      "slope": 0.591,
+      "r2": 0.418
+     },
+     {
+      "predictor": "girls",
+      "slope": 0.449,
+      "r2": 0.307
+     }
+    ]
+   }
+  },
+  "anchor_tn": {
+   "child_12_59m": 43.3,
+   "child_5_9": 22.2,
+   "adol_girls": 35.9,
+   "adol_boys": 15.5,
+   "women_20_59": 51.4,
+   "wra_15_49": 52.8,
+   "men_20_59": 17.3,
+   "women_60p": 54.0,
+   "men_60p": 46.9,
+   "pregnant": 40.6,
+   "lactating": 55.0
+  },
+  "assumptions": {
+   "tn_population_2026": 77582000,
+   "age_shares": {
+    "0_4": 0.058,
+    "5_9": 0.063,
+    "10_19": 0.136,
+    "20_59": 0.585,
+    "60p": 0.158
+   },
+   "male_share": {
+    "0_4": 0.512,
+    "5_9": 0.512,
+    "10_19": 0.512,
+    "20_59": 0.496,
+    "60p": 0.47
+   },
+   "crude_birth_rate": 0.012,
+   "neff": {
+    "child": 150,
+    "women": 500,
+    "girls": 80
+   },
+   "mc_draws": 4000
+  }
+ },
+ "states": {
+  "India": {
+   "child_12_59m": 41.8,
+   "child_5_9": 31.3,
+   "adol_girls": 46.3,
+   "adol_boys": 22.8,
+   "women_20_59": 54.8,
+   "wra_15_49": 55.9,
+   "men_20_59": 22.0,
+   "women_60p": 55.7,
+   "men_60p": 44.7
+  },
+  "Andaman & Nicobar Islands": {
+   "child_12_59m": 51.3,
+   "child_5_9": 41.2,
+   "adol_girls": 70.3,
+   "adol_boys": 31.5,
+   "women_20_59": 80.0,
+   "wra_15_49": 81.2,
+   "men_20_59": 35.4,
+   "women_60p": 78.7,
+   "men_60p": 64.7
+  },
+  "Andhra Pradesh": {
+   "child_12_59m": 57.5,
+   "child_5_9": 32.0,
+   "adol_girls": 51.9,
+   "adol_boys": 26.9,
+   "women_20_59": 68.2,
+   "wra_15_49": 68.5,
+   "men_20_59": 21.3,
+   "women_60p": 81.7,
+   "men_60p": 62.5
+  },
+  "Arunachal Pradesh": {
+   "child_12_59m": 21.9,
+   "child_5_9": 24.8,
+   "adol_girls": 35.2,
+   "adol_boys": 17.1,
+   "women_20_59": 43.6,
+   "wra_15_49": 43.8,
+   "men_20_59": 21.3,
+   "women_60p": 39.6,
+   "men_60p": 35.9
+  },
+  "Assam": {
+   "child_12_59m": 40.6,
+   "child_5_9": 44.9,
+   "adol_girls": 58.8,
+   "adol_boys": 37.4,
+   "women_20_59": 72.8,
+   "wra_15_49": 71.9,
+   "men_20_59": 46.8,
+   "women_60p": 76.9,
+   "men_60p": 74.0
+  },
+  "Bihar": {
+   "child_12_59m": 48.8,
+   "child_5_9": 40.3,
+   "adol_girls": 57.6,
+   "adol_boys": 30.0,
+   "women_20_59": 65.5,
+   "wra_15_49": 65.5,
+   "men_20_59": 30.5,
+   "women_60p": 66.0,
+   "men_60p": 54.9
+  },
+  "Chandigarh": {
+   "child_12_59m": 26.7,
+   "child_5_9": 16.8,
+   "adol_girls": 38.2,
+   "adol_boys": 8.1,
+   "women_20_59": 51.5,
+   "wra_15_49": 53.2,
+   "men_20_59": 10.8,
+   "women_60p": 52.5,
+   "men_60p": 28.1
+  },
+  "Chhattisgarh": {
+   "child_12_59m": 55.6,
+   "child_5_9": 59.9,
+   "adol_girls": 65.4,
+   "adol_boys": 35.1,
+   "women_20_59": 71.5,
+   "wra_15_49": 71.5,
+   "men_20_59": 37.1,
+   "women_60p": 81.5,
+   "men_60p": 61.1
+  },
+  "Dadra & Nagar Haveli and Daman & Diu": {
+   "child_12_59m": 29.1,
+   "child_5_9": 25.2,
+   "adol_girls": 55.5,
+   "adol_boys": 19.4,
+   "women_20_59": 63.2,
+   "wra_15_49": 63.8,
+   "men_20_59": 24.9,
+   "women_60p": 65.4,
+   "men_60p": 46.6
+  },
+  "Delhi": {
+   "child_12_59m": 37.5,
+   "child_5_9": 20.4,
+   "adol_girls": 41.2,
+   "adol_boys": 12.7,
+   "women_20_59": 52.9,
+   "wra_15_49": 52.5,
+   "men_20_59": 13.8,
+   "women_60p": 47.8,
+   "men_60p": 36.0
+  },
+  "Goa": {
+   "child_12_59m": 17.4,
+   "child_5_9": 20.3,
+   "adol_girls": 29.4,
+   "adol_boys": 14.2,
+   "women_20_59": 40.4,
+   "wra_15_49": 42.2,
+   "men_20_59": 10.9,
+   "women_60p": 42.8,
+   "men_60p": 27.9
+  },
+  "Gujarat": {
+   "child_12_59m": 56.5,
+   "child_5_9": 51.7,
+   "adol_girls": 61.4,
+   "adol_boys": 41.5,
+   "women_20_59": 63.8,
+   "wra_15_49": 66.2,
+   "men_20_59": 28.6,
+   "women_60p": 53.1,
+   "men_60p": 49.6
+  },
+  "Haryana": {
+   "child_12_59m": 34.1,
+   "child_5_9": 26.3,
+   "adol_girls": 38.1,
+   "adol_boys": 18.2,
+   "women_20_59": 49.3,
+   "wra_15_49": 51.4,
+   "men_20_59": 14.7,
+   "women_60p": 36.7,
+   "men_60p": 25.4
+  },
+  "Himachal Pradesh": {
+   "child_12_59m": 21.2,
+   "child_5_9": 11.9,
+   "adol_girls": 23.7,
+   "adol_boys": 9.6,
+   "women_20_59": 31.0,
+   "wra_15_49": 31.3,
+   "men_20_59": 10.2,
+   "women_60p": 33.2,
+   "men_60p": 25.8
+  },
+  "Jammu & Kashmir": {
+   "child_12_59m": 30.5,
+   "child_5_9": 18.6,
+   "adol_girls": 36.2,
+   "adol_boys": 10.2,
+   "women_20_59": 48.4,
+   "wra_15_49": 48.6,
+   "men_20_59": 14.6,
+   "women_60p": 45.1,
+   "men_60p": 40.9
+  },
+  "Jharkhand": {
+   "child_12_59m": 36.9,
+   "child_5_9": 39.6,
+   "adol_girls": 43.1,
+   "adol_boys": 31.5,
+   "women_20_59": 54.6,
+   "wra_15_49": 54.5,
+   "men_20_59": 32.1,
+   "women_60p": 57.7,
+   "men_60p": 55.9
+  },
+  "Karnataka": {
+   "child_12_59m": 35.6,
+   "child_5_9": 20.3,
+   "adol_girls": 36.2,
+   "adol_boys": 19.2,
+   "women_20_59": 48.6,
+   "wra_15_49": 50.3,
+   "men_20_59": 11.7,
+   "women_60p": 49.1,
+   "men_60p": 30.1
+  },
+  "Kerala": {
+   "child_12_59m": 14.5,
+   "child_5_9": 9.8,
+   "adol_girls": 21.4,
+   "adol_boys": 6.3,
+   "women_20_59": 28.0,
+   "wra_15_49": 29.1,
+   "men_20_59": 7.1,
+   "women_60p": 37.3,
+   "men_60p": 30.4
+  },
+  "Ladakh": {
+   "child_12_59m": 47.9,
+   "child_5_9": 59.3,
+   "adol_girls": 70.6,
+   "adol_boys": 47.9,
+   "women_20_59": 73.8,
+   "wra_15_49": 77.1,
+   "men_20_59": 37.1,
+   "women_60p": 65.2,
+   "men_60p": 54.4
+  },
+  "Lakshadweep": {
+   "child_12_59m": 25.6,
+   "child_5_9": 26.6,
+   "adol_girls": 48.3,
+   "adol_boys": 25.2,
+   "women_20_59": 54.9,
+   "wra_15_49": 56.6,
+   "men_20_59": 13.2,
+   "women_60p": 61.5,
+   "men_60p": 42.8
+  },
+  "Madhya Pradesh": {
+   "child_12_59m": 35.0,
+   "child_5_9": 17.6,
+   "adol_girls": 32.4,
+   "adol_boys": 16.9,
+   "women_20_59": 39.5,
+   "wra_15_49": 40.2,
+   "men_20_59": 14.9,
+   "women_60p": 33.1,
+   "men_60p": 30.3
+  },
+  "Maharashtra": {
+   "child_12_59m": 34.8,
+   "child_5_9": 28.2,
+   "adol_girls": 41.3,
+   "adol_boys": 20.3,
+   "women_20_59": 51.5,
+   "wra_15_49": 52.5,
+   "men_20_59": 16.6,
+   "women_60p": 50.4,
+   "men_60p": 29.0
+  },
+  "Meghalaya": {
+   "child_12_59m": 37.2,
+   "child_5_9": 42.9,
+   "adol_girls": 47.1,
+   "adol_boys": 33.1,
+   "women_20_59": 60.9,
+   "wra_15_49": 61.8,
+   "men_20_59": 38.9,
+   "women_60p": 54.3,
+   "men_60p": 58.6
+  },
+  "Mizoram": {
+   "child_12_59m": 14.8,
+   "child_5_9": 16.2,
+   "adol_girls": 24.8,
+   "adol_boys": 16.2,
+   "women_20_59": 36.6,
+   "wra_15_49": 37.0,
+   "men_20_59": 20.4,
+   "women_60p": 35.4,
+   "men_60p": 35.2
+  },
+  "Nagaland": {
+   "child_12_59m": 25.7,
+   "child_5_9": 20.5,
+   "adol_girls": 22.8,
+   "adol_boys": 12.9,
+   "women_20_59": 35.7,
+   "wra_15_49": 36.6,
+   "men_20_59": 14.1,
+   "women_60p": 43.2,
+   "men_60p": 40.2
+  },
+  "Odisha": {
+   "child_12_59m": 35.8,
+   "child_5_9": 21.5,
+   "adol_girls": 45.0,
+   "adol_boys": 17.5,
+   "women_20_59": 53.4,
+   "wra_15_49": 51.3,
+   "men_20_59": 22.7,
+   "women_60p": 59.6,
+   "men_60p": 46.2
+  },
+  "Puducherry": {
+   "child_12_59m": 26.7,
+   "child_5_9": 14.5,
+   "adol_girls": 35.9,
+   "adol_boys": 11.9,
+   "women_20_59": 45.4,
+   "wra_15_49": 50.0,
+   "men_20_59": 10.1,
+   "women_60p": 44.8,
+   "men_60p": 39.9
+  },
+  "Punjab": {
+   "child_12_59m": 45.7,
+   "child_5_9": 38.9,
+   "adol_girls": 59.0,
+   "adol_boys": 32.5,
+   "women_20_59": 70.1,
+   "wra_15_49": 70.5,
+   "men_20_59": 37.1,
+   "women_60p": 64.4,
+   "men_60p": 54.7
+  },
+  "Rajasthan": {
+   "child_12_59m": 41.1,
+   "child_5_9": 29.1,
+   "adol_girls": 50.2,
+   "adol_boys": 21.6,
+   "women_20_59": 47.8,
+   "wra_15_49": 51.8,
+   "men_20_59": 19.5,
+   "women_60p": 44.1,
+   "men_60p": 34.9
+  },
+  "Sikkim": {
+   "child_12_59m": 21.5,
+   "child_5_9": 14.9,
+   "adol_girls": 35.6,
+   "adol_boys": 7.1,
+   "women_20_59": 37.2,
+   "wra_15_49": 38.3,
+   "men_20_59": 11.8,
+   "women_60p": 43.9,
+   "men_60p": 44.0
+  },
+  "Tamil Nadu": {
+   "child_12_59m": 43.3,
+   "child_5_9": 22.2,
+   "adol_girls": 35.9,
+   "adol_boys": 15.5,
+   "women_20_59": 51.4,
+   "wra_15_49": 52.8,
+   "men_20_59": 17.3,
+   "women_60p": 54.0,
+   "men_60p": 46.9
+  },
+  "Telangana": {
+   "child_12_59m": 47.4,
+   "child_5_9": 23.8,
+   "adol_girls": 43.6,
+   "adol_boys": 16.4,
+   "women_20_59": 51.0,
+   "wra_15_49": 54.0,
+   "men_20_59": 12.5,
+   "women_60p": 44.8,
+   "men_60p": 28.6
+  },
+  "Tripura": {
+   "child_12_59m": 25.7,
+   "child_5_9": 39.3,
+   "adol_girls": 59.5,
+   "adol_boys": 26.5,
+   "women_20_59": 73.3,
+   "wra_15_49": 70.0,
+   "men_20_59": 31.8,
+   "women_60p": 79.6,
+   "men_60p": 64.8
+  },
+  "Uttar Pradesh": {
+   "child_12_59m": 43.1,
+   "child_5_9": 27.3,
+   "adol_girls": 44.0,
+   "adol_boys": 19.8,
+   "women_20_59": 47.8,
+   "wra_15_49": 50.2,
+   "men_20_59": 20.3,
+   "women_60p": 47.2,
+   "men_60p": 40.7
+  },
+  "Uttarakhand": {
+   "child_12_59m": 14.6,
+   "child_5_9": 18.7,
+   "adol_girls": 33.2,
+   "adol_boys": 17.9,
+   "women_20_59": 32.6,
+   "wra_15_49": 34.0,
+   "men_20_59": 23.6,
+   "women_60p": 31.6,
+   "men_60p": 32.1
+  },
+  "West Bengal": {
+   "child_12_59m": 39.1,
+   "child_5_9": 42.8,
+   "adol_girls": 60.4,
+   "adol_boys": 25.2,
+   "women_20_59": 70.7,
+   "wra_15_49": 72.4,
+   "men_20_59": 32.1,
+   "women_60p": 80.6,
+   "men_60p": 62.1
+  }
+ }
+}

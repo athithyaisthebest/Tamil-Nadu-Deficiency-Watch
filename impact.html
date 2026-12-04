@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Impact — TNDSP</title>
+<meta name="description" content="Our awareness campaigns across Tamil Nadu.">
+<link rel="icon" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,700&family=Noto+Sans+Tamil:wght@400;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<main id="main">
+<div class="page-head"><div class="wrap">
+  <div class="crumb"><a href="index.html">Home</a> / Impact</div>
+  <h1>Our impact in action</h1>
+  <p>Awareness campaigns at schools, markets, temples and health camps across Tamil Nadu.</p>
+</div></div>
+<div class="wrap" style="padding-bottom:60px">
+  <div class="counters" id="counters"></div>
+  <h2>Campaigns</h2>
+  <div id="campaigns"></div>
+</div>
+</main>
+<script src="assets/site.js"></script>
+<script>
+loadJSON("data/impact.json").then(({counters, campaigns}) => {
+  document.getElementById("counters").innerHTML = counters.map(c => `<div><b>${c.value}</b>${c.label}</div>`).join("");
+  document.getElementById("campaigns").innerHTML = campaigns.length
+    ? `<div class="why-grid">${campaigns.map((c, i) => `<div class="card">${c.photo ? `<img src="${c.photo}" alt="${c.title}" style="width:100%;border-radius:8px;margin-bottom:12px">` : ""}
+        <h3>${c.title || "Awareness campaign #" + (i + 1)}</h3><p class="small muted">${c.place} · ${c.date}${c.reached ? " · " + c.reached + " people" : ""}</p><p class="small">${c.summary}</p></div>`).join("")}</div>`
+    : `<div class="empty"><h3>Our first campaigns are being planned</h3><p>We'll post every school talk, market stall and health camp here, with photos and how many people we reached.</p><a class="btn primary" href="join.html">Help run a campaign</a></div>`;
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TNDSP — Understanding anaemia in Tamil Nadu</title>
+<meta name="description" content="A student-run public health project using open data to raise awareness of anaemia and vitamin deficiencies in Tamil Nadu, with district-level estimates for 2026.">
+<link rel="icon" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,700&family=Noto+Sans+Tamil:wght@400;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<main id="main">
+  <section class="hero"><div class="wrap grid">
+    <div>
+      <h1>About one in three people in Tamil Nadu is anaemic.</h1>
+      <p class="lede">Most of them don't know it. Anaemia and low vitamin B12 drain energy, slow learning and make pregnancy riskier, and both are cheap to test for and treat. We turn the newest national blood-test survey into numbers for every district, and into plain advice for every family.</p>
+      <div class="btn-row"><a class="btn primary" href="guide.html">Read the guide</a><a class="btn ghost" href="atlas.html">See your district</a></div>
+    </div>
+    <div class="drops" aria-label="Anaemia estimate">
+      <div class="drop-grid" id="dropgrid" aria-hidden="true"></div>
+      <div class="big-n" id="heroN">—</div>
+      <p>people in Tamil Nadu estimated to be anaemic in 2026 <span class="muted" id="heroCI"></span></p>
+      <p class="muted small">Each drop is 1 in 20 people aged 1 and over. Our forecast, built from ICMR's SAMPADA survey (2023–25). <a href="methodology.html">How we calculated it</a></p>
+    </div>
+  </div></section>
+
+  <div class="strip"><div class="wrap">
+    <div><b>ICMR–NIN SAMPADA 2023–25</b><span>1.7 lakh venous blood samples</span></div>
+    <div><b>NFHS-5 (2019–21)</b><span>District-level anaemia, 707 districts</span></div>
+    <div><b>Census 2011 &amp; RGI projections</b><span>Population by district for 2026</span></div>
+    <div><b>Anemia Mukt Bharat Abhiyaan</b><span>Test · Treat · Talk · Track</span></div>
+  </div></div>
+
+  <section><div class="wrap">
+    <h2>Why this matters</h2>
+    <p class="muted">What the 2023–25 national blood survey found.</p>
+    <div class="why-grid">
+      <div class="why"><div class="n">43%</div><p>of Tamil Nadu children aged 1–4 are anaemic, above the national figure of 42%. Early childhood anaemia is linked to slower brain development.</p></div>
+      <div class="why"><div class="n">65%</div><p>of adolescent girls in India have vitamin B12 deficiency. B12 comes mainly from milk, curd, eggs, fish and meat, so vegetarian diets need extra care.</p></div>
+      <div class="why"><div class="n">27% vs 46%</div><p>Among adolescent girls, only 27% had iron deficiency with anaemia, while 46% were anaemic. Iron tablets alone will not fix every case; testing finds the cause.</p></div>
+    </div>
+  </div></section>
+
+  <section style="padding-top:0"><div class="wrap">
+    <h2>A clear path forward</h2>
+    <div class="path">
+      <a href="guide.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5V5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2Zm0 0A2 2 0 0 0 6 21h13"/></svg><b>Deficiency Guide</b><span>Signs, tests, Tamil Nadu foods that help, and common myths.</span></a>
+      <a href="care.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><path d="M12 7v5M9.5 9.5h5"/></svg><b>Care Finder</b><span>Government medical college hospitals in every district.</span></a>
+      <a href="atlas.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3Z"/><path d="M9 3v15M15 6v15"/></svg><b>TN Data Atlas</b><span>Cases and rates for all 32 census districts, by age group.</span></a>
+      <a href="schemes.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16v13H4z"/><path d="M8 7V4h8v3M4 12h16"/></svg><b>Support Schemes</b><span>Free supplements, meals and maternity support.</span></a>
+    </div>
+  </div></section>
+
+  <section style="padding-top:0"><div class="wrap">
+    <h2>Highest estimated anaemia rates</h2>
+    <p class="muted">Share of residents aged 1 and over, 2026 estimate. <a href="atlas.html">Open the full atlas</a></p>
+    <div class="card"><div class="bars" id="topbars"></div></div>
+  </div></section>
+</main>
+<script src="assets/site.js"></script>
+<script>
+loadJSON("data/estimates.json").then(({summary, districts}) => {
+  const rate = summary.anaemia_cases / summary.covered_population;
+  const on = Math.round(rate * 20);
+  document.getElementById("dropgrid").innerHTML = Array.from({length: 20}, (_, i) => `<span class="${i < on ? "on" : "off"}">${DROP}</span>`).join("");
+  document.getElementById("heroN").textContent = fmtM(summary.anaemia_cases);
+  document.getElementById("heroCI").textContent = `(likely range ${(summary.anaemia_cases_ci[0]/1e6).toFixed(1)}–${(summary.anaemia_cases_ci[1]/1e6).toFixed(1)} million)`;
+  const top = [...districts].sort((a, b) => b.anaemia_rate - a.anaemia_rate).slice(0, 8);
+  const max = top[0].anaemia_rate;
+  document.getElementById("topbars").innerHTML = top.map(d =>
+    `<a class="bar-row" style="text-decoration:none;color:inherit" href="atlas.html#${encodeURIComponent(d.district)}"><span>${d.district}</span><span class="track"><span class="fill" style="display:block;width:${d.anaemia_rate / max * 100}%"></span></span><span class="v">${d.anaemia_rate}%</span></a>`).join("");
+});
+</script>
+</body>
+</html>

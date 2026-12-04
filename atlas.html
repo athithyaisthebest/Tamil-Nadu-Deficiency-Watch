@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TN Data Atlas — TNDSP</title>
+<meta name="description" content="District-wise estimates and 2026 case forecasts of anaemia and iron, vitamin B12 and folate deficiency across Tamil Nadu.">
+<link rel="icon" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,700&family=Noto+Sans+Tamil:wght@400;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<main id="main">
+<div class="page-head"><div class="wrap">
+  <div class="crumb"><a href="index.html">Home</a> / TN Data Atlas</div>
+  <h1>Tamil Nadu data atlas</h1>
+  <p>Estimated anaemia and micronutrient deficiency for every district in 2026. Click a district on the map or in the ranking. <a href="methodology.html">How these numbers were made</a></p>
+</div></div>
+<div class="wrap">
+  <div class="controls">
+    <label>Show on map
+      <select id="metric">
+        <option value="rate">Anaemia rate, everyone 1+ (%)</option>
+        <option value="cases">Anaemia cases, everyone 1+ (number)</option>
+        <option value="iron">Iron deficiency cases</option>
+        <option value="b12">Vitamin B12 deficiency cases</option>
+        <option value="folate">Folate deficiency cases</option>
+      </select></label>
+    <label>Group
+      <select id="group"><option value="all">All ages (1+)</option></select></label>
+    <label>Find a district
+      <input type="search" id="find" list="dlist" placeholder="e.g. Tenkasi, Coimbatore"><datalist id="dlist"></datalist></label>
+    <a class="btn ghost" href="data/district_estimates.csv" download style="margin-left:auto">Download CSV</a>
+  </div>
+  <div class="atlas">
+    <div>
+      <div id="map" role="img" aria-label="Choropleth map of Tamil Nadu districts"></div>
+      <div class="legend" id="legend"></div><div class="legend-labels" id="legendLab"></div>
+      <p class="small muted" style="margin-top:12px">Boundaries are the 32 districts of the 2011 Census, which our survey data uses. Newer districts are shown inside their parent district; search for them by name.</p>
+    </div>
+    <div class="card panel" id="panel"></div>
+  </div>
+
+  <section style="padding:32px 0">
+    <h2 id="rankTitle">District ranking</h2>
+    <div class="card"><div class="bars" id="ranking"></div></div>
+  </section>
+
+  <section style="padding:0 0 40px">
+    <h2>How Tamil Nadu compares with other states</h2>
+    <p class="muted">Measured anaemia prevalence, SAMPADA 2023–25. Each grey dot is one state or union territory.</p>
+    <div class="key"><span><i style="background:var(--blood)"></i>Tamil Nadu</span><span><i style="background:#5B6675"></i>India</span><span><i style="border:2px solid #9AA4B1;background:#fff"></i>Other states</span></div>
+    <div class="card"><div class="cmp" id="cmp"></div></div>
+  </section>
+</div>
+<div class="tip" id="tip"></div>
+</main>
+<script src="assets/site.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+const NEWDIST = {"Chengalpattu":"Kancheepuram","Tenkasi":"Tirunelveli","Kallakurichi":"Viluppuram","Ranipet":"Vellore","Tirupathur":"Vellore","Mayiladuthurai":"Nagapattinam","Villupuram":"Viluppuram","Nilgiris":"The Nilgiris","Kanyakumari":"Kanniyakumari","Thoothukudi":"Thoothukkudi","Tuticorin":"Thoothukkudi","Trichy":"Tiruchirappalli","Tiruvallur":"Thiruvallur","Kanchipuram":"Kancheepuram"};
+const RAMP = ["#FBE3E0","#F2B1A9","#E27769","#C33F33","#8E1B14"];
+const POPG = ["child_12_59m","child_5_9","adol_girls","adol_boys","women_20_59","men_20_59","women_60p","men_60p","pregnant","lactating"];
+let E, geo, layer, map, sel = null;
+const $ = id => document.getElementById(id);
+
+Promise.all([loadJSON("data/estimates.json"), loadJSON("data/tn_districts.geojson")]).then(([e, g]) => {
+  E = e; geo = g;
+  const byCode = Object.fromEntries(E.districts.map(d => [d.census_code, d]));
+  geo.features.forEach(f => f.properties.d = byCode[f.properties.code]);
+  $("group").innerHTML += POPG.map(k => `<option value="${k}">${GROUP_LABEL[k]}</option>`).join("");
+  $("dlist").innerHTML = [...E.districts.map(d => d.district), ...Object.keys(NEWDIST)].sort().map(n => `<option value="${n}">`).join("");
+  map = L.map("map", {zoomSnap: .25, attributionControl: false, scrollWheelZoom: false});
+  layer = L.geoJSON(geo, {style: styleF, onEachFeature: (f, l) => {
+    l.on({mouseover: ev => { l.setStyle({weight: 2.5, color: "#18202B"}); showTip(ev.originalEvent, f.properties.d); },
+          mousemove: ev => moveTip(ev.originalEvent), mouseout: () => { layer.resetStyle(l); hideTip(); },
+          click: () => select(f.properties.d.district)});
+    l.getElement && l.on("add", () => l.getElement().setAttribute("tabindex", 0));
+  }}).addTo(map);
+  map.fitBounds(layer.getBounds(), {padding: [10, 10]});
+  ["metric", "group"].forEach(id => $(id).addEventListener("change", redraw));
+  $("find").addEventListener("change", ev => { const v = ev.target.value.trim(); const n = NEWDIST[v] || v;
+    const d = E.districts.find(x => x.district.toLowerCase() === n.toLowerCase()); if (d) select(d.district, v !== d.district ? v : null); });
+  drawCmp(); redraw();
+  const h = decodeURIComponent(location.hash.slice(1)); select(E.districts.find(d => d.district === h) ? h : "Coimbatore");
+});
+
+function value(d) {
+  const m = $("metric").value, g = $("group").value;
+  if (g === "all") return m === "rate" ? d.anaemia_rate : m === "cases" ? d.anaemia_cases : d[m + "_cases"];
+  const G = d.groups[g];
+  return m === "rate" ? G.prevalence : m === "cases" ? G.cases : m === "iron" ? G.iron_cases : G[m + "_cases"];
+}
+const isRate = () => $("metric").value === "rate";
+const show = v => isRate() ? v.toFixed(1) + "%" : fmt(v);
+let breaks = [];
+function computeBreaks() {
+  const vals = E.districts.map(value).sort((a, b) => a - b);
+  breaks = [1, 2, 3, 4].map(q => vals[Math.floor(q * vals.length / 5)]);
+}
+const color = v => RAMP[breaks.filter(b => v >= b).length];
+function styleF(f) { return {fillColor: color(value(f.properties.d)), fillOpacity: 1, color: f.properties.d.district === sel ? "#18202B" : "#fff", weight: f.properties.d.district === sel ? 3 : 1}; }
+function redraw() {
+  computeBreaks(); layer.setStyle(styleF);
+  $("legend").innerHTML = RAMP.map(c => `<i style="background:${c}"></i>`).join("");
+  const vals = E.districts.map(value);
+  $("legendLab").innerHTML = `<span>${show(Math.min(...vals))}</span><span>${show(Math.max(...vals))}</span>`;
+  const mLab = $("metric").selectedOptions[0].text.replace(/, everyone 1\+/, ""), gLab = $("group").selectedOptions[0].text;
+  $("rankTitle").textContent = `District ranking: ${mLab.toLowerCase()} — ${gLab.toLowerCase()}`;
+  const rows = [...E.districts].sort((a, b) => value(b) - value(a)), max = value(rows[0]);
+  $("ranking").innerHTML = rows.map(d => `<div class="bar-row${d.district === sel ? " sel" : ""}" data-d="${d.district}" tabindex="0"><span>${d.district}</span><span class="track"><span class="fill" style="display:block;width:${value(d) / max * 100}%"></span></span><span class="v">${show(value(d))}</span></div>`).join("");
+  $("ranking").querySelectorAll(".bar-row").forEach(r => { r.onclick = () => select(r.dataset.d); r.onkeydown = e => e.key === "Enter" && select(r.dataset.d); });
+}
+function select(name, alias) {
+  sel = name; const d = E.districts.find(x => x.district === name); if (!d) return;
+  history.replaceState(null, "", "#" + encodeURIComponent(name)); redraw();
+  const aliases = Object.entries(NEWDIST).filter(([k, v]) => v === name && !["Villupuram","Nilgiris","Kanyakumari","Thoothukudi","Tuticorin","Trichy","Tiruvallur","Kanchipuram"].includes(k)).map(([k]) => k);
+  const rank = [...E.districts].sort((a, b) => b.anaemia_rate - a.anaemia_rate).findIndex(x => x.district === name) + 1;
+  $("panel").innerHTML = `
+    ${alias ? `<p class="small" style="background:var(--blush);padding:8px 12px;border-radius:8px">${alias} was part of ${name} district in the 2011 Census. Its figures are included here.</p>` : ""}
+    <h2>${name}</h2>
+    <p class="muted small">Population 2026 (est.): ${fmtL(d.population_2026)}${aliases.length ? ` · includes ${aliases.join(", ")}` : ""} · ranked ${rank} of 32 by anaemia rate</p>
+    <div class="kpis">
+      <div class="kpi"><b>${fmtL(d.anaemia_cases)}</b><span>people with anaemia (likely ${fmtL(d.anaemia_cases_ci[0])} to ${fmtL(d.anaemia_cases_ci[1])})</span></div>
+      <div class="kpi"><b>${d.anaemia_rate}%</b><span>of residents aged 1+ (state: ${(E.summary.anaemia_cases / E.summary.covered_population * 100).toFixed(1)}%)</span></div>
+      <div class="kpi"><b>${fmtL(d.iron_cases)}</b><span>with iron deficiency</span></div>
+      <div class="kpi"><b>${fmtL(d.b12_cases)}</b><span>with low vitamin B12 (national-rate estimate)</span></div>
+    </div>
+    <table class="data"><thead><tr><th>Group</th><th>Anaemia</th><th>95% range</th><th>Cases</th><th>Iron def.</th></tr></thead><tbody>
+    ${POPG.map(k => { const G = d.groups[k]; return `<tr><td>${GROUP_LABEL[k]}</td><td>${G.prevalence}%</td><td>${G.prevalence_ci[0]}–${G.prevalence_ci[1]}%</td><td>${fmt(G.cases)}</td><td>${G.iron_def}%</td></tr>`; }).join("")}
+    </tbody></table>
+    <p class="small muted" style="margin-top:12px">NFHS-5 (2019–21) measured ${d.nfhs5.women}% anaemia among non-pregnant women here (finger-prick test); our model smooths this to ${d.nfhs5_smoothed.women}% before converting it to SAMPADA's more accurate venous-blood scale.</p>`;
+}
+function showTip(ev, d) { const t = $("tip"); t.style.display = "block"; t.innerHTML = `<b>${d.district}</b><br>${$("metric").selectedOptions[0].text.split(",")[0]}: ${show(value(d))}`; moveTip(ev); }
+function moveTip(ev) { const t = $("tip"); t.style.left = ev.clientX + 14 + "px"; t.style.top = ev.clientY + 14 + "px"; }
+function hideTip() { $("tip").style.display = "none"; }
+function drawCmp() {
+  const G = ["child_12_59m","child_5_9","adol_girls","adol_boys","women_20_59","men_20_59","women_60p","men_60p"];
+  const S = E.states;
+  $("cmp").innerHTML = G.map(g => {
+    const dots = Object.entries(S).filter(([s]) => s !== "India" && s !== "Tamil Nadu").map(([s, v]) => `<span class="dot st" style="left:${v[g]}%" data-t="${s}: ${v[g]}%"></span>`).join("");
+    return `<span>${GROUP_LABEL[g]}</span><div class="lane">${dots}<span class="dot in" style="left:${S.India[g]}%" data-t="India: ${S.India[g]}%"></span><span class="dot tn" style="left:${S["Tamil Nadu"][g]}%" data-t="Tamil Nadu: ${S["Tamil Nadu"][g]}%"></span></div>`;
+  }).join("") + `<span></span><div class="small muted" style="display:flex;justify-content:space-between"><span>0%</span><span>50%</span><span>100%</span></div>`;
+  $("cmp").querySelectorAll(".dot").forEach(el => { el.onmouseenter = e => { $("tip").style.display = "block"; $("tip").textContent = el.dataset.t; moveTip(e); }; el.onmousemove = moveTip; el.onmouseleave = hideTip; });
+}
+</script>
+
+</body>
+</html>

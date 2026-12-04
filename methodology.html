@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Methodology — TNDSP</title>
+<meta name="description" content="How the Tamil Nadu district anaemia and deficiency estimates for 2026 were built: data, regressions, assumptions and limits.">
+<link rel="icon" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,700&family=Noto+Sans+Tamil:wght@400;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<main id="main">
+<div class="page-head"><div class="wrap">
+  <div class="crumb"><a href="index.html">Home</a> / <a href="atlas.html">TN Data Atlas</a> / Methodology</div>
+  <h1>How we estimate district cases</h1>
+  <p>SAMPADA measured anaemia for Tamil Nadu as a whole. To estimate every district, we combine it with older district data and population projections in four steps.</p>
+</div></div>
+<div class="wrap prose" style="padding:40px 24px 60px">
+  <h2>Step 1. Clean up noisy district data</h2>
+  <p>NFHS-5 (2019–21) is the only survey with anaemia for every district, but each district's sample is small, so single values jump around. We fit a <b>Fay–Herriot small-area regression</b> on <span id="fhN"></span> districts across India, on the logit scale, with state fixed effects and seven district covariates: child stunting, child underweight, women's low BMI, women's schooling, mothers' iron-folic acid use, sanitation and clean cooking fuel. Each district's estimate is a weighted average of its own survey value and the regression prediction, with more weight on the prediction when the sample is noisier.</p>
+  <table class="data" id="fhTable" style="max-width:640px"></table>
+
+  <h2>Step 2. Convert to the SAMPADA scale</h2>
+  <p>NFHS-5 used finger-prick blood on a portable meter, which reads anaemia higher than SAMPADA's venous blood on lab analysers (for Tamil Nadu children, 57% vs 43%). So we cannot use NFHS-5 numbers directly. Instead, for each of SAMPADA's age groups we ran a <b>cross-state regression</b> of SAMPADA prevalence on NFHS-5 prevalence across the 35 states and UTs in both surveys (logit scale). We tried three NFHS-5 predictors per group and kept the one with the highest R². The slope tells us how much a district's NFHS-5 difference from the state average carries over to the SAMPADA scale.</p>
+  <table class="data" id="bridgeTable" style="max-width:760px"></table>
+  <p>Each district's prevalence is then: Tamil Nadu's SAMPADA value, shifted by slope × (district's smoothed NFHS-5 logit − Tamil Nadu's NFHS-5 logit). Finally we re-anchor so that the population-weighted average of all districts equals Tamil Nadu's measured SAMPADA value exactly. Pregnant and breastfeeding women have no state figures in SAMPADA, so we start from the national value and shift it by Tamil Nadu's gap from India among women aged 15–49.</p>
+
+  <h2>Step 3. Turn rates into people (2026)</h2>
+  <ul>
+    <li>Tamil Nadu population on 1 July 2026: <b>7,75,82,000</b> (Technical Group on Population Projections, 2019).</li>
+    <li>Split across districts by their 2011 Census share, adjusting each district's share of under-20s using its NFHS-5 "population below 15" figure.</li>
+    <li>Age shares for 2026: 0–4 years 5.8%, 5–9 6.3%, 10–19 13.6%, 20–59 58.5%, 60+ 15.8% (60+ from the 2026 projection; younger groups from SRS-based estimates). Children aged 1–4 are taken as 80% of the 0–4 group.</li>
+    <li>Pregnant women at any time ≈ 0.75 × annual births, breastfeeding mothers ≈ 1 × annual births, with a crude birth rate of 12 per 1,000. These are removed from the 20–59 women's group to avoid double counting.</li>
+    <li>Babies under one year are not counted, because SAMPADA did not test them.</li>
+  </ul>
+
+  <h2>Step 4. Uncertainty</h2>
+  <p>We ran <b>4,000 Monte Carlo simulations</b>, each time drawing Tamil Nadu's SAMPADA value from its 95% confidence interval, the regression slope from its standard error, and each district's NFHS-5 value from its posterior error. The "likely range" shown everywhere is the middle 95% of those runs. It does not include error in the population figures.</p>
+
+  <h2>Iron, B12 and folate</h2>
+  <ul>
+    <li><b>Iron deficiency</b>: SAMPADA Table 4 gives iron deficiency separately for people with no, mild and moderate/severe anaemia. We combine those with each district's estimated anaemia, then calibrate so the formula reproduces the national total.</li>
+    <li><b>Vitamin B12 and folate</b>: SAMPADA found these deficiencies were about equally common with and without anaemia, and has not published state figures. We use national rural and urban rates weighted by each district's 2011 urban share. Treat these as rough guides.</li>
+  </ul>
+
+  <h2>Limits you should know</h2>
+  <ul>
+    <li>The cross-state regressions are weak (R² <span id="r2range"></span>). Differences between districts are therefore modest and uncertain; the state total is much more reliable than any single district.</li>
+    <li>District patterns come from 2019–21 data. If a district improved or worsened since then, our estimate will lag.</li>
+    <li>We hold prevalence at SAMPADA's 2023–25 level. Only population is projected to 2026.</li>
+    <li>Boundaries are 2011 Census districts. New districts (Chengalpattu, Tenkasi, Kallakurichi, Ranipet, Tirupathur, Mayiladuthurai) are included in their parent district.</li>
+  </ul>
+  <p>All code and outputs are in our <a href="https://github.com/athithyaisthebest/tn-deficiency-atlas">GitHub repository</a> (<code>model/run_model.py</code>). Download the results as <a href="data/district_estimates.csv">CSV</a> or <a href="data/estimates.json">JSON</a>.</p>
+</div>
+</main>
+<script src="assets/site.js"></script>
+<script>
+const NAMES = {child: "Children 6–59 mo", women: "Non-pregnant women 15–49", girls: "Women 15–19"};
+loadJSON("data/estimates.json").then(({model}) => {
+  const fh = model.fay_herriot;
+  document.getElementById("fhN").textContent = fh.women.n;
+  document.getElementById("fhTable").innerHTML = `<tr><th>NFHS-5 indicator</th><th>R²</th><th>Between-district variance</th></tr>` +
+    Object.entries(fh).map(([k, v]) => `<tr><td>${NAMES[k]}</td><td>${v.r2}</td><td>${v.sigma_u2}</td></tr>`).join("");
+  const b = Object.entries(model.bridge).filter(([g]) => !["pregnant", "lactating"].includes(g));
+  document.getElementById("bridgeTable").innerHTML = `<tr><th>SAMPADA group</th><th>Best NFHS-5 predictor</th><th>Slope (± SE)</th><th>R²</th><th>TN anchor</th></tr>` +
+    b.map(([g, v]) => `<tr><td>${GROUP_LABEL[g]}</td><td>${NAMES[v.predictor]}</td><td>${v.slope} ± ${v.se}</td><td>${v.r2}</td><td>${model.anchor_tn[g]}%</td></tr>`).join("");
+  const r2 = b.map(([, v]) => v.r2);
+  document.getElementById("r2range").textContent = `${Math.min(...r2).toFixed(2)}–${Math.max(...r2).toFixed(2)}`;
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Join Us — TNDSP</title>
+<meta name="description" content="Volunteer with the Tamil Nadu Deficiency Statistics Project.">
+<link rel="icon" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,700&family=Noto+Sans+Tamil:wght@400;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<main id="main">
+<div class="page-head"><div class="wrap">
+  <div class="crumb"><a href="index.html">Home</a> / Join us</div>
+  <h1>Join us</h1>
+  <p>Students, teachers, doctors and designers: there's a role for you.</p>
+</div></div>
+<div class="wrap" style="padding:40px 24px 60px">
+  <div class="roles">
+    <div class="card"><h3>Campaign volunteer</h3><p class="small">Run stalls and school talks in your town. We give you the slides, posters and a short training.</p></div>
+    <div class="card"><h3>Data and research</h3><p class="small">Improve our models, check our numbers, or add new datasets as they are released.</p></div>
+    <div class="card"><h3>Translation and design</h3><p class="small">Turn our guide into clear Tamil, posters and short videos.</p></div>
+  </div>
+  <h2>Tell us about yourself</h2>
+  <form class="join" id="joinForm">
+    <label>Name<input type="text" name="name" required autocomplete="name"></label>
+    <label>Email<input type="email" name="email" required autocomplete="email"></label>
+    <label>District<input type="text" name="district" placeholder="e.g. Coimbatore"></label>
+    <label>How would you like to help?<textarea name="msg" placeholder="Volunteer, research, translation, a campaign idea…"></textarea></label>
+    <button class="btn primary" type="submit" style="justify-self:start">Send my details</button>
+    <p class="small muted" id="formNote">This opens your email app with your details filled in.</p>
+  </form>
+</div>
+</main>
+<script src="assets/site.js"></script>
+<script>
+document.getElementById("joinForm").addEventListener("submit", e => {
+  e.preventDefault();
+  const f = new FormData(e.target);
+  if (!CONFIG.contactEmail) { document.getElementById("formNote").textContent = "Sign-ups open soon. Please check back in a few days."; return; }
+  const body = `Name: ${f.get("name")}\nEmail: ${f.get("email")}\nDistrict: ${f.get("district")}\n\n${f.get("msg")}`;
+  location.href = `mailto:${CONFIG.contactEmail}?subject=${encodeURIComponent("Joining TNDSP")}&body=${encodeURIComponent(body)}`;
+  document.getElementById("formNote").textContent = "Your email app should open now. Press send there to reach us.";
+});
+</script>
+
+</body>
+</html>

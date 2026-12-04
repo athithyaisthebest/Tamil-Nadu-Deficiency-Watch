@@ -1,0 +1,9 @@
+{
+ "counters": [
+  {"value": "0", "label": "People reached"},
+  {"value": "0", "label": "Campaigns organised"},
+  {"value": "0", "label": "Student volunteers"},
+  {"value": "32", "label": "Districts with estimates"}
+ ],
+ "campaigns": []
+}
