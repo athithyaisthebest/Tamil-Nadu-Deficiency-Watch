@@ -32,6 +32,28 @@ const markIO = "IntersectionObserver" in window ? new IntersectionObserver((es) 
 }), {rootMargin: "0px 0px -15% 0px"}) : null;
 function watchMarks(root = document) { root.querySelectorAll(".hl:not(.on):not(.manual)").forEach((el) => markIO ? markIO.observe(el) : el.classList.add("on")); }
 
+
+
+// gentle fade-up for cards and sections as they scroll into view (phones and desktop)
+const REVEAL = ".sheet,.card,.tiles,.res,.facts,.roles,.counters,.story>div,.scheme,.empty,.guide nav,.prose>h2,.prose>ul,.cmp,.sources";
+function reveal(root = document) {
+  if (REDUCE || !("IntersectionObserver" in window)) return;
+  const desktopSteps = matchMedia("(min-width: 861px)").matches;
+  const io = reveal.io || (reveal.io = new IntersectionObserver((es) => es.forEach((e) => {
+    if (e.isIntersecting) { e.target.classList.add("in"); reveal.io.unobserve(e.target); }
+  }), {rootMargin: "0px 0px -8% 0px", threshold: 0.01}));
+  root.querySelectorAll(REVEAL).forEach((el) => {
+    if (el.classList.contains("reveal") || el.closest(".panel") && el !== el.closest(".panel") || (desktopSteps && el.closest("#stepPanels"))) return;
+    if (el.closest("header,.guide article")) return;
+    const r = el.getBoundingClientRect();
+    if (r.top < innerHeight * 0.9 && r.bottom > 0) return;   // already on screen at load: leave it alone
+    el.classList.add("reveal"); io.observe(el);
+  });
+}
+// on phones, bring an element into view smoothly
+const isPhone = () => matchMedia("(max-width: 980px)").matches;
+function bringIntoView(el) { if (el) el.scrollIntoView({behavior: REDUCE ? "auto" : "smooth", block: "start"}); }
+
 (function nav() {
   const dd = document.querySelector(".dd");
   if (dd) {
@@ -42,6 +64,11 @@ function watchMarks(root = document) { root.querySelectorAll(".hl:not(.on):not(.
     document.addEventListener("keydown", (e) => e.key === "Escape" && set(false));
   }
   const mb = document.querySelector(".menu-btn"), nav = document.getElementById("nav");
-  if (mb) mb.addEventListener("click", () => mb.setAttribute("aria-expanded", nav.classList.toggle("open")));
+  if (mb) {
+    mb.addEventListener("click", (e) => { e.stopPropagation(); mb.setAttribute("aria-expanded", nav.classList.toggle("open")); });
+    nav.addEventListener("click", (e) => { if (e.target.closest("a")) { nav.classList.remove("open"); mb.setAttribute("aria-expanded", false); } });
+    document.addEventListener("click", (e) => { if (!nav.contains(e.target)) { nav.classList.remove("open"); mb.setAttribute("aria-expanded", false); } });
+  }
   watchMarks();
+  reveal();
 })();

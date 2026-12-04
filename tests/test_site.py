@@ -186,6 +186,47 @@ async def main():
             if name in ("guide.html", "atlas.html", "index.html"):
                 await pg.screenshot(path=f"/home/claude/shots/m_{name}.png", full_page=False)
             await pg.close()
+
+        # 10. phone-specific behaviour
+        ctx = await b.new_context(viewport={"width": 390, "height": 844}, is_mobile=True, has_touch=True)
+        pg = await ctx.new_page(); await pg.route("**/*", route)
+        errs = []; pg.on("pageerror", lambda e: errs.append(str(e)))
+        await pg.goto(BASE + "index.html", wait_until="networkidle")
+        await pg.tap(".menu-btn"); await pg.wait_for_timeout(350)
+        check(await pg.locator("#nav").is_visible() and await pg.get_attribute(".menu-btn", "aria-expanded") == "true", "phone: menu opens")
+        check(await pg.locator('#nav a[href="atlas.html"]').is_visible(), "phone: resource links visible in menu")
+        await pg.touchscreen.tap(195, 830); await pg.wait_for_timeout(200)
+        check(not await pg.locator("#nav").is_visible(), "phone: tapping outside closes menu")
+        # reveal animations exist and complete when scrolled
+        n_rev = await pg.locator(".reveal").count()
+        check(n_rev >= 3, f"phone: {n_rev} elements set to animate in")
+        h = await pg.evaluate("document.body.scrollHeight")
+        for y in range(0, h, 400): await pg.evaluate(f"window.scrollTo(0,{y})"); await pg.wait_for_timeout(60)
+        await pg.wait_for_timeout(900)
+        stuck = await pg.evaluate("[...document.querySelectorAll('.reveal:not(.in)')].length")
+        check(stuck == 0, f"phone: all reveals finished after scrolling ({stuck} stuck)")
+        # guide: content inside screen margins, tabs swipeable
+        await pg.goto(BASE + "guide.html", wait_until="networkidle")
+        box = await pg.locator("#panels article:not([hidden])").bounding_box()
+        check(box["x"] >= 12 and box["x"] + box["width"] <= 378, f"phone guide: card inside margins ({box['x']:.0f}..{box['x']+box['width']:.0f})")
+        await pg.tap('#tabs button[data-s="Myths"]'); await pg.wait_for_timeout(200)
+        check(await pg.locator('article[data-section="Myths"]').is_visible(), "phone guide: tab tap switches section")
+        # atlas: table fits, map tap/rank tap brings panel into view
+        await pg.goto(BASE + "atlas.html", wait_until="networkidle"); await pg.wait_for_timeout(400)
+        ow = await pg.evaluate("(()=>{const t=document.querySelector('#panel table');const p=document.querySelector('#panel');return t.getBoundingClientRect().right-p.getBoundingClientRect().right})()")
+        check(ow <= 1, f"phone atlas: table fits panel ({ow:.0f}px over)")
+        await pg.locator('#ranking .bar-row[data-d="Madurai"]').scroll_into_view_if_needed()
+        await pg.tap('#ranking .bar-row[data-d="Madurai"]'); await pg.wait_for_timeout(1200)
+        top = await pg.evaluate("document.getElementById('panel').getBoundingClientRect().top")
+        check((await pg.inner_text("#panel h2")) == "Madurai" and -5 < top < 300, f"phone atlas: tapping ranking scrolls to Madurai panel (top {top:.0f})")
+        await pg.select_option("#group", "adol_girls"); await pg.wait_for_timeout(300)
+        check("Adolescent girls" in await pg.inner_text("#showing"), "phone atlas: group change updates panel")
+        # care: map above list
+        await pg.goto(BASE + "care.html", wait_until="networkidle")
+        mt = (await pg.locator("#map").bounding_box())["y"]; lt = (await pg.locator("#list").bounding_box())["y"]
+        check(mt < lt, "phone care: map shown before list")
+        check(not errs, f"phone: no JS errors {errs[:2]}")
+        await ctx.close()
         await b.close()
     print(f"PASS {len(passes)}  FAIL {len(fails)}")
     for f in fails: print("FAIL:", f)

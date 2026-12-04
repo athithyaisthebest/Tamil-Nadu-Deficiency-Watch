@@ -197,7 +197,7 @@ select:focus,input:focus,textarea:focus{outline:none;border-color:var(--ink)}
 @keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 
 /* guide */
-.guide{display:grid;grid-template-columns:230px 1fr;gap:44px;padding:16px 0 80px}
+.guide{display:grid;grid-template-columns:230px 1fr;gap:44px;padding-top:16px;padding-bottom:80px}
 .guide nav{position:sticky;top:84px;align-self:start;display:flex;flex-direction:column;gap:2px}
 .guide nav button{text-align:left;font:400 1.2rem/1.25 var(--serif);background:none;border:0;padding:8px 10px;cursor:pointer;color:var(--muted);border-radius:var(--radius);transition:color .2s}
 .guide nav button:hover{color:var(--ink)}
@@ -310,6 +310,76 @@ code{font-family:var(--mono);font-size:.85em;background:rgba(28,26,23,.06);paddi
 .site-foot .legal{border-top:1px solid var(--line);margin-top:34px;padding-top:16px;font-size:.84rem;color:var(--muted)}
 @media (max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
 
-.cv{content-visibility:auto;contain-intrinsic-size:auto 800px}
 
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.hl{background-size:100% 88%}}
+
+/* ---------- touch & phones ---------- */
+html{-webkit-tap-highlight-color:transparent}
+.wrap{padding-left:max(24px,env(safe-area-inset-left));padding-right:max(24px,env(safe-area-inset-right))}
+.brand{padding:8px 0}
+.btn:active,.chip:active,.tiles a:active,.res a:active,.bar-row:active,.care .item:active{transform:scale(.98)}
+.tiles a,.res a,.bar-row,.care .item,.chip{transition:background-color .15s,transform .12s,color .15s,border-color .15s}
+
+/* scroll reveal (added by site.js) */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s var(--ease-out),transform .7s var(--ease-out)}
+.reveal.in{opacity:1;transform:none}
+
+/* hamburger */
+.menu-btn{gap:8px}
+.menu-btn i{display:inline-block;position:relative;width:16px;height:10px}
+.menu-btn i::before,.menu-btn i::after{content:"";position:absolute;left:0;right:0;height:1.5px;background:currentColor;border-radius:1px;transition:transform .25s var(--ease),top .25s var(--ease)}
+.menu-btn i::before{top:1px}.menu-btn i::after{top:7px}
+.menu-btn[aria-expanded=true] i::before{top:4px;transform:rotate(45deg)}
+.menu-btn[aria-expanded=true] i::after{top:4px;transform:rotate(-45deg)}
+
+@media (max-width:860px){
+  .nav.open{animation:drop .28s var(--ease-out)}
+  .nav a,.nav .dd>button{padding:12px 6px;font-size:1.02rem}
+  .nav .dd>button{display:none}
+  .dd-menu{padding:0}
+  .dd-menu a{padding:12px 6px;border-bottom:1px solid var(--line)}
+  @keyframes drop{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+}
+@media (max-width:600px){
+  body{font-size:16px}
+  .wrap{padding-left:max(18px,env(safe-area-inset-left));padding-right:max(18px,env(safe-area-inset-right))}
+  section{padding:56px 0}
+  .hero{padding:44px 0 40px}
+  .page-head{padding:40px 0 22px}
+  .search{height:54px;margin:22px 0 14px}
+  .row-head{margin-top:34px}
+  .stat-sheet>div{padding:22px 20px}
+  .minis{gap:22px}
+  .card,.sheet{border-radius:var(--radius)}
+  .step-panels .sheet{padding:22px 20px}
+  .step-panels h3{font-size:1.55rem}
+  /* guide: tabs become a sticky, swipeable strip */
+  .guide nav{position:sticky;top:60px;z-index:20;flex-wrap:nowrap;overflow-x:auto;gap:4px;margin:0 -18px;padding:8px 18px;background:rgba(244,243,239,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line);scrollbar-width:none}
+  .guide nav::-webkit-scrollbar{display:none}
+  .guide nav button{flex:none;white-space:nowrap;padding:6px 8px}
+  .guide article{padding:22px 18px}
+  .guide table{font-size:.88rem}
+  .food{grid-template-columns:1fr 1fr}
+  /* atlas */
+  .atlas{gap:16px;padding:18px 0}
+  #map{height:420px}
+  table.data th:nth-child(3),table.data td:nth-child(3){display:none}
+  table.data{font-size:.86rem}
+  .panel{padding:20px 16px}
+  .panel h2{font-size:2rem}
+  .kpi{padding:12px}
+  .kpi b{font-size:1.5rem}
+  .bar-row{padding:8px 6px}
+  .legend i{width:36px}
+  /* care: map first, list after */
+  .care{display:flex;flex-direction:column}
+  .care>div:last-child{order:-1}
+  .care #map{height:340px}
+  .care .list{max-height:none}
+  /* schemes: one swipeable row of filters */
+  .chips{flex-wrap:nowrap;overflow-x:auto;margin-left:-18px;margin-right:-18px;padding:2px 18px 6px;scrollbar-width:none}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{flex:none}
+  .scheme{padding:20px 18px}
+  .scheme h3{font-size:1.45rem}
+}

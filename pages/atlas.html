@@ -65,7 +65,7 @@ dataP.then(e => {
   $("dlist").innerHTML = [...E.districts.map(d => d.district), ...Object.keys(NEWDIST)].sort().map(n => `<option value="${n}">`).join("");
   ["metric", "group"].forEach(id => $(id).addEventListener("change", redraw));
   $("find").addEventListener("change", ev => { const v = ev.target.value.trim(); const d = findDistrict(v);
-    if (d) select(d.district, v.toLowerCase() !== d.district.toLowerCase() ? v : null); });
+    if (d) { select(d.district, v.toLowerCase() !== d.district.toLowerCase() ? v : null); if (isPhone()) { ev.target.blur(); bringIntoView($("panel")); } } });
   drawCmp();
   const h = decodeURIComponent(location.hash.slice(1)), q = new URLSearchParams(location.search).get("q");
   const qd = q && findDistrict(q);
@@ -79,13 +79,14 @@ Promise.all([dataP, geoP]).then(([, g]) => {
   const byCode = Object.fromEntries(E.districts.map(d => [d.census_code, d]));
   geo.features.forEach(f => f.properties.d = byCode[f.properties.code]);
   $("map").innerHTML = "";
-  map = L.map("map", {zoomSnap: .25, attributionControl: false, scrollWheelZoom: false, preferCanvas: false});
+  map = L.map("map", {zoomSnap: .25, attributionControl: false, scrollWheelZoom: false, dragging: !L.Browser.mobile, tap: false});
   layer = L.geoJSON(geo, {style: styleF, onEachFeature: (f, l) => {
     l.on({mouseover: ev => { l.setStyle({weight: 2.5, color: "#18202B"}); showTip(ev.originalEvent, f.properties.d); },
           mousemove: ev => moveTip(ev.originalEvent), mouseout: () => { layer.resetStyle(l); hideTip(); },
-          click: () => select(f.properties.d.district)});
+          click: () => { select(f.properties.d.district); if (isPhone()) bringIntoView($("panel")); }});
   }}).addTo(map);
   map.fitBounds(layer.getBounds(), {padding: [10, 10]});
+  addEventListener("resize", () => { map.invalidateSize(); map.fitBounds(layer.getBounds(), {padding: [10, 10]}); });
   redraw();
 }).catch(() => { $("map").innerHTML = '<p class="map-loading">The map could not load. The numbers on the right still work.</p>'; });
 
@@ -126,7 +127,7 @@ function drawRanking() {
   const box = $("ranking"), rows = [...E.districts].sort((a, b) => value(b) - value(a)), max = value(rows[0]);
   if (!box.children.length) {
     box.innerHTML = rows.map(d => `<div class="bar-row" data-d="${d.district}" tabindex="0" role="button"><span>${d.district}</span><span class="track"><span class="fill" style="width:0"></span></span><span class="v"></span></div>`).join("");
-    box.querySelectorAll(".bar-row").forEach(r => { rowEls[r.dataset.d] = r; r.onclick = () => select(r.dataset.d); r.onkeydown = e => (e.key === "Enter" || e.key === " ") && (e.preventDefault(), select(r.dataset.d)); });
+    box.querySelectorAll(".bar-row").forEach(r => { rowEls[r.dataset.d] = r; r.onclick = () => { select(r.dataset.d); if (isPhone()) bringIntoView($("panel")); }; r.onkeydown = e => (e.key === "Enter" || e.key === " ") && (e.preventDefault(), select(r.dataset.d)); });
     void box.offsetWidth;
   }
   const first = {}; Object.entries(rowEls).forEach(([k, r]) => first[k] = r.offsetTop);

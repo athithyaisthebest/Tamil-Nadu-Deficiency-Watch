@@ -38,7 +38,7 @@ def header(here):
     return f"""<a class="skip" href="#main">Skip to content</a>
 <header class="site-head"><div class="wrap">
   <a class="brand" href="index.html">{LOGO}tndsp</a>
-  <button class="menu-btn chip" aria-expanded="false" aria-controls="nav">Menu</button>
+  <button class="menu-btn chip" aria-expanded="false" aria-controls="nav"><i aria-hidden="true"></i>Menu</button>
   <nav class="nav" id="nav" aria-label="Main">
     <div class="dd"><button aria-expanded="false">Resources</button><div class="dd-menu">{menu}</div></div>
     <a href="impact.html"{cur("impact.html")}>Impact</a>

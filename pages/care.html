@@ -28,7 +28,7 @@
 const $ = id => document.getElementById(id);
 const pin = L.divIcon({className: "", html: '<svg width="22" height="30" viewBox="0 0 24 32"><path d="M12 1S2 13.5 2 20a10 10 0 0 0 20 0C22 13.5 12 1 12 1Z" fill="#A4161A" stroke="#fff" stroke-width="2"/></svg>', iconSize: [22, 30], iconAnchor: [11, 28]});
 loadJSON("data/hospitals.json").then(H => {
-  const map = L.map("map", {scrollWheelZoom: false});
+  const map = L.map("map", {scrollWheelZoom: false, dragging: !L.Browser.mobile, tap: false});
   L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {attribution: "© <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap</a> contributors", maxZoom: 19}).addTo(map);
   const marks = H.map(h => L.marker([h.lat, h.lng], {icon: pin, title: h.name}).bindPopup(`<b>${h.name}</b><br>${h.district} district<br><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(h.name + ", Tamil Nadu")}">Directions</a>`).addTo(map));
   map.fitBounds(L.featureGroup(marks).getBounds(), {padding: [20, 20]});
@@ -38,9 +38,12 @@ loadJSON("data/hospitals.json").then(H => {
     const show = H.map((h, i) => [h, i]).filter(([h]) => (!d || h.district === d) && (!q || (h.name + h.district).toLowerCase().includes(q)));
     $("list").innerHTML = show.length ? show.map(([h, i]) => `<div class="item" data-i="${i}" tabindex="0"><b>${h.name}</b><div class="small muted">${h.district} district · Government</div><a class="small" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(h.name + ", Tamil Nadu")}">Directions</a></div>`).join("")
       : `<div class="empty"><p>No hospital matches that search. Try a district name, or visit your nearest PHC.</p></div>`;
-    $("list").querySelectorAll(".item").forEach(el => el.onclick = () => { const m = marks[el.dataset.i]; map.setView(m.getLatLng(), 12); m.openPopup(); });
+    $("list").querySelectorAll(".item").forEach(el => el.onclick = (e) => { if (e.target.closest("a")) return; const m = marks[el.dataset.i]; if (isPhone()) bringIntoView($("map")); map.setView(m.getLatLng(), 12); m.openPopup(); });
+    map.invalidateSize();
     if (show.length) map.fitBounds(L.featureGroup(show.map(([, i]) => marks[i])).getBounds(), {padding: [40, 40], maxZoom: 11});
   }
   $("dist").onchange = render; $("q").oninput = render; render();
+  addEventListener("resize", () => map.invalidateSize());
+  requestAnimationFrame(() => { map.invalidateSize(); render(); });
 });
 </script>
